@@ -5,6 +5,7 @@ abstract: "RiichiSkill measures playing strength in four-player riichi mahjong f
 type: software
 version: "1.0.0"
 date-released: "2026-12-08"
+doi: "10.5281/zenodo.24968708"
 authors:
   - name: feierbuqiu
 repository-code: "https://github.com/feierbuqiu/riichiskill"
@@ -25,4 +26,5 @@ preferred-citation:
   authors:
     - name: feierbuqiu
   year: 2026
+  doi: "10.5281/zenodo.24968708"
   url: "https://github.com/feierbuqiu/riichiskill/blob/main/paper/paper.md"

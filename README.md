@@ -96,7 +96,7 @@ The source code is licensed under the [MIT License](LICENSE). The paper, its fig
 
 ## Citation
 
-Please cite the paper. Release 1.0.0 of this repository holds the paper, the code and the results in the state the entry below refers to.
+Please cite the paper. Release 1.0.0 of this repository is archived on Zenodo at https://doi.org/10.5281/zenodo.24968709; the DOI https://doi.org/10.5281/zenodo.24968708 stands for all releases and resolves to the latest one.
 
 ```bibtex
 @misc{feierbuqiu2026riichiskill,
@@ -105,6 +105,7 @@ Please cite the paper. Release 1.0.0 of this repository holds the paper, the cod
                   Account-Level Inference, and Blind Tests on Sealed Data from Two Online Platforms},
   year         = {2026},
   version      = {1.0.0},
+  doi          = {10.5281/zenodo.24968709},
   howpublished = {\url{https://github.com/feierbuqiu/riichiskill}}
 }
 ```
