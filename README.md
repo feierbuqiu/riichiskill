@@ -2,19 +2,19 @@
 
 **Measuring skill from game records in four-player riichi mahjong.**
 
-A single game of riichi mahjong says very little about how well it was played: the spread of one game's result is about fifty times the spread of true playing strength among regular players in a top-tier room. RiichiSkill removes the part of each result that the tiles decided, by a correction that is unbiased by proof for every playing strategy, and turns the corrected results into account-level estimates with honest uncertainty. The method was tested blind on games from two online platforms that stayed sealed until the analysis plans, parameters and code were frozen and hashed.
+A single game of riichi mahjong says very little about how well it was played: the standard deviation of one game's result is about fifty times that of true playing strength among regular players in a top-tier room. RiichiSkill subtracts from each result an estimate of the luck it contained, with a correction whose unbiasedness is proved for every playing strategy, and builds account-level inference of playing strength on the corrected results. The method was tested blind on games from two online platforms that stayed sealed until the analysis plans, parameters and code were frozen and hashed.
 
-**Paper:** [Measuring Skill from Game Records in Riichi Mahjong: Provably Unbiased Luck Correction, Account-Level Inference, and Blind Tests on Sealed Data from Two Online Platforms](paper/paper.md) (feierbuqiu, 2026; draft v0.6). The manuscript is written in GitHub Markdown and reads best here on GitHub, which renders its formulas and diagrams.
+**Paper:** [Measuring Skill from Game Records in Riichi Mahjong: Provably Unbiased Luck Correction, Account-Level Inference, and Blind Tests on Sealed Data from Two Online Platforms](paper/paper.md) (feierbuqiu, 2026; version 0.7). The manuscript is written in GitHub Markdown and reads best here on GitHub, which renders its formulas and diagrams.
 
 ## The method in brief
 
-At every chance event of a game (the seat order, the assignment of the dealt hands to the seats, every draw from the live wall and the dead wall, and every dora, kan-dora and ura-dora indicator) the correction subtracts how much better or worse the realised tile was than the exact average over the tiles nobody had seen:
+At each chance event it covers (the seat order, the assignment of the dealt hands to the seats, every draw from the live wall and the dead wall, and every dora, kan-dora and ura-dora indicator), the correction subtracts how much better or worse the realised outcome was than the exact average over the tiles nobody had seen:
 
 ```math
 L_t = f(H_{t-}, X_t) - \sum_x p_t(x \mid H_{t-})\, f(H_{t-}, x), \qquad \hat Y = Y - \sum_t \beta_{k(t)} L_t .
 ```
 
-Here $`Y`$ is the score of one seat in one game, $`H_{t-}`$ is everything any player had seen before the event, $`X_t`$ is the tile that came, $`p_t`$ is its exact conditional law over the unseen tiles, and $`f`$ is a value function fixed in advance. For every strategy of every player and every such $`f`$, the corrected score $`\hat Y`$ has the same expectation as the raw score; a better $`f`$ only removes more noise. Decisions are never corrected, so everything a player chose, and everything the opponents chose, stays in the score.
+Here $`Y`$ is the score of one seat in one game, $`H_{t-}`$ is everything any player had seen before the event, $`X_t`$ is what came (a tile, or for the seat order and the deal an assignment), $`p_t`$ is its exact conditional law, and $`f`$ is a value function fixed in advance. For every strategy of every player and every such $`f`$, the corrected score $`\hat Y`$ has the same expectation as the raw score, and the summed corrections keep zero mean even when a player stops playing depending on results; a better $`f`$ only removes more noise. Decisions are never corrected, so everything a player chose, and everything the opponents chose, stays in the score. So does the luck of which four hands were dealt: the deal correction removes only which seat received which hand.
 
 ## Results
 
@@ -23,10 +23,10 @@ Here $`Y`$ is the score of one seat in one game, $`H_{t-}`$ is everything any pl
 | Single-game variance after correction on the sealed games, as a share of the raw variance | 0.5034 | 0.5047 | 0.6203 (2025) and 0.6204 (2026); 0.5904 after unsealing, with reconstructed final scores |
 | Games needed for a given precision in a fixed group of players, divided by | 2.00× | 1.93× | 1.67× (old-format logs), 1.85× (complete logs) |
 
-- **Exactness.** On an exhaustively enumerated toy game (34,650 shuffles) the largest difference between corrected and raw expectations is $`2.1 \times 10^{-16}`$, and all five deliberately planted errors are detected.
+- **Exactness.** On an exhaustively enumerated toy game (all 34,650 wall permutations) the largest difference between corrected and raw expectations is $`2.1 \times 10^{-16}`$; each of seven deliberately planted errors is caught by at least one diagnostic, and neither of two controls is flagged.
 - **Scale.** 2.32 million Tenhou and 3.07 million Mahjong Soul games were replayed and checked tile by tile, with one inconsistent Tenhou game and 301 Mahjong Soul games (0.0098%) excluded, and 24.8 million Tenhou walls were reconstructed from their seeds with zero mismatches.
-- **Blind tests.** 1.23 million games from 2025–2026 stayed sealed until the analysis plans, parameters and code were frozen and hashed. The removed luck could not be predicted by any pre-game predictor tested, and the 80% and 95% prediction intervals for future account averages stayed inside their pre-registered coverage bands in every pre-registered cell (32 on Tenhou, 6 in the Throne Room).
-- **Negative results, reported in full.** One year ahead, pairs predicted with at least 70% confidence were ordered correctly 4 to 7 percentage points less often than predicted on Tenhou, and 10.5 percentage points less often in the Throne Room; superiority over dan, rating and stable dan was significant in 2 of 6 pre-registered comparisons, and over the raw posterior in neither of 2; one pre-registered zero-mean check failed because the sealed script omitted a centring step; a decision-level skill score did not outperform the luck-corrected record in the clean blind test; and the blind test exposed a seat-linkage defect in the Jade Room records from 20 August 2024 onwards.
+- **Blind tests.** 1.23 million games from 2025–2026 stayed sealed until the analysis plans, parameters and code were frozen and hashed; the registration was internal, and the hashes are in [`results/freeze/`](results/freeze/). The removed luck could not be predicted by any pre-game predictor tested, and the 80% and 95% prediction intervals for future account averages stayed inside their pre-registered coverage bands in every pre-registered cell (32 on Tenhou, 6 in the Throne Room).
+- **Negative results.** One year ahead, pairs predicted with at least 70% confidence were ordered correctly 4 to 7 percentage points less often than predicted on Tenhou, and 10.5 percentage points less often in the Throne Room; superiority over dan, rating and stable dan was significant in 2 of 6 pre-registered comparisons, and over the raw posterior in neither of 2; one pre-registered zero-mean check failed because the sealed script omitted a centring step; a decision-level skill score did not outperform the luck-corrected record in the only clean blind test; and the blind test exposed a seat-linkage defect in the Jade Room records from 20 August 2024 onwards.
 
 ## Repository layout
 
@@ -101,7 +101,7 @@ The source code is licensed under the [MIT License](LICENSE). The paper, its fig
                   Account-Level Inference, and Blind Tests on Sealed Data from Two Online Platforms},
   year         = {2026},
   howpublished = {\url{https://github.com/feierbuqiu/riichiskill}},
-  note         = {Draft v0.6}
+  note         = {Version 0.7}
 }
 ```
 
