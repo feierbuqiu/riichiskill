@@ -1,0 +1,7 @@
+format,pack,n_games_old,n_games_new,n_kyoku,n_events,n_melds,totals_equal,pack_index_other_columns_equal,pack_index_status_differs_games,status_differs_all_triple_ron_games,games_table_differing_columns,kyoku_row_group_layout_equal,kyoku_rows_differing,kyoku_rows_differing_not_triple_ron,kyoku_columns_differing(rows),triple_ron_kyoku_in_new_cache,event_rows_differing,event_rows_differing_outside_triple_ron_kyoku,meld_rows_differing
+B,jade-2019,1117,1117,11848,1161289,25478,1,1,0,1,,1,0,0,,0,0,0,0
+B,jade-2020,26616,26616,280431,27942156,559237,1,1,0,1,,1,0,0,,8,0,0,0
+B,jade-2021,152801,152801,1609650,160734262,3174603,1,1,0,1,,1,8,0,h1_nura:8;h1_ura:8;h2_actor:8;h2_nura:8;h2_ura:8,76,8,0,0
+B,jade-2022,426892,426892,4480446,446915425,8909186,1,1,0,1,,1,21,0,h1_nura:21;h1_ura:21;h2_actor:21;h2_nura:21;h2_ura:21,196,21,0,0
+B,jade-2023,728090,728090,7641470,761872516,15101139,1,1,0,1,,1,35,0,h1_nura:35;h1_ura:35;h2_actor:35;h2_nura:35;h2_ura:35,332,35,0,0
+B,jade-2024,933050,933050,9780910,972441879,19389439,1,1,0,1,,1,65,0,h1_nura:65;h1_ura:65;h2_actor:65;h2_nura:65;h2_ura:65,418,65,0,0

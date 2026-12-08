@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "riichiskill"
+version = "0.5"
+description = "Provably unbiased luck correction and account-level skill inference for four-player riichi mahjong"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "feierbuqiu" }]
+keywords = ["riichi mahjong", "skill measurement", "variance reduction", "control variates", "empirical Bayes"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: POSIX :: Linux",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Mathematics",
+    "Topic :: Games/Entertainment :: Board Games",
+]
+dependencies = [
+    "numpy>=2.0",
+    "numba>=0.60",
+    "scipy>=1.11",
+    "pyarrow>=15",
+    "polars>=1.0",
+    "mahjong>=2.0",
+    "torch>=2.2",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8", "hypothesis>=6.100"]
+figures = ["matplotlib>=3.8"]
+scripts = ["duckdb>=1.0", "matplotlib>=3.8"]
+
+[project.urls]
+Repository = "https://github.com/feierbuqiu/riichiskill"
+Issues = "https://github.com/feierbuqiu/riichiskill/issues"
+Paper = "https://github.com/feierbuqiu/riichiskill/blob/main/paper/paper.md"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

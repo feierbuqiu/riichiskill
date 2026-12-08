@@ -1,0 +1,19 @@
+method_cn,method,min_games,spearman_with_truth
+现行段位（终局段位）,Current dan,200,0.3492
+现行段位（终局段位）,Current dan,500,0.3799
+现行段位（终局段位）,Current dan,1000,0.4373
+安定段位,Stable dan,200,0.5316
+安定段位,Stable dan,500,0.6252
+安定段位,Stable dan,1000,0.6961
+原始平均顺位（样本均值）,Raw average,200,0.5472
+原始平均顺位（样本均值）,Raw average,500,0.6467
+原始平均顺位（样本均值）,Raw average,1000,0.7158
+原始层级后验,"Raw, hierarchical posterior",200,0.5871
+原始层级后验,"Raw, hierarchical posterior",500,0.6649
+原始层级后验,"Raw, hierarchical posterior",1000,0.7259
+牌运修正顺位（45% 样本均值）,Luck-corrected average,200,0.6522
+牌运修正顺位（45% 样本均值）,Luck-corrected average,500,0.7383
+牌运修正顺位（45% 样本均值）,Luck-corrected average,1000,0.804
+牌运修正层级后验（45%）,"Luck-corrected, hierarchical posterior",200,0.6802
+牌运修正层级后验（45%）,"Luck-corrected, hierarchical posterior",500,0.7517
+牌运修正层级后验（45%）,"Luck-corrected, hierarchical posterior",1000,0.8108

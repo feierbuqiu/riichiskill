@@ -1,0 +1,50 @@
+level,design,row_kind,N_or_K,stat1,stat2,stat3,stat4,stat5
+"(half rows: N=walls in half, stat1=Pearson adj, stat2=df, stat3=p, stat4=max|z|; replication rows: K, min|z| in selection half, mean oriented z other half, z of mean, one-sided p, n same sign)"
+id136,game_index_parity,half0,12393663,18224.9,18225,0.498896,4.18225
+id136,game_index_parity,half1,12396813,18326.1,18225,0.297332,4.2618
+id136,game_index_parity,select half0 test half1,20,3.31197,0.663211,2.96597,0.00150864,16
+id136,game_index_parity,select half0 test half1,100,2.75007,0.200786,2.00786,0.0223292,60
+id136,game_index_parity,select half0 test half1,500,2.20147,0.0502738,1.12416,0.130474,267
+id136,game_index_parity,select half1 test half0,20,3.3179,0.46577,2.08299,0.0186262,14
+id136,game_index_parity,select half1 test half0,100,2.78907,-0.0273968,-0.273968,0.607945,46
+id136,game_index_parity,select half1 test half0,500,2.22416,-0.0265888,-0.594544,0.723926,241
+id136,kyoku_index_parity,half0,12971973,18043.5,18225,0.828979,3.96537
+id136,kyoku_index_parity,half1,11818503,18121.6,18225,0.705172,4.2432
+id136,kyoku_index_parity,select half0 test half1,20,3.29589,0.00527743,0.0236014,0.490585,11
+id136,kyoku_index_parity,select half0 test half1,100,2.77166,0.0813065,0.813065,0.20809,51
+id136,kyoku_index_parity,select half0 test half1,500,2.18993,0.0607993,1.35951,0.0869919,267
+id136,kyoku_index_parity,select half1 test half0,20,3.26437,0.0524858,0.234723,0.407212,9
+id136,kyoku_index_parity,select half1 test half0,100,2.77573,-0.0267017,-0.267017,0.605272,52
+id136,kyoku_index_parity,select half1 test half0,500,2.21054,-0.0105661,-0.236265,0.593386,253
+id136,random_game_halves,half0,12398898,18298.9,18225,0.348193,4.72572
+id136,random_game_halves,half1,12391578,17845.1,18225,0.977274,3.78581
+id136,random_game_halves,select half0 test half1,20,3.33534,0.346508,1.54963,0.0606151,13
+id136,random_game_halves,select half0 test half1,100,2.76359,0.147614,1.47614,0.0699528,53
+id136,random_game_halves,select half0 test half1,500,2.19272,0.0844953,1.88937,0.029421,269
+id136,random_game_halves,select half1 test half0,20,3.18699,0.198241,0.886563,0.187657,11
+id136,random_game_halves,select half1 test half0,100,2.71844,0.238824,2.38824,0.00846453,55
+id136,random_game_halves,select half1 test half0,500,2.21938,0.133626,2.98797,0.00140416,263
+type34,game_index_parity,half0,12393663,4378.33,4455,0.790996,3.67597
+type34,game_index_parity,half1,12396813,4555.33,4455,0.144108,4.87514
+type34,game_index_parity,select half0 test half1,20,2.87067,-0.0033966,-0.0151901,0.50606,10
+type34,game_index_parity,select half0 test half1,100,2.24021,-0.00230198,-0.0230198,0.509183,51
+type34,game_index_parity,select half0 test half1,500,1.60135,-0.06134,-1.3716,0.914907,242
+type34,game_index_parity,select half1 test half0,20,2.95208,-0.0827156,-0.369915,0.644277,10
+type34,game_index_parity,select half1 test half0,100,2.29145,0.0038836,0.038836,0.484511,48
+type34,game_index_parity,select half1 test half0,500,1.62241,-0.00497975,-0.11135,0.544331,251
+type34,kyoku_index_parity,half0,12971973,4393.12,4455,0.742646,3.64423
+type34,kyoku_index_parity,half1,11818503,4414.42,4455,0.664254,3.73934
+type34,kyoku_index_parity,select half0 test half1,20,2.9553,0.023237,0.103919,0.458617,10
+type34,kyoku_index_parity,select half0 test half1,100,2.33616,0.0908688,0.908688,0.181757,56
+type34,kyoku_index_parity,select half0 test half1,500,1.59299,-0.000993889,-0.022224,0.508865,251
+type34,kyoku_index_parity,select half1 test half0,20,3.00602,0.0866023,0.387297,0.349268,12
+type34,kyoku_index_parity,select half1 test half0,100,2.28628,-0.0116143,-0.116143,0.54623,49
+type34,kyoku_index_parity,select half1 test half0,500,1.59246,0.0137379,0.307188,0.37935,250
+type34,random_game_halves,half0,12398898,4517.4,4455,0.252998,3.54413
+type34,random_game_halves,half1,12391578,4332.57,4455,0.903546,3.50255
+type34,random_game_halves,select half0 test half1,20,2.88682,0.200783,0.897929,0.184612,12
+type34,random_game_halves,select half0 test half1,100,2.34905,0.0149373,0.149373,0.44063,51
+type34,random_game_halves,select half0 test half1,500,1.61441,0.0250919,0.561072,0.287374,259
+type34,random_game_halves,select half1 test half0,20,2.81765,-0.0845322,-0.37804,0.647299,9
+type34,random_game_halves,select half1 test half0,100,2.26112,0.0034062,0.034062,0.486414,53
+type34,random_game_halves,select half1 test half0,500,1.5774,-0.0241879,-0.540858,0.705697,241

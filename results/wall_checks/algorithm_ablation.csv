@@ -1,0 +1,97 @@
+variant,description,seed_format,kyoku_scope,n_kyoku,dice_match_rate,four_hands_match_rate,opening_dora_match_rate,first_12_draws_match_rate,n_kyoku_with_kan,first_rinshan_match_rate
+final,最终算法（对照）,base64,first,40,1.0000,1.0000,1.0000,1.0000,2,1.0000
+final,最终算法（对照）,base64,later,401,1.0000,1.0000,1.0000,1.0000,29,1.0000
+final,最终算法（对照）,hex32,first,40,1.0000,1.0000,1.0000,1.0000,3,1.0000
+final,最终算法（对照）,hex32,later,420,1.0000,1.0000,1.0000,1.0000,29,1.0000
+seed_genrand_first_word,MT 初始化：只用密钥第 1 个字做 init_genrand,base64,first,40,0.0500,0.0000,0.0000,0.0000,2,0.0000
+seed_genrand_first_word,MT 初始化：只用密钥第 1 个字做 init_genrand,base64,later,401,0.0274,0.0000,0.0125,0.0000,29,0.0000
+seed_genrand_first_word,MT 初始化：只用密钥第 1 个字做 init_genrand,hex32,first,40,0.0250,0.0000,0.0000,0.0000,3,0.0000
+seed_genrand_first_word,MT 初始化：只用密钥第 1 个字做 init_genrand,hex32,later,420,0.0381,0.0000,0.0119,0.0000,29,0.0000
+seed_array_first_word,MT 初始化：init_by_array 只给密钥第 1 个字,base64,first,40,0.0250,0.0000,0.0000,0.0000,2,0.0000
+seed_array_first_word,MT 初始化：init_by_array 只给密钥第 1 个字,base64,later,401,0.0274,0.0000,0.0150,0.0000,29,0.0000
+seed_array_first_word,MT 初始化：init_by_array 只给密钥第 1 个字,hex32,first,40,0.0000,0.0000,0.0000,0.0000,3,0.0000
+seed_array_first_word,MT 初始化：init_by_array 只给密钥第 1 个字,hex32,later,420,0.0262,0.0000,0.0119,0.0000,29,0.0000
+seed_byteswapped_words,MT 初始化：密钥每个字字节顺序颠倒,base64,first,40,0.0250,0.0000,0.0000,0.0000,2,0.0000
+seed_byteswapped_words,MT 初始化：密钥每个字字节顺序颠倒,base64,later,401,0.0150,0.0000,0.0150,0.0000,29,0.0000
+seed_byteswapped_words,MT 初始化：密钥每个字字节顺序颠倒,hex32,first,40,0.0000,0.0000,0.0000,0.0000,3,0.0000
+seed_byteswapped_words,MT 初始化：密钥每个字字节顺序颠倒,hex32,later,420,0.0500,0.0000,0.0024,0.0000,29,0.0000
+seed_reversed_words,MT 初始化：密钥字的顺序反过来,base64,first,40,0.0500,0.0000,0.0000,0.0000,2,0.0000
+seed_reversed_words,MT 初始化：密钥字的顺序反过来,base64,later,401,0.0274,0.0000,0.0050,0.0000,29,0.0000
+seed_reversed_words,MT 初始化：密钥字的顺序反过来,hex32,first,40,0.0250,0.0000,0.0250,0.0000,3,0.0000
+seed_reversed_words,MT 初始化：密钥字的顺序反过来,hex32,later,420,0.0286,0.0000,0.0119,0.0000,29,0.0000
+stream_restart_each_kyoku,随机数流：每局重新初始化 MT（不接着上一局往下取）,base64,first,40,1.0000,1.0000,1.0000,1.0000,2,1.0000
+stream_restart_each_kyoku,随机数流：每局重新初始化 MT（不接着上一局往下取）,base64,later,401,0.0299,0.0000,0.0175,0.0000,29,0.0000
+stream_restart_each_kyoku,随机数流：每局重新初始化 MT（不接着上一局往下取）,hex32,first,40,1.0000,1.0000,1.0000,1.0000,3,1.0000
+stream_restart_each_kyoku,随机数流：每局重新初始化 MT（不接着上一局往下取）,hex32,later,420,0.0310,0.0000,0.0024,0.0000,29,0.0000
+stream_289_per_kyoku,随机数流：每局消耗 289 个字（多 1 个）,base64,first,40,1.0000,1.0000,1.0000,1.0000,2,1.0000
+stream_289_per_kyoku,随机数流：每局消耗 289 个字（多 1 个）,base64,later,401,0.0274,0.0000,0.0050,0.0000,29,0.0000
+stream_289_per_kyoku,随机数流：每局消耗 289 个字（多 1 个）,hex32,first,40,1.0000,1.0000,1.0000,1.0000,3,1.0000
+stream_289_per_kyoku,随机数流：每局消耗 289 个字（多 1 个）,hex32,later,420,0.0190,0.0000,0.0048,0.0000,29,0.0345
+stream_576_per_kyoku,随机数流：每局消耗 576 个字（只用前 288 个）,base64,first,40,1.0000,1.0000,1.0000,1.0000,2,1.0000
+stream_576_per_kyoku,随机数流：每局消耗 576 个字（只用前 288 个）,base64,later,401,0.0324,0.0000,0.0000,0.0000,29,0.0000
+stream_576_per_kyoku,随机数流：每局消耗 576 个字（只用前 288 个）,hex32,first,40,1.0000,1.0000,1.0000,1.0000,3,1.0000
+stream_576_per_kyoku,随机数流：每局消耗 576 个字（只用前 288 个）,hex32,later,420,0.0405,0.0000,0.0000,0.0000,29,0.0000
+hash_chunk32_bigendian_pack,SHA-512 输入：32 个字按大端打包,base64,first,40,0.0500,0.0000,0.0000,0.0000,2,0.0000
+hash_chunk32_bigendian_pack,SHA-512 输入：32 个字按大端打包,base64,later,401,0.0424,0.0000,0.0050,0.0000,29,0.0000
+hash_chunk32_bigendian_pack,SHA-512 输入：32 个字按大端打包,hex32,first,40,0.0250,0.0000,0.0000,0.0000,3,0.0000
+hash_chunk32_bigendian_pack,SHA-512 输入：32 个字按大端打包,hex32,later,420,0.0286,0.0000,0.0095,0.0000,29,0.0000
+hash_digest_bigendian_words,SHA-512 输出：摘要按大端取 32 位字,base64,first,40,0.2250,0.0000,0.0250,0.0000,2,0.0000
+hash_digest_bigendian_words,SHA-512 输出：摘要按大端取 32 位字,base64,later,401,0.2843,0.0000,0.0100,0.0000,29,0.1379
+hash_digest_bigendian_words,SHA-512 输出：摘要按大端取 32 位字,hex32,first,40,0.1500,0.0000,0.0000,0.0000,3,0.0000
+hash_digest_bigendian_words,SHA-512 输出：摘要按大端取 32 位字,hex32,later,420,0.2762,0.0000,0.0214,0.0000,29,0.1724
+hash_chunk16,SHA-512 输入：每块 16 个字（18 块）,base64,first,40,0.0250,0.0000,0.0000,0.0000,2,0.0000
+hash_chunk16,SHA-512 输入：每块 16 个字（18 块）,base64,later,401,0.0324,0.0000,0.0025,0.0000,29,0.0000
+hash_chunk16,SHA-512 输入：每块 16 个字（18 块）,hex32,first,40,0.0000,0.0000,0.0250,0.0000,3,0.0000
+hash_chunk16,SHA-512 输入：每块 16 个字（18 块）,hex32,later,420,0.0167,0.0000,0.0071,0.0000,29,0.0000
+hash_sha256,哈希换成 SHA-256（每块 16 个字，18 块，共 144 个字）,base64,first,40,0.0000,0.0000,0.0000,0.0000,2,0.0000
+hash_sha256,哈希换成 SHA-256（每块 16 个字，18 块，共 144 个字）,base64,later,401,0.0324,0.0000,0.0125,0.0000,29,0.0000
+hash_sha256,哈希换成 SHA-256（每块 16 个字，18 块，共 144 个字）,hex32,first,40,0.0250,0.0000,0.0000,0.0000,3,0.0000
+hash_sha256,哈希换成 SHA-256（每块 16 个字，18 块，共 144 个字）,hex32,later,420,0.0333,0.0000,0.0071,0.0000,29,0.0000
+hash_none_raw_mt,不做哈希，直接用 MT 的输出,base64,first,40,0.0500,0.0000,0.0000,0.0000,2,0.0000
+hash_none_raw_mt,不做哈希，直接用 MT 的输出,base64,later,401,0.0299,0.0000,0.0025,0.0000,29,0.0000
+hash_none_raw_mt,不做哈希，直接用 MT 的输出,hex32,first,40,0.0750,0.0000,0.0000,0.0000,3,0.0000
+hash_none_raw_mt,不做哈希，直接用 MT 的输出,hex32,later,420,0.0238,0.0000,0.0048,0.0000,29,0.0000
+shuffle_descending,洗牌：从后往前的标准 Fisher-Yates，j = rnd[k] mod (i+1),base64,first,40,1.0000,0.0000,0.0250,0.0000,2,0.0000
+shuffle_descending,洗牌：从后往前的标准 Fisher-Yates，j = rnd[k] mod (i+1),base64,later,401,1.0000,0.0000,0.0125,0.0000,29,0.0000
+shuffle_descending,洗牌：从后往前的标准 Fisher-Yates，j = rnd[k] mod (i+1),hex32,first,40,1.0000,0.0000,0.0500,0.0000,3,0.0000
+shuffle_descending,洗牌：从后往前的标准 Fisher-Yates，j = rnd[k] mod (i+1),hex32,later,420,1.0000,0.0000,0.0024,0.0000,29,0.0000
+shuffle_mod136,洗牌：从前往后，j = rnd[i] mod 136（模数不收缩）,base64,first,40,1.0000,0.0000,0.0000,0.0000,2,0.0000
+shuffle_mod136,洗牌：从前往后，j = rnd[i] mod 136（模数不收缩）,base64,later,401,1.0000,0.0000,0.0000,0.0000,29,0.0345
+shuffle_mod136,洗牌：从前往后，j = rnd[i] mod 136（模数不收缩）,hex32,first,40,1.0000,0.0000,0.0000,0.0000,3,0.6667
+shuffle_mod136,洗牌：从前往后，j = rnd[i] mod 136（模数不收缩）,hex32,later,420,1.0000,0.0000,0.0214,0.0000,29,0.3103
+shuffle_reversed_rnd,洗牌：从前往后，但随机数按反序取,base64,first,40,1.0000,0.0000,0.0000,0.0000,2,0.0000
+shuffle_reversed_rnd,洗牌：从前往后，但随机数按反序取,base64,later,401,1.0000,0.0000,0.0075,0.0000,29,0.0000
+shuffle_reversed_rnd,洗牌：从前往后，但随机数按反序取,hex32,first,40,1.0000,0.0000,0.0000,0.0000,3,0.0000
+shuffle_reversed_rnd,洗牌：从前往后，但随机数按反序取,hex32,later,420,1.0000,0.0000,0.0143,0.0000,29,0.0000
+dice_rnd136_137,骰子取 rnd[136]、rnd[137],base64,first,40,0.0500,1.0000,1.0000,1.0000,2,1.0000
+dice_rnd136_137,骰子取 rnd[136]、rnd[137],base64,later,401,0.0175,1.0000,1.0000,1.0000,29,1.0000
+dice_rnd136_137,骰子取 rnd[136]、rnd[137],hex32,first,40,0.1000,1.0000,1.0000,1.0000,3,1.0000
+dice_rnd136_137,骰子取 rnd[136]、rnd[137],hex32,later,420,0.0429,1.0000,1.0000,1.0000,29,1.0000
+dice_rnd0_1,骰子取 rnd[0]、rnd[1],base64,first,40,0.0250,1.0000,1.0000,1.0000,2,1.0000
+dice_rnd0_1,骰子取 rnd[0]、rnd[1],base64,later,401,0.0274,1.0000,1.0000,1.0000,29,1.0000
+dice_rnd0_1,骰子取 rnd[0]、rnd[1],hex32,first,40,0.0500,1.0000,1.0000,1.0000,3,1.0000
+dice_rnd0_1,骰子取 rnd[0]、rnd[1],hex32,later,420,0.0310,1.0000,1.0000,1.0000,29,1.0000
+dice_rnd134_135,骰子取 rnd[134]、rnd[135],base64,first,40,0.0250,1.0000,1.0000,1.0000,2,1.0000
+dice_rnd134_135,骰子取 rnd[134]、rnd[135],base64,later,401,0.0324,1.0000,1.0000,1.0000,29,1.0000
+dice_rnd134_135,骰子取 rnd[134]、rnd[135],hex32,first,40,0.0250,1.0000,1.0000,1.0000,3,1.0000
+dice_rnd134_135,骰子取 rnd[134]、rnd[135],hex32,later,420,0.0190,1.0000,1.0000,1.0000,29,1.0000
+pos_deal_from_low_end,位置：配牌从最低下标往上发,base64,first,40,1.0000,0.0000,1.0000,1.0000,2,1.0000
+pos_deal_from_low_end,位置：配牌从最低下标往上发,base64,later,401,1.0000,0.0000,1.0000,1.0000,29,1.0000
+pos_deal_from_low_end,位置：配牌从最低下标往上发,hex32,first,40,1.0000,0.0000,1.0000,1.0000,3,1.0000
+pos_deal_from_low_end,位置：配牌从最低下标往上发,hex32,later,420,1.0000,0.0000,1.0000,1.0000,29,1.0000
+pos_deal_absolute_seat,位置：配牌块按绝对座位而不是相对亲家,base64,first,40,1.0000,1.0000,1.0000,1.0000,2,1.0000
+pos_deal_absolute_seat,位置：配牌块按绝对座位而不是相对亲家,base64,later,401,1.0000,0.1646,1.0000,1.0000,29,1.0000
+pos_deal_absolute_seat,位置：配牌块按绝对座位而不是相对亲家,hex32,first,40,1.0000,1.0000,1.0000,1.0000,3,1.0000
+pos_deal_absolute_seat,位置：配牌块按绝对座位而不是相对亲家,hex32,later,420,1.0000,0.2071,1.0000,1.0000,29,1.0000
+pos_deal_13_contiguous,位置：每家 13 枚连续,base64,first,40,1.0000,0.0000,1.0000,1.0000,2,1.0000
+pos_deal_13_contiguous,位置：每家 13 枚连续,base64,later,401,1.0000,0.0000,1.0000,1.0000,29,1.0000
+pos_deal_13_contiguous,位置：每家 13 枚连续,hex32,first,40,1.0000,0.0000,1.0000,1.0000,3,1.0000
+pos_deal_13_contiguous,位置：每家 13 枚连续,hex32,later,420,1.0000,0.0000,1.0000,1.0000,29,1.0000
+pos_draw_from_low_live_end,位置：普通摸牌从活牌低端往上取（w[52+j]）,base64,first,40,1.0000,1.0000,1.0000,0.0000,2,1.0000
+pos_draw_from_low_live_end,位置：普通摸牌从活牌低端往上取（w[52+j]）,base64,later,401,1.0000,1.0000,1.0000,0.0000,29,1.0000
+pos_draw_from_low_live_end,位置：普通摸牌从活牌低端往上取（w[52+j]）,hex32,first,40,1.0000,1.0000,1.0000,0.0000,3,1.0000
+pos_draw_from_low_live_end,位置：普通摸牌从活牌低端往上取（w[52+j]）,hex32,later,420,1.0000,1.0000,1.0000,0.0000,29,1.0000
+pos_dead_wall_other_layout,位置：王牌版本用反（base64 格式用十六进制格式的王牌布局，反之亦然）,base64,first,40,1.0000,1.0000,0.0000,1.0000,2,0.0000
+pos_dead_wall_other_layout,位置：王牌版本用反（base64 格式用十六进制格式的王牌布局，反之亦然）,base64,later,401,1.0000,1.0000,0.0000,1.0000,29,0.0000
+pos_dead_wall_other_layout,位置：王牌版本用反（base64 格式用十六进制格式的王牌布局，反之亦然）,hex32,first,40,1.0000,1.0000,0.0000,1.0000,3,0.0000
+pos_dead_wall_other_layout,位置：王牌版本用反（base64 格式用十六进制格式的王牌布局，反之亦然）,hex32,later,420,1.0000,1.0000,0.0000,1.0000,29,0.0000

@@ -1,0 +1,39 @@
+test,stat,df,p,p_lower_tail,note
+pos_id136,18290.1,18225,0.365373,0.634627,N=24790476
+pos_id136_row_ks,0.605289,0,0.605289,,KS of 136 row p-values
+pos_id136_col_ks,0.423356,0,0.423356,,KS of column p-values
+pos_type34,4439.65,4455,0.561864,0.438136,N=24790476
+pos_type34_row_ks,0.830142,0,0.830142,,KS of 136 row p-values
+pos_type34_col_ks,0.870134,0,0.870134,,KS of column p-values
+pos_type37,4881.76,4860,0.410154,0.589846,N=24790476
+pos_type37_row_ks,0.115577,0,0.115577,,KS of 136 row p-values
+pos_type37_col_ks,0.988577,0,0.988577,,KS of column p-values
+pair_type_family,8927.35,9044,0.806788,0.193212,mean=9180 var=18636 c=1.01504
+pair_type_lag1_z,1.67997,0,0.0929629,,adjacent positions pooled
+pair_type_lag_maxabs,3.68116,0,0.0313442,,"argmax lag 60, Bonferroni over 135 lags"
+pair_suit_family,9197.21,9134,0.317544,0.682456,mean=9180 var=18453 c=1.00508
+pair_suit_lag1_z,0.301087,0,0.763348,,adjacent positions pooled
+pair_suit_lag_maxabs,2.9262,0,0.463228,,"argmax lag 72, Bonferroni over 135 lags"
+hand_suit_block0,539.09,520,0.272433,0.727567,bins=521
+hand_suit_block1,505.661,520,0.665694,0.334306,bins=521
+hand_suit_block2,465.546,520,0.95823,0.04177,bins=521
+hand_suit_block3,511.116,520,0.601159,0.398841,bins=521
+hand_distinct_block0,10.9867,7,0.139198,0.860802,bins=8
+hand_distinct_block1,8.35296,7,0.302501,0.697499,bins=8
+hand_distinct_block2,3.0305,7,0.882167,0.117833,bins=8
+hand_distinct_block3,3.5923,7,0.825354,0.174646,bins=8
+shanten_by_block,11.7567,18,0.859542,0.140458,cols=7
+shanten_by_seat,14.6476,18,0.686005,0.313995,cols=7
+dice_joint_uniform,27.755,35,0.803139,0.196861,
+dice_d0_uniform,11.9746,5,0.0351377,0.964862,
+dice_d1_uniform,6.75986,5,0.239121,0.760879,
+dice_independence,9.02128,25,0.998568,0.00143211,
+dice_sum_triangular,4.38001,10,0.92858,0.0714199,
+consec_same_game_lag1_id_z,-0.309899,0,0.756637,,pairs=22469958
+consec_same_game_lag1_type_z,1.11081,0,0.266651,,pairs=22469958
+consec_same_game_lag2_id_z,0.657396,0,0.510926,,pairs=20150409
+consec_same_game_lag2_type_z,1.55312,0,0.120394,,pairs=20150409
+consec_same_game_lag3_id_z,0.287456,0,0.773763,,pairs=17835891
+consec_same_game_lag3_type_z,-0.628028,0,0.529986,,pairs=17835891
+consec_cross_game_lag1_id_z,-0.763464,0,0.445187,,pairs=2320502
+consec_cross_game_lag1_type_z,0.791394,0,0.428714,,pairs=2320502

@@ -1,0 +1,25 @@
+statistic_family,group,cell,real,rep_mean,rep_sd,n_rep_at_least_as_extreme,n_rep
+slot0,all,3p,-3.03122,0.153806,0.808135,0,30
+slot0,all,4p,-0.972776,-0.0328608,0.812195,4,30
+slot0,all,min over 34 types,-3.03122,-2.12445,0.529092,2,30
+slot0,all,sum z^2 over 34 types,33.8757,30.6553,6.65839,10,30
+slot0,no_win,3p,0.237112,-0.153235,1.10778,18,30
+slot0,no_win,4p,-0.239685,0.141178,0.869003,10,30
+slot0,no_win,min over 34 types,-2.23936,-2.16275,0.508577,10,30
+slot0,no_win,sum z^2 over 34 types,29.7902,32.9654,8.11934,17,30
+slot0,win_no_riichi,3p,-1.58097,0.303149,0.866241,0,30
+slot0,win_no_riichi,4p,0.260132,0.083019,0.916535,16,30
+slot0,win_no_riichi,min over 34 types,-1.58097,-2.076,0.460302,28,30
+slot0,win_no_riichi,sum z^2 over 34 types,25.7361,32.9292,7.68477,23,30
+slot0,riichi_win,3p,-3.46495,-0.00125795,0.995373,0,30
+slot0,riichi_win,4p,-1.83358,-0.256389,0.975893,2,30
+slot0,riichi_win,min over 34 types,-3.46495,-2.22962,0.521029,0,30
+slot0,riichi_win,sum z^2 over 34 types,46.2514,34.7238,8.38695,3,30
+slot0,not_riichi_win,3p,-1.26229,0.189267,0.769228,0,30
+slot0,not_riichi_win,4p,0.108663,0.141707,0.884543,14,30
+slot0,not_riichi_win,min over 34 types,-1.70293,-2.11344,0.555034,23,30
+slot0,not_riichi_win,sum z^2 over 34 types,28.5538,31.5289,7.62796,17,30
+nodes,all,3p,-4.02393,-0.0111021,1.03153,0,30
+nodes,all,4p,-1.88946,-0.256518,0.956334,2,30
+nodes,all,min over 34 types,-4.02393,-2.26879,0.606358,0,30
+nodes,all,sum z^2 over 34 types,48.3804,34.6572,8.47871,2,30

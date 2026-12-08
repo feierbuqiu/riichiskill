@@ -1,0 +1,1 @@
+{"set": "main", "eval_years": [2023], "val_years": [2020, 2021, 2022], "eval_tag": "LC_L1cls_main_eval", "games": 60000, "note": "只在评价期第一个年份的前若干个对局上评价（99_run_sub.sh）"}

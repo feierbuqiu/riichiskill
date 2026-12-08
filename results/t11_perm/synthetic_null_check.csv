@@ -1,0 +1,5 @@
+statistic,sizes_from,n_features,n_accounts,n_seats,n_rep,z_mean,z_sd,z_analytic_center,r2_mean,r2_sd,r2_analytic_center,frac_absz_ge_2,frac_absz_ge_2_5
+holdout_improvement_z,Tenhou 2025 account sizes,4,2133,520882,200,-0.9138961,1.047116,-1.036995,-1.506762e-05,1.854789e-05,-1.593727e-05,0.165,0.065
+holdout_improvement_z,Tenhou 2023-2024 account sizes,5,3295,1352588,200,-1.115829,0.9613784,-1.10426,-8.019921e-06,7.902456e-06,-7.302714e-06,0.19,0.1
+oof10_cluster_z,Throne 2026 account sizes,4,1258,46848,200,-1.083885,1.53654,,-0.0001531821,7.603044e-05,,0.26,0.18
+oof10_cluster_z,Jade Jan-Aug 2024 account sizes,4,23360,992271,100,-0.9475192,1.651186,,-6.670617e-06,3.781488e-06,,0.28,0.17

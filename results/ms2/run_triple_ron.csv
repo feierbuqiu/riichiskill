@@ -1,0 +1,14 @@
+pack,games_with_triple_ron,kyoku_with_triple_ron,games_engine_ok_keeping_either_2nd_or_3rd_winner,games_engine_ok_only_keeping_2nd_winner,games_engine_ok_only_keeping_3rd_winner,games_engine_error_either_way,games_engine_ok_keeping_the_riichi_winner(main),games_engine_error_keeping_the_riichi_winner(main)
+jade-2019,7,7,5,1,1,0,7,0
+throne-2019,4,4,4,0,0,0,4,0
+jade-2020,15,15,11,3,1,0,15,0
+throne-2020,7,7,6,0,1,0,7,0
+jade-2021,0,0,0,0,0,0,0,0
+throne-2021,18,18,16,2,0,0,18,0
+jade-2022,0,0,0,0,0,0,0,0
+throne-2022,45,45,36,6,3,0,45,0
+jade-2023,0,0,0,0,0,0,0,0
+throne-2023,103,103,73,16,14,0,103,0
+jade-2024,0,0,0,0,0,0,0,0
+throne-2024,115,116,93,12,10,0,115,0
+total,314,315,244,40,30,0,314,0

@@ -1,0 +1,7 @@
+family,n_cells,mean_z,sd_z,n_abs_gt3,exp_abs_gt3,n_abs_gt4,exp_abs_gt4,max_abs_z
+"slot cells (group x flag x slot x type34, V>=25), pooled",2822,-0.000505092,1.00654,11,7.61882,0,0.178752,3.69521
+"ura0 revealed (riichi_win), 34 types, pooled",34,-0.000254055,1.18387,1,0.0917931,0,0.00215364,3.46495
+"ura0 revealed (riichi_win), 34 types x 16 years",544,-8.59292e-05,1.05572,2,1.46869,0,0.0344583,3.00736
+"ura0 not_riichi_win, 34 types x 16 years",544,-7.57957e-05,1.01327,2,1.46869,0,0.0344583,3.61844
+"ura0 all kyoku, 34 types x 16 years",544,-2.92705e-05,1.02813,4,1.46869,0,0.0344583,3.83499
+"position cells fmt0 (group x position x type34, V>=25), pooled",8160,0.000176065,1.01301,27,22.0303,1,0.516875,4.18509

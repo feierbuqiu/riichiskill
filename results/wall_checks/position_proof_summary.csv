@@ -1,0 +1,22 @@
+item,j,n_observed_all_years,positions_seen_across_years,min_over_years_of_top1_share,years_with_a_single_position
+rinshan,0,1899758,0/1,0.8793,15/16
+rinshan,1,107013,0/1,0.8810,15/16
+rinshan,2,5066,2/3,0.8837,15/16
+rinshan,3,327,2/3,0.7500,14/15
+"dora_indicator (opening j=0, kan-dora j>=1)",0,24790476,4/5,0.8881,15/16
+"dora_indicator (opening j=0, kan-dora j>=1)",1,1875937,6/7,0.8793,15/16
+"dora_indicator (opening j=0, kan-dora j>=1)",2,105004,8/9,0.8821,15/16
+"dora_indicator (opening j=0, kan-dora j>=1)",3,4960,10/11,0.8819,15/16
+"dora_indicator (opening j=0, kan-dora j>=1)",4,324,12/13,0.7500,14/15
+ura_indicator (agari tag),0,8363302,4/5,0.8862,15/16
+ura_indicator (agari tag),1,458778,6/7,0.8768,15/16
+ura_indicator (agari tag),2,16734,8/9,0.8879,15/16
+ura_indicator (agari tag),3,487,10/11,0.9375,14/15
+ura_indicator (agari tag),4,4,12,1.0000,4/4
+agari_dora_indicator (agari tag),0,20903796,4/5,0.8876,15/16
+agari_dora_indicator (agari tag),1,1374896,6/7,0.8772,15/16
+agari_dora_indicator (agari tag),2,63656,8/9,0.8757,15/16
+agari_dora_indicator (agari tag),3,2374,10/11,0.8710,15/16
+agari_dora_indicator (agari tag),4,14,13,1.0000,9/9
+
+"normal draws, all years",1152361868,1152361868,1.000000

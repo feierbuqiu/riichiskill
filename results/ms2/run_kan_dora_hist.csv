@@ -1,0 +1,11 @@
+n_kan,n_dora_events,kyoku,relation
+0,0,7755759,equal
+1,0,10129,fewer_dora_events_than_kans
+1,1,655692,equal
+2,0,13,fewer_dora_events_than_kans
+2,1,1076,fewer_dora_events_than_kans
+2,2,41675,equal
+3,2,63,fewer_dora_events_than_kans
+3,3,2248,equal
+4,3,3,fewer_dora_events_than_kans
+4,4,151,equal

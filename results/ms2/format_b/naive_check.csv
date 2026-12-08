@@ -1,0 +1,16 @@
+category,comparisons,mismatches
+games,200,0
+kyoku_count,200,0
+flags,200,0
+header,2112,0
+hands,2112,0
+events,2112,0
+melds,2112,0
+hora,2112,0
+ryukyoku,0,0
+states,211089,0
+state_hands,211089,0
+nodes,2112,0
+kan_dora_extra,2112,0
+triple_ron_flag,2112,0
+naive_replay_raised_exception,200,0

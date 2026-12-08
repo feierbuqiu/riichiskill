@@ -1,0 +1,4 @@
+set,accounts,seats,seats_with_L,per_game_var_raw,per_game_var_cor,acc100,within_raw_acc100,within_cor_acc100,blocks,within_cor_blocks,mean_resid_var_acc100,within_raw_true_acc100,mean_resid_var_all,ratio_cor_to_raw_acc100
+"final score, new table (cut at 2024-08-19)",83962,7121551,7121551,17434.3506,10394.8907,21655,17182.2076,10201.197,185556,10324.3667,103.501,17285.7087,104.7341,0.5902
+truncated score on the same rows (coefficient-C correction),83962,7121551,7121551,16981.8544,10583.9781,21655,16766.2936,10411.2881,185556,10519.3433,,,,0.621
+"reconstructed final score, unit-coefficient correction",94558,8465675,8465675,17465.3357,10412.2366,26050,17256.0768,10251.4674,216577,10344.9892,103.3885,17359.4653,104.4256,0.5905

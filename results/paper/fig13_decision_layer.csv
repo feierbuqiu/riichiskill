@@ -1,0 +1,13 @@
+predictor,label,N,predictable_variance,ci_low,ci_high
+raw,Raw record,200,2.73712,1.74373,3.95152
+raw,Raw record,500,3.27952,2.02549,4.99294
+raw,Raw record,1000,4.6126,2.77092,7.07207
+cor,Luck-corrected record,200,6.76443,5.32988,8.29904
+cor,Luck-corrected record,500,6.59683,4.87234,8.5546
+cor,Luck-corrected record,1000,7.81587,5.49685,10.4001
+tech1,Decision score (single number),200,13.3886,11.3946,15.6615
+tech1,Decision score (single number),500,8.04306,6.28364,10.2067
+tech1,Decision score (single number),1000,5.29315,3.3678,7.62985
+techall,All information combined,200,17.4151,15.2137,19.6187
+techall,All information combined,500,11.8772,9.82029,14.3034
+techall,All information combined,1000,10.6821,8.1965,13.6404

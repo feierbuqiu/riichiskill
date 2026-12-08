@@ -1,0 +1,108 @@
+# RiichiSkill
+
+**Measuring skill from game records in four-player riichi mahjong.**
+
+A single game of riichi mahjong says very little about how well it was played: the spread of one game's result is about fifty times the spread of true playing strength among regular players in a top-tier room. RiichiSkill removes the part of each result that the tiles decided, by a correction that is unbiased by proof for every playing strategy, and turns the corrected results into account-level estimates with honest uncertainty. The method was tested blind on games from two online platforms that stayed sealed until the analysis plans, parameters and code were frozen and hashed.
+
+**Paper:** [Measuring Skill from Game Records in Riichi Mahjong: Provably Unbiased Luck Correction, Account-Level Inference, and Blind Tests on Sealed Data from Two Online Platforms](paper/paper.md) (feierbuqiu, 2026; draft v0.5).
+
+## The method in brief
+
+At every chance event of a game (the seat order, the assignment of the dealt hands to the seats, every draw from the live wall and the dead wall, and every dora, kan-dora and ura-dora indicator) the correction subtracts how much better or worse the realised tile was than the exact average over the tiles nobody had seen:
+
+```math
+L_t = f(H_{t-}, X_t) - \sum_x p_t(x \mid H_{t-})\, f(H_{t-}, x), \qquad \hat Y = Y - \sum_t \beta_{k(t)} L_t .
+```
+
+Here $`Y`$ is the score of one seat in one game, $`H_{t-}`$ is everything any player had seen before the event, $`X_t`$ is the tile that came, $`p_t`$ is its exact conditional law over the unseen tiles, and $`f`$ is a value function fixed in advance. For every strategy of every player and every such $`f`$, the corrected score $`\hat Y`$ has the same expectation as the raw score; a better $`f`$ only removes more noise. Decisions are never corrected, so everything a player chose, and everything the opponents chose, stays in the score.
+
+## Results
+
+| | Tenhou, average rank | Mahjong Soul, Throne Room | Mahjong Soul, Jade Room |
+|---|---:|---:|---:|
+| Single-game variance after correction on the sealed games, as a share of the raw variance | 0.5034 | 0.5047 | 0.6203 (2025) and 0.6204 (2026); 0.5904 after unsealing, with reconstructed final scores |
+| Games needed for a given precision in a fixed group of players, divided by | — | 1.93× | 1.67× (old-format logs), 1.85× (complete logs) |
+
+- **Exactness.** On an exhaustively enumerated toy game (34,650 shuffles) the largest difference between corrected and raw expectations is $`2.1 \times 10^{-16}`$, and all five deliberately planted errors are detected.
+- **Scale.** 2.32 million Tenhou and 3.07 million Mahjong Soul games were replayed and checked tile by tile, with one inconsistent Tenhou game and 301 Mahjong Soul games (0.0098%) excluded, and 24.8 million Tenhou walls were reconstructed from their seeds with zero mismatches.
+- **Blind tests.** 1.23 million games from 2025–2026 stayed sealed until the analysis plans, parameters and code were frozen and hashed. The removed luck could not be predicted by any pre-game predictor tested, and the 80% and 95% prediction intervals for future account averages stayed inside their pre-registered coverage bands in every pre-registered cell (32 on Tenhou, 6 in the Throne Room).
+- **Negative results, reported in full.** One year ahead, pairs predicted with at least 70% confidence were ordered correctly 4 to 7 percentage points less often than predicted on Tenhou, and 10.5 percentage points less often in the Throne Room; superiority over dan, rating and stable dan was significant in 2 of 6 pre-registered comparisons; one pre-registered zero-mean check failed because the sealed script omitted a centring step; a decision-level skill score did not outperform the luck-corrected record in the clean blind test; and the blind test exposed a seat-linkage defect in the Jade Room records from 20 August 2024 onwards.
+
+## Repository layout
+
+| Folder | Contents |
+|---|---|
+| [`paper/`](paper/) | The manuscript, its figures (PNG and vector PDF), its licence and the [record of versions and errata](paper/CHANGELOG.md) |
+| [`src/riichiskill/`](src/riichiskill/) | The library: replay engine and chance nodes, exact conditional laws, value networks (architecture and training code), luck corrections, account-level inference, the resampling simulator and the exhaustive toy game |
+| [`scripts/`](scripts/) | The analysis scripts cited in the paper's reproduction map (Appendix D) |
+| [`tests/`](tests/) | Tests that run without any game records |
+| [`results/`](results/) | The aggregate tables behind every table and figure of the paper |
+| [`docs/`](docs/) | The frozen validation protocol and estimand specification, and the working proofs |
+
+## Not included
+
+- **Game records and game identifiers.** None are redistributed; every table about real accounts aggregates at least 20 accounts, and no individual estimate or ranking is published.
+- **Trained weights.** The value networks were trained on Tenhou records, whose conditions of use do not allow applying them to services that do not require play on Tenhou. Their SHA-256 digests are in [`results/freeze/`](results/freeze/), and the training code is included.
+- **The per-decision network of the decision layer.** A network that scores every legal discard would be a discard model, so neither its code nor its weights are released. The evaluation framework and the playing-style statistics, which contain no model, are included.
+- **Readers for the raw archives and the account catalogue.** They are specific to how the records were obtained. The library reads standard per-game mjai event streams and Tenhou XML.
+
+## Getting started
+
+The code was developed and tested with Python 3.12 on Linux, with numpy 2.5, numba 0.68, scipy 1.18, pyarrow 26, polars 2.2, mahjong 2.3, torch 2.15, pytest 9.2 and hypothesis 6.170; the figures were drawn with matplotlib.
+
+```bash
+git clone https://github.com/feierbuqiu/riichiskill.git
+cd riichiskill
+pip install -e ".[test,figures]"
+pytest
+```
+
+Compiled numba kernels and intermediate files are kept under `~/riichiskill/`. Three things run without any game records:
+
+```bash
+python scripts/toy/10_exact_checks.py   # exactness on the exhaustive toy game (about 15 minutes)
+python scripts/rep/run_rep0_league.py   # simulated league with known true levels (seed 20261205)
+python scripts/paper/make_figures.py    # every figure of the paper, from the tables in results/paper/
+```
+
+To replay a game of your own, give the engine one game as an mjai event stream (one JSON event per line):
+
+```python
+from riichiskill.replay import api
+
+game = api.parse_bytes(open("game.mjai.jsonl", "rb").read())
+nodes = api.extract_nodes(game)   # every chance node in time order: kind, seat, outcome and unseen-tile counts
+law = api.node_probs(nodes)       # its exact conditional law over the 37 tile kinds
+```
+
+The corrections themselves need value functions; [`src/riichiskill/luck2/`](src/riichiskill/luck2/) and [`scripts/luck2/`](scripts/luck2/) hold the network definitions and the training procedure used in the paper.
+
+## Responsible use
+
+- Please cite the paper when you use the code or the results.
+- Do not publish rankings of named players without their consent.
+- Do not use this work for automated play or real-time assistance.
+- When you work with a platform's game records, follow that platform's rules; for Tenhou, see the section on using game records in the [Tenhou manual](https://tenhou.net/man/).
+
+This project is independent of every game platform and its operator, and it contains no game records.
+
+## Licence
+
+The source code is licensed under the [MIT License](LICENSE). The paper, its figures and the result tables are licensed under [CC BY-ND 4.0](paper/LICENSE.md), with an additional permission to publish faithful translations.
+
+## Citation
+
+```bibtex
+@misc{feierbuqiu2026riichiskill,
+  author       = {feierbuqiu},
+  title        = {Measuring Skill from Game Records in Riichi Mahjong: Provably Unbiased Luck Correction,
+                  Account-Level Inference, and Blind Tests on Sealed Data from Two Online Platforms},
+  year         = {2026},
+  howpublished = {\url{https://github.com/feierbuqiu/riichiskill}},
+  note         = {Draft v0.5}
+}
+```
+
+## Contact
+
+Questions, corrections and requests: please [open an issue](https://github.com/feierbuqiu/riichiskill/issues) and mention @feierbuqiu.

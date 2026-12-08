@@ -1,0 +1,8 @@
+kan_type,events_between_kan_and_dora_in_mjai,types_of_those_events(up_to_3),count_majsoul_all,count_majsoul_jade,count_majsoul_throne,count_tenhou
+ankan,0,(dora right after the kan),405299,21269,384030,1105947
+daiminkan,1,tsumo,70453,7026,63427,145945
+daiminkan,2,tsumo>kakan,473,37,436,949
+kakan,1,tsumo,268305,16842,251463,726104
+kakan,2,dora>tsumo,1737,110,1627,4337
+kakan,2,tsumo>kakan,1330,76,1254,3532
+kakan,3+,dora>tsumo>kakan,4,0,4,15

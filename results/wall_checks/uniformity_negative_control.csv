@@ -1,0 +1,39 @@
+test,stat,df,p,note
+pos_id136,3.54819e+06,18225,0,N=2000000
+pos_id136_row_ks,1.37955e-290,0,1.38e-290,KS of 136 row p-values
+pos_id136_col_ks,1.37955e-290,0,1.38e-290,KS of column p-values
+pos_type34,3.36776e+06,4455,0,N=2000000
+pos_type34_row_ks,1.37955e-290,0,1.38e-290,KS of 136 row p-values
+pos_type34_col_ks,0,0,0,KS of column p-values
+pos_type37,3.37467e+06,4860,0,N=2000000
+pos_type37_row_ks,1.37955e-290,0,1.38e-290,KS of 136 row p-values
+pos_type37_col_ks,0,0,0,KS of column p-values
+pair_type_family,29171.2,9044,0,mean=9180 var=18636 c=1.01504
+pair_type_lag1_z,30.8201,0,1.41e-208,adjacent positions pooled
+pair_type_lag_maxabs,31.7116,0,1.45e-218,"argmax lag 2, Bonferroni over 135 lags"
+pair_suit_family,706252,9134,0,mean=9180 var=18453 c=1.00508
+pair_suit_lag1_z,73.8014,0,0,adjacent positions pooled
+pair_suit_lag_maxabs,73.8014,0,0,"argmax lag 1, Bonferroni over 135 lags"
+hand_suit_block0,103986,462,0,bins=463
+hand_suit_block1,128743,462,0,bins=463
+hand_suit_block2,155862,462,0,bins=463
+hand_suit_block3,171529,462,0,bins=463
+hand_distinct_block0,59.4079,6,5.937e-11,bins=7
+hand_distinct_block1,135.834,6,7.583e-27,bins=7
+hand_distinct_block2,168.204,6,1.081e-33,bins=7
+hand_distinct_block3,190.863,6,1.667e-38,bins=7
+shanten_by_block,191.258,18,5.565e-31,cols=7
+shanten_by_seat,16.4322,18,0.5624,cols=7
+dice_joint_uniform,18.1301,35,0.9917,
+dice_d0_uniform,1.39606,5,0.9247,
+dice_d1_uniform,5.19863,5,0.3921,
+dice_independence,11.5367,25,0.9899,
+dice_sum_triangular,5.19944,10,0.8775,
+consec_same_game_lag1_id_z,18.522,0,1.374e-76,pairs=1818182
+consec_same_game_lag1_type_z,33.9735,0,5.493e-253,pairs=1818182
+consec_same_game_lag2_id_z,18.112,0,2.561e-73,pairs=1636364
+consec_same_game_lag2_type_z,33.3545,0,6.268e-244,pairs=1636364
+consec_same_game_lag3_id_z,17.8766,0,1.794e-71,pairs=1454546
+consec_same_game_lag3_type_z,32.3818,0,4.955e-230,pairs=1454546
+consec_cross_game_lag1_id_z,6.15383,0,7.563e-10,pairs=181818
+consec_cross_game_lag1_type_z,10.2163,0,1.675e-24,pairs=181818

@@ -1,0 +1,7 @@
+test,variance_ratio,jackknife_se,preregistered_low,preregistered_high,games
+"Tenhou 2025, average rank",0.5034,0.00111,0.48,0.54,139876
+"Tenhou 2025, 7-dan net points",0.5156,0.00122,0.49,0.55,139876
+"Tenhou 2025, 10-dan net points",0.5207,0.00127,0.5,0.56,139876
+"Throne 2026, rank-point score",0.5047,nan,0.49,0.56,23178
+"Jade 2025, truncated score",0.6203,nan,0.59,0.66,934144
+"Jade 2026, truncated score",0.6204,nan,0.59,0.66,86222

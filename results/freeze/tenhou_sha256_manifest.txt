@@ -1,0 +1,17 @@
+# RiichiSkill DOC-4-TH 天凤凤凰桌 2025–2026 封存盲测冻结承诺清单（SHA-256）
+# generated_utc: 2026-12-05T14:33:09Z
+# format: sha256	bytes	tag	path
+fdfe51f48236e402a93d362bfe82e831211338bbc901d83229181b1fc55ef8e5	15394	doc:protocol	docs/验证方案_v1.md
+98a145906f7621d3fd8362c307dfabd645c78d50d57706deb9f3700c891d4eb3	10493	doc:estimand	docs/定义与被估量规格_v2.md
+a837b08a60bc065d4ee4c0960db2b016399874ba39c7ab089e88f47864c64ed3	630742	model:G3_weights	results/grp/models/G3/weights.npz
+00b602829fb97519f80e45a40dddedaf2c587ffd1cd4fb765e9540b2c55499ae	4073	model:G3_meta	results/grp/models/G3/meta.json
+a5b32ffcff3084c14f71d384acbd99f5e5be6a9f1c7b4e38cee539dfef39c929	21805695	net:L5_main_deal	~/riichiskill/runs/luck_big/nets/L5/main/deal.pt
+bf3332581ea747edac7d1970d5aa1919733cacc3ad347f562980b896633c0000	21415153	net:L5_main_draw	~/riichiskill/runs/luck_big/nets/L5/main/draw.pt
+f8c90e38e10cbf84238e7951f21ad3bbbd0e7aabf5973981321aaf21f0e98b93	3369086	net:L5_main_ind	~/riichiskill/runs/luck_big/nets/L5/main/ind.pt
+b32fb8e8e6d9545d593fc1c628384200d7d14001b958f6c87004b123fb61c165	10387	code:apply3	src/riichiskill/luck2/apply3.py
+7f8444ffc965a41a300e691d73ffe32f2f54c6e44b2635ac61fd87651bf446df	12539	code:ura	src/riichiskill/luck/ura.py
+8413b48b1f1e3e2245aa9285321d3d73b95b33b1db08eeba35940b316393481f	5272	code:hier	src/riichiskill/account/hier.py
+6eb89f0afb1848c23d0b052c7c8fc8004c8ababd217498f2b835955fdd34cea0	8191	code:cs	src/riichiskill/account/cs.py
+6f6bb2ed69ac45b8accd1bef519c0c3457fd1bb612bcf9fb688039b43f069bda	4676	code:checks	src/riichiskill/account/checks.py
+c226e0ba7a6f2e4aaf47a1e62d6e2e6c6f17a0dcf1810f56cba6b18c81ab9e1e	44505	code:sealed_eval_th	scripts/checks/th_sealed_eval.py
+# manifest_body_sha256: d1d2d91d47990803ed33a26477c996cf77b62e59f525e2120b5e1ec14a38221d

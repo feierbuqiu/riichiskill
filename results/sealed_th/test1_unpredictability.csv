@@ -1,0 +1,7 @@
+metric,metric_cn,test,n_seats,n_acc,stat1_name,stat1_val,stat2_name,stat2_val,pass_flag
+7dan_pt,七段配分净PT,pregame_predictability_2025,269898,1789,R2_oos,-4.2e-05,z_improve,-1.774,True
+7dan_pt,七段配分净PT,thm6_first50_low,219408,746,z_sumL,0.95,z_quad,1.636,True
+7dan_pt,七段配分净PT,thm6_first50_high,251581,692,z_sumL,-0.612,z_quad,-0.161,True
+avg_rank,平均顺位,pregame_predictability_2025,269898,1789,R2_oos,-7.1e-05,z_improve,-2.383,True
+avg_rank,平均顺位,thm6_first50_low,290324,791,z_sumL,0.242,z_quad,0.773,True
+avg_rank,平均顺位,thm6_first50_high,180665,647,z_sumL,-0.782,z_quad,1.135,True

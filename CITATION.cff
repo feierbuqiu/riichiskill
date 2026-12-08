@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper."
+title: "RiichiSkill: measuring skill from game records in riichi mahjong"
+type: software
+authors:
+  - name: feierbuqiu
+repository-code: "https://github.com/feierbuqiu/riichiskill"
+license:
+  - MIT
+  - CC-BY-ND-4.0
+keywords:
+  - riichi mahjong
+  - skill measurement
+  - variance reduction
+  - control variates
+  - empirical Bayes
+  - blind testing
+preferred-citation:
+  type: generic
+  title: "Measuring Skill from Game Records in Riichi Mahjong: Provably Unbiased Luck Correction, Account-Level Inference, and Blind Tests on Sealed Data from Two Online Platforms"
+  authors:
+    - name: feierbuqiu
+  year: 2026
+  url: "https://github.com/feierbuqiu/riichiskill/blob/main/paper/paper.md"
+  notes: "Draft v0.5"

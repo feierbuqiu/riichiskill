@@ -1,0 +1,3 @@
+code,error,diagnosis,year,games
+23,tsumogiri,dealer_first_discard_tsumogiri_flag_but_tile_differs_from_first_draw,2019,15
+23,tsumogiri,dealer_first_discard_tsumogiri_flag_but_tile_differs_from_first_draw,2020,7

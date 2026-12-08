@@ -1,0 +1,46 @@
+room,information,N_complete,avg_pair_confidence,reliability_R
+Throne (complete records),Raw record,200,0.6455,0.1948
+Throne (complete records),Raw record,500,0.6807,0.2892
+Throne (complete records),Raw record,1000,0.7101,0.376
+Throne (complete records),Raw record,2000,0.741,0.4716
+Throne (complete records),Raw record,3000,0.7592,0.529
+Throne (complete records),Luck-corrected record (full information),200,0.691,0.3188
+Throne (complete records),Luck-corrected record (full information),500,0.7309,0.4403
+Throne (complete records),Luck-corrected record (full information),1000,0.7622,0.5381
+Throne (complete records),Luck-corrected record (full information),2000,0.7929,0.6331
+Throne (complete records),Luck-corrected record (full information),3000,0.8102,0.6847
+Throne (complete records),Corrected record + decision score,200,0.7805,0.5952
+Throne (complete records),Corrected record + decision score,500,0.7973,0.6464
+Throne (complete records),Corrected record + decision score,1000,0.8121,0.6901
+Throne (complete records),Corrected record + decision score,2000,0.8286,0.7369
+Throne (complete records),Corrected record + decision score,3000,0.8389,0.7649
+Throne (complete records),Corrected record + composite score $S$,200,0.8676,0.8367
+Throne (complete records),Corrected record + composite score $S$,500,0.8429,0.7755
+Throne (complete records),Corrected record + composite score $S$,1000,0.8353,0.7553
+Throne (complete records),Corrected record + composite score $S$,2000,0.837,0.7598
+Throne (complete records),Corrected record + composite score $S$,3000,0.8418,0.7727
+"Jade (complete-record equivalent, $p$ = 0.13)",Raw record,500,0.7472,0.4913
+"Jade (complete-record equivalent, $p$ = 0.13)",Raw record,1000,0.7801,0.594
+"Jade (complete-record equivalent, $p$ = 0.13)",Raw record,1500,0.796,0.6425
+"Jade (complete-record equivalent, $p$ = 0.13)",Raw record,2000,0.8058,0.6717
+"Jade (complete-record equivalent, $p$ = 0.13)",Raw record,3000,0.8175,0.7058
+"Jade (complete-record equivalent, $p$ = 0.13)","Luck-corrected record (old-format logs, Jade only)",500,0.7879,0.6179
+"Jade (complete-record equivalent, $p$ = 0.13)","Luck-corrected record (old-format logs, Jade only)",1000,0.819,0.7101
+"Jade (complete-record equivalent, $p$ = 0.13)","Luck-corrected record (old-format logs, Jade only)",1500,0.8335,0.7506
+"Jade (complete-record equivalent, $p$ = 0.13)","Luck-corrected record (old-format logs, Jade only)",2000,0.8423,0.774
+"Jade (complete-record equivalent, $p$ = 0.13)","Luck-corrected record (old-format logs, Jade only)",3000,0.8527,0.8007
+"Jade (complete-record equivalent, $p$ = 0.13)",Luck-corrected record (full information),500,0.7956,0.6414
+"Jade (complete-record equivalent, $p$ = 0.13)",Luck-corrected record (full information),1000,0.8262,0.7304
+"Jade (complete-record equivalent, $p$ = 0.13)",Luck-corrected record (full information),1500,0.8404,0.769
+"Jade (complete-record equivalent, $p$ = 0.13)",Luck-corrected record (full information),2000,0.8489,0.7912
+"Jade (complete-record equivalent, $p$ = 0.13)",Luck-corrected record (full information),3000,0.859,0.8163
+"Jade (complete-record equivalent, $p$ = 0.13)",Corrected record + decision score,500,0.8662,0.8335
+"Jade (complete-record equivalent, $p$ = 0.13)",Corrected record + decision score,1000,0.8769,0.8577
+"Jade (complete-record equivalent, $p$ = 0.13)",Corrected record + decision score,1500,0.8825,0.8698
+"Jade (complete-record equivalent, $p$ = 0.13)",Corrected record + decision score,2000,0.8862,0.8775
+"Jade (complete-record equivalent, $p$ = 0.13)",Corrected record + decision score,3000,0.8908,0.8869
+"Jade (complete-record equivalent, $p$ = 0.13)",Corrected record + composite score $S$,500,0.8876,0.8804
+"Jade (complete-record equivalent, $p$ = 0.13)",Corrected record + composite score $S$,1000,0.89,0.8852
+"Jade (complete-record equivalent, $p$ = 0.13)",Corrected record + composite score $S$,1500,0.886,0.8771
+"Jade (complete-record equivalent, $p$ = 0.13)",Corrected record + composite score $S$,2000,0.8834,0.8718
+"Jade (complete-record equivalent, $p$ = 0.13)",Corrected record + composite score $S$,3000,0.8814,0.8676

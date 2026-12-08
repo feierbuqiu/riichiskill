@@ -1,0 +1,13 @@
+format,pack,n_games_old,n_games_new,n_kyoku,n_events,n_melds,totals_equal,pack_index_other_columns_equal,pack_index_status_differs_games,status_differs_all_triple_ron_games,games_table_differing_columns,kyoku_row_group_layout_equal,kyoku_rows_differing,kyoku_rows_differing_not_triple_ron,kyoku_columns_differing(rows),triple_ron_kyoku_in_new_cache,event_rows_differing,event_rows_differing_outside_triple_ron_kyoku,meld_rows_differing
+A,jade-2019,12464,12464,130258,12800115,288214,1,1,1,1,status,1,1,0,dsum0:1;dsum1:1;dsum2:1;dsum3:1;err:1;h2_actor:1;nreach:1;result:1;send0:1;send1:1;send2:1;send3:1,7,1,0,0
+A,throne-2019,7603,7603,80963,7973033,174571,1,1,0,1,,1,0,0,,4,0,0,0
+A,jade-2020,29133,29133,306125,30260482,641905,1,1,1,1,status,1,1,0,dsum0:1;dsum1:1;dsum2:1;dsum3:1;err:1;h2_actor:1;nreach:1;result:1;send0:1;send1:1;send2:1;send3:1,15,1,0,0
+A,throne-2020,20916,20916,221659,21969147,462224,1,1,1,1,status,1,1,0,dsum0:1;dsum1:1;dsum2:1;dsum3:1;err:1;h2_actor:1;nreach:1;result:1;send0:1;send1:1;send2:1;send3:1,7,1,0,0
+A,jade-2021,0,0,0,0,0,1,1,0,1,,1,0,0,,0,0,0,0
+A,throne-2021,40805,40805,432924,43195411,861062,1,1,0,1,,1,0,0,,18,0,0,0
+A,jade-2022,0,0,0,0,0,1,1,0,1,,1,0,0,,0,0,0,0
+A,throne-2022,158644,158644,1679886,167125899,3374761,1,1,3,1,status,1,3,0,dsum0:3;dsum1:3;dsum2:3;dsum3:3;err:3;h2_actor:3;nreach:3;result:3;send0:3;send1:3;send2:3;send3:3,45,3,0,0
+A,jade-2023,0,0,0,0,0,1,1,0,1,,1,0,0,,0,0,0,0
+A,throne-2023,243752,243752,2576961,255607823,5193399,1,1,14,1,status,1,14,0,dsum0:14;dsum1:14;dsum2:14;dsum3:14;err:14;h2_actor:14;nkan:1;nreach:14;result:14;send0:14;send1:14;send2:14;send3:14,103,14,0,0
+A,jade-2024,0,0,0,0,0,1,1,0,1,,1,0,0,,0,0,0,0
+A,throne-2024,288341,288341,3038033,300420897,6167116,1,1,10,1,status,1,11,0,dsum0:11;dsum1:11;dsum2:11;dsum3:11;err:11;h2_actor:11;nkan:2;nreach:11;result:11;send0:11;send1:11;send2:11;send3:11,116,11,0,0

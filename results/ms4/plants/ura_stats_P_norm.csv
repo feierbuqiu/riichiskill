@@ -1,0 +1,2 @@
+房间,年份,games,candidates,triple_ron_skipped,jobs,ok_rows,delta_equals_real,actual_state_equals_real,actual_state_differs,yakuman_skipped,model_fail_skipped,unseen_lt_k,not_in_support,exception,kernel_not_ok,hand_not_ok,nhora_mismatch,riichi_flag_mismatch,no_riichi_winner,k_mismatch,ura_tiles_bad,winner_order_mismatch
+throne,2023,243728,921335,55,921335,920705,920695,920696,9,630,0,0,0,0,0,0,0,0,0,0,0,0

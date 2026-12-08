@@ -1,0 +1,46 @@
+row,case,data,size_bin,n_accounts,n_seats,mean_correction,se_clustered,z
+1,th_dev_7dan,"Tenhou 2023-2024 (development), 7-dan points",1-4,45,108,-24.3799,6.74102,-3.616648
+1,th_dev_7dan,"Tenhou 2023-2024 (development), 7-dan points",5-9,60,404,-9.488976,3.529971,-2.688117
+1,th_dev_7dan,"Tenhou 2023-2024 (development), 7-dan points",10-19,130,1921,-9.63466,1.397214,-6.895621
+1,th_dev_7dan,"Tenhou 2023-2024 (development), 7-dan points",20-39,192,5707,-4.904678,0.8643376,-5.674494
+1,th_dev_7dan,"Tenhou 2023-2024 (development), 7-dan points",40-79,309,18341,-3.052031,0.4871652,-6.264879
+1,th_dev_7dan,"Tenhou 2023-2024 (development), 7-dan points",80-159,452,53065,-1.583454,0.2588198,-6.117981
+1,th_dev_7dan,"Tenhou 2023-2024 (development), 7-dan points",160-319,515,119671,-0.6393804,0.1705914,-3.748022
+1,th_dev_7dan,"Tenhou 2023-2024 (development), 7-dan points",320-639,484,223512,-0.1108372,0.1274733,-0.8694937
+1,th_dev_7dan,"Tenhou 2023-2024 (development), 7-dan points",640-1279,388,356761,0.2989195,0.1013928,2.948132
+1,th_dev_7dan,"Tenhou 2023-2024 (development), 7-dan points",1280-2559,211,365705,0.3340901,0.09704759,3.442539
+1,th_dev_7dan,"Tenhou 2023-2024 (development), 7-dan points",2560-more,57,207393,0.2583493,0.1395322,1.851539
+2,th_2025_7dan,"Tenhou 2025 (sealed), 7-dan points",1-4,44,98,-18.66153,6.592292,-2.830811
+2,th_2025_7dan,"Tenhou 2025 (sealed), 7-dan points",5-9,42,285,-3.936452,4.256279,-0.9248577
+2,th_2025_7dan,"Tenhou 2025 (sealed), 7-dan points",10-19,99,1420,-7.175493,1.753387,-4.092362
+2,th_2025_7dan,"Tenhou 2025 (sealed), 7-dan points",20-39,166,4950,-6.48122,0.8934639,-7.254036
+2,th_2025_7dan,"Tenhou 2025 (sealed), 7-dan points",40-79,246,14612,-2.269197,0.5139612,-4.415113
+2,th_2025_7dan,"Tenhou 2025 (sealed), 7-dan points",80-159,299,34553,-1.856669,0.3067563,-6.052588
+2,th_2025_7dan,"Tenhou 2025 (sealed), 7-dan points",160-319,329,75298,-0.4520306,0.213988,-2.112411
+2,th_2025_7dan,"Tenhou 2025 (sealed), 7-dan points",320-639,343,155985,0.2696791,0.1561035,1.727566
+2,th_2025_7dan,"Tenhou 2025 (sealed), 7-dan points",640-1279,179,157853,0.561588,0.150955,3.720235
+2,th_2025_7dan,"Tenhou 2025 (sealed), 7-dan points",1280-more,42,75828,0.5483701,0.2382845,2.301325
+3,th_2025_avgrank,"Tenhou 2025 (sealed), average rank",1-4,44,98,0.221901,0.08842372,2.509519
+3,th_2025_avgrank,"Tenhou 2025 (sealed), average rank",5-9,42,285,0.05240965,0.05572532,0.9404997
+3,th_2025_avgrank,"Tenhou 2025 (sealed), average rank",10-19,99,1420,0.0896636,0.02279123,3.934128
+3,th_2025_avgrank,"Tenhou 2025 (sealed), average rank",20-39,166,4950,0.08470875,0.01143936,7.405028
+3,th_2025_avgrank,"Tenhou 2025 (sealed), average rank",40-79,246,14612,0.02745139,0.006781635,4.047902
+3,th_2025_avgrank,"Tenhou 2025 (sealed), average rank",80-159,299,34553,0.02406478,0.004139764,5.813081
+3,th_2025_avgrank,"Tenhou 2025 (sealed), average rank",160-319,329,75298,0.006167374,0.002836239,2.17449
+3,th_2025_avgrank,"Tenhou 2025 (sealed), average rank",320-639,343,155985,-0.003904963,0.0020915,-1.867064
+3,th_2025_avgrank,"Tenhou 2025 (sealed), average rank",640-1279,179,157853,-0.00728397,0.002012778,-3.618864
+3,th_2025_avgrank,"Tenhou 2025 (sealed), average rank",1280-more,42,75828,-0.00654224,0.003284082,-1.992106
+4,ms_throne_2026,Throne 2026 (sealed),1-4,348,665,-18.27565,4.324029,-4.226533
+4,ms_throne_2026,Throne 2026 (sealed),5-9,158,1066,-6.464921,3.465516,-1.8655
+4,ms_throne_2026,Throne 2026 (sealed),10-19,187,2689,-7.691818,2.01056,-3.82571
+4,ms_throne_2026,Throne 2026 (sealed),20-39,192,5577,0.3695308,1.46825,0.2516811
+4,ms_throne_2026,Throne 2026 (sealed),40-79,186,10573,1.234921,1.11883,1.103761
+4,ms_throne_2026,Throne 2026 (sealed),80-159,134,15059,0.9090986,0.9426262,0.9644318
+4,ms_throne_2026,Throne 2026 (sealed),160-639,53,11219,1.641074,0.9590063,1.711224
+5,ms_jade_oot,Jade Jan-Aug 2024 (development re-examination),1-4,2512,5858,-7.082481,1.139863,-6.213447
+5,ms_jade_oot,Jade Jan-Aug 2024 (development re-examination),5-9,2332,16115,-2.695607,0.6812206,-3.957025
+5,ms_jade_oot,Jade Jan-Aug 2024 (development re-examination),10-19,3824,54888,-1.279022,0.3750416,-3.410346
+5,ms_jade_oot,Jade Jan-Aug 2024 (development re-examination),20-39,5487,158071,-0.2961605,0.2147848,-1.378871
+5,ms_jade_oot,Jade Jan-Aug 2024 (development re-examination),40-79,5658,318581,0.4313856,0.1535354,2.809682
+5,ms_jade_oot,Jade Jan-Aug 2024 (development re-examination),80-159,2965,318326,0.3640201,0.1514589,2.403425
+5,ms_jade_oot,Jade Jan-Aug 2024 (development re-examination),160-639,582,120432,0.4776104,0.235917,2.024485

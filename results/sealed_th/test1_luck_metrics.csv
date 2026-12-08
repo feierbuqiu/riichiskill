@@ -1,0 +1,4 @@
+year,metric,metric_cn,n_games,n_seats,var_raw,var_corr,var_ratio,vr_se,var_reduction_pct,max_cat_z,max_cat_corr,z_by_cat,pass_vr,pass_orth
+2025,7dan_pt,七段配分净PT,139876,559504,7087.5127,3654.2916,0.5156,0.00122,48.44,0.002,0.0035,"{""start"": -0.002, ""deal"": 0.0, ""ind"": 0.0, ""draw"": 0.0, ""ura"": 0.0}",True,True
+2025,10dan_pt,十段配分净PT,139876,559504,10504.7063,5470.0064,0.5207,0.00127,47.93,0.002,0.00378,"{""start"": -0.002, ""deal"": 0.0, ""ind"": 0.0, ""draw"": 0.0, ""ura"": 0.0}",True,True
+2025,avg_rank,平均顺位,139876,559504,1.25,0.6293,0.5034,0.00111,49.66,0.0,0.00319,"{""start"": 0.0, ""deal"": -0.0, ""ind"": -0.0, ""draw"": 0.0, ""ura"": -0.0}",True,True

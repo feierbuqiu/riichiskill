@@ -1,0 +1,4 @@
+pack,channel,games,ok,parse_err,engine_err,err_rate,coarse_z_std,coarse_cells,pass_err,pass_calib
+throne-2026,A,23182,23178,0,4,0.000173,1.0292,2896,True,True
+jade-2025,B,934144,934144,0,0,0.0,0.9843,1332,True,True
+jade-2026,B,86222,86222,0,0,0.0,0.9955,1295,True,True

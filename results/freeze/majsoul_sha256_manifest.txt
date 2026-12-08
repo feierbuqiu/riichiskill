@@ -1,0 +1,30 @@
+# RiichiSkill DOC-4-MS 雀魂封存盲测冻结承诺清单（SHA-256）
+# generated_utc: 2026-12-05T10:53:19Z
+# format: sha256\tbytes\ttag\tpath
+cd0bfa862a4a1f642bc31b2406066c697a94a1396010e920d2e08e82c367c8b1	12227	doc:protocol	docs/验证方案_v1.md
+98a145906f7621d3fd8362c307dfabd645c78d50d57706deb9f3700c891d4eb3	10493	doc:estimand	docs/定义与被估量规格_v2.md
+b8072bbbedea7297cf46aa8a57d2cde082f63de45f6bc2fd2fafcd07a50061c7	57509	code:p_eval	src/riichiskill/ms/ind/p_eval.py
+e7abb2cf6326eb0e2060cbd4d9131116156585bacafc73351a4c7c40e761e151	6881	code:p_next	src/riichiskill/ms/ind/p_next.py
+52e2dc28774601b55c160cbdb796f7facf3d060fd40a14ae644654a81c042d11	14843	code:p_syn	src/riichiskill/ms/ind/p_syn.py
+981758fab43aa290417ae7f8bc0e7b5a289a4bfab1a7173dec148fe22627bb98	15056	code:p_pop	src/riichiskill/ms/ind/p_pop.py
+509773bafdcc28f74decdb1987dc22abca2207793d3983dbcfe36e87b7e80c8b	6603	code:cli	scripts/ms/ind/evaluate_account3.py
+ea9c86769aaf88a4876c0b533683cceab2c09463dbac6f727f3a15609cb106b3	1731095	params:ind4	~/riichiskill/ms/runs/ind4/params_product.json
+01898e0baa8bb7da023a10d756c86c1ae904914efd020fb417680943e5810056	10588	params:ms5_coef	~/riichiskill/ms/runs/ms5/corrections/B1_coefficients.json
+7f8f73ec6dc675a8d2eb05356c773ba58413d0052132387f9621b72ba5de0d9f	21805567	net:ms4_ft2_f0_deal	~/riichiskill/ms/runs/ms4/nets/FT2/f0/deal.pt
+81d11b256bec6d03ddc0e902bdaf633a3b67c119617fc727cd2d4960291b0a18	21415153	net:ms4_ft2_f0_draw	~/riichiskill/ms/runs/ms4/nets/FT2/f0/draw.pt
+c44976c388107fe624b9e1712db1813f01063ec1ac6774c94626749c0af8b6cb	3366718	net:ms4_ft2_f0_ind	~/riichiskill/ms/runs/ms4/nets/FT2/f0/ind.pt
+8840e147dabef69e80ab72dc51e881397318a10aa22bba854d5648df831e05a1	794599	net:ms4_pts1_f0_deal_pts	~/riichiskill/ms/runs/ms4/nets/PTS1/f0/deal_pts.pt
+5c400eeda74018da8419c53e429925e395e14b8a93a3ca88212670ad7e7855bd	1056743	net:ms4_pts1_f0_draw_pts	~/riichiskill/ms/runs/ms4/nets/PTS1/f0/draw_pts.pt
+b7928b4d15df62ed83c8cff1dd8bb11d39f563ebe9ecce777ba38cdeeb5bb1f6	532253	net:ms4_pts1_f0_ind_pts	~/riichiskill/ms/runs/ms4/nets/PTS1/f0/ind_pts.pt
+c113923d1171cce1d5d8f7d484c189c60a58930583704aa86b2b449f9274d85f	21805567	net:ms4_ft2_f1_deal	~/riichiskill/ms/runs/ms4/nets/FT2/f1/deal.pt
+cb390a554976c190b41fdb81fe152a8206e46fb61ae55d642ffc94497d1996e5	21415153	net:ms4_ft2_f1_draw	~/riichiskill/ms/runs/ms4/nets/FT2/f1/draw.pt
+7947febe143e131a2ef5b4182f7943072f07f9674dddb3823157bbe4341e5b20	3366718	net:ms4_ft2_f1_ind	~/riichiskill/ms/runs/ms4/nets/FT2/f1/ind.pt
+043289b29174df41ff0c7a1047fe8c5c19273ec37de88042d3b8be5d0db06076	794599	net:ms4_pts1_f1_deal_pts	~/riichiskill/ms/runs/ms4/nets/PTS1/f1/deal_pts.pt
+6e302926c83ad976d26914aa48a24de5b19e510446856c34ec1120a83db23e6f	1056743	net:ms4_pts1_f1_draw_pts	~/riichiskill/ms/runs/ms4/nets/PTS1/f1/draw_pts.pt
+6813150d20c201a3119123b2ae9bbcf337049777aadd11d31d77b0fe59a5ab25	532253	net:ms4_pts1_f1_ind_pts	~/riichiskill/ms/runs/ms4/nets/PTS1/f1/ind_pts.pt
+b43b435fc45c5978b7fda33768abeff6d8c2f46e7c133de661e5f3e8098c9c92	4525755	net:dec2_throne_g0	~/riichiskill/ms/runs/dec2/nets/ms_disc_g0/net.pt
+50f367906bfc39833df5a618a92bcb6673e8b4ebcf757be57e2cc743dd92bb96	4525755	net:dec3_jade_g0	~/riichiskill/ms/runs/dec3/nets/d3_disc_g0/net.pt
+982f686e567d6761954ca6c9984195cf9c8c08e9b8ba47d491126943b60be9d7	4525883	net:dec2_throne_g1	~/riichiskill/ms/runs/dec2/nets/ms_disc_g1/net.pt
+84b5ddef69824b1f61d6bc8f694ec86dae3a746479ffb7688d31488ac1c76eb2	4525691	net:dec3_jade_g1	~/riichiskill/ms/runs/dec3/nets/d3_disc_g1/net.pt
+a3b1b521f98e7ce1f06a3057bf9da0158baf1520b00355f18a649f48a528e6c1	61553	code:sealed_eval	scripts/checks/ms_sealed_eval.py
+# manifest_body_sha256: 07ddb2c05222df330385920b9aa2135ad5f3b1c81eb6df8e5a6622c16180a9f8

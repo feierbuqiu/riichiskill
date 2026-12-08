@@ -1,0 +1,6 @@
+quantity,ms_final_column,uncut_table_same_code,results_ms_final_jade_s2_csv,abs_diff_uncut_vs_csv,new_cut_table_value_used
+raw：ŷ 合并账号内方差 + vf 平均（≥100 局账号）,within_raw_true_acc100,17359.4653,17359.4653,0.0,17285.7087
+old：c_axis 块估计量（修正后）,within_cor_blocks,10344.9892,10344.9892,0.0,10324.3667
+old：IND-1 块估计量 s2_within（修正后）,(IND-1 params 同一估计量),10344.9892,10344.9892,0.0,10324.3667
+old：合并账号内方差（≥100 局账号，修正后）,within_cor_acc100,10251.4674,10251.4674,0.0,10201.197
+full：真实终局成绩 − 完整修正项（新格式对局）,within_true_final_minus_LA,9333.7272,9333.7272,0.0,9333.3108

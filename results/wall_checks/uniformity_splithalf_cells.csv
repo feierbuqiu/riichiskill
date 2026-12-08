@@ -1,0 +1,19 @@
+level,design,K_cells,min_abs_z_in_selection_half,mean_oriented_z_in_other_half,z_of_mean(se 1/sqrt K),p_one_sided,n_same_sign_of_K
+id136,"select in even years, test in odd years",20,3.2563,0.153556,0.686722,0.246129,14
+id136,"select in even years, test in odd years",100,2.77116,0.178852,1.78852,0.036846,68
+id136,"select in even years, test in odd years",500,2.21408,0.0756646,1.69191,0.0453314,276
+id136,"select in odd years, test in even years",20,3.27795,0.617161,2.76003,0.0028898,17
+id136,"select in odd years, test in even years",100,2.77,0.26948,2.6948,0.00352156,64
+id136,"select in odd years, test in even years",500,2.22086,0.00511525,0.114381,0.454468,265
+type34,"select in even years, test in odd years",20,2.81658,-0.0504654,-0.225688,0.589278,8
+type34,"select in even years, test in odd years",100,2.25925,-0.0869871,-0.869871,0.807815,45
+type34,"select in even years, test in odd years",500,1.5952,0.0577351,1.291,0.0983527,266
+type34,"select in odd years, test in even years",20,2.95259,-0.114652,-0.512738,0.695933,8
+type34,"select in odd years, test in even years",100,2.28618,-0.0176431,-0.176431,0.570022,47
+type34,"select in odd years, test in even years",500,1.63243,-0.0153222,-0.342615,0.634056,243
+type37,"select in even years, test in odd years",20,2.87925,-0.0846911,-0.37875,0.647563,8
+type37,"select in even years, test in odd years",100,2.30983,0.00808388,0.0808388,0.467785,45
+type37,"select in even years, test in odd years",500,1.62946,0.0634913,1.41971,0.0778464,264
+type37,"select in odd years, test in even years",20,2.98903,-0.136949,-0.612454,0.729881,8
+type37,"select in odd years, test in even years",100,2.35754,-0.00597933,-0.0597933,0.52384,48
+type37,"select in odd years, test in even years",500,1.6654,-0.0140338,-0.313804,0.623165,247

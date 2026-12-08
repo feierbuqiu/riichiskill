@@ -1,0 +1,609 @@
+year,test,stat,df,p,p_lower_tail,note
+2009,pos_id136,18205.5,18225,0.539407,0.460593,N=65258
+2009,pos_id136_row_ks,0.903573,0,0.903573,,KS of 136 row p-values
+2009,pos_id136_col_ks,0.527585,0,0.527585,,KS of column p-values
+2009,pos_type34,4550.22,4455,0.156556,0.843444,N=65258
+2009,pos_type34_row_ks,0.527833,0,0.527833,,KS of 136 row p-values
+2009,pos_type34_col_ks,0.207532,0,0.207532,,KS of column p-values
+2009,pos_type37,4910.32,4860,0.30313,0.69687,N=65258
+2009,pos_type37_row_ks,0.949394,0,0.949394,,KS of 136 row p-values
+2009,pos_type37_col_ks,0.324925,0,0.324925,,KS of column p-values
+2009,pair_type_family,8852.7,9044,0.92329,0.0767101,mean=9180 var=18636 c=1.01504
+2009,pair_type_lag1_z,-0.697112,0,0.485733,,adjacent positions pooled
+2009,pair_type_lag_maxabs,2.56673,0,1,,"argmax lag 90, Bonferroni over 135 lags"
+2009,pair_suit_family,9022.78,9134,0.793394,0.206606,mean=9180 var=18453 c=1.00508
+2009,pair_suit_lag1_z,-1.17006,0,0.241977,,adjacent positions pooled
+2009,pair_suit_lag_maxabs,2.40016,0,1,,"argmax lag 75, Bonferroni over 135 lags"
+2009,hand_suit_block0,276.411,273,0.430988,0.569012,bins=274
+2009,hand_suit_block1,276.921,273,0.422492,0.577508,bins=274
+2009,hand_suit_block2,300.382,273,0.122395,0.877605,bins=274
+2009,hand_suit_block3,256.95,273,0.749253,0.250747,bins=274
+2009,hand_distinct_block0,6.30515,5,0.277648,0.722352,bins=6
+2009,hand_distinct_block1,1.94218,5,0.857087,0.142913,bins=6
+2009,hand_distinct_block2,3.13416,5,0.679312,0.320688,bins=6
+2009,hand_distinct_block3,4.41181,5,0.491769,0.508231,bins=6
+2009,shanten_by_block,10.3403,15,0.797804,0.202196,cols=6
+2009,shanten_by_seat,19.9777,15,0.172791,0.827209,cols=6
+2009,dice_joint_uniform,50.5258,35,0.0433511,0.956649,
+2009,dice_d0_uniform,6.40449,5,0.268825,0.731175,
+2009,dice_d1_uniform,9.84278,5,0.0798146,0.920185,
+2009,dice_independence,34.2527,25,0.102615,0.897385,
+2009,dice_sum_triangular,9.51598,10,0.483933,0.516067,
+2009,consec_same_game_lag1_id_z,-0.390477,0,0.696184,,pairs=59191
+2009,consec_same_game_lag1_type_z,0.240831,0,0.809686,,pairs=59191
+2009,consec_same_game_lag2_id_z,0.0911082,0,0.927407,,pairs=53128
+2009,consec_same_game_lag2_type_z,0.738806,0,0.460025,,pairs=53128
+2009,consec_same_game_lag3_id_z,1.44725,0,0.147827,,pairs=47073
+2009,consec_same_game_lag3_type_z,0.833157,0,0.404756,,pairs=47073
+2009,consec_cross_game_lag1_id_z,-0.988643,0,0.322838,,pairs=6066
+2009,consec_cross_game_lag1_type_z,0.110359,0,0.912124,,pairs=6066
+2010,pos_id136,17814.5,18225,0.984732,0.0152678,N=755507
+2010,pos_id136_row_ks,0.0249475,0,0.0249475,,KS of 136 row p-values
+2010,pos_id136_col_ks,0.0693735,0,0.0693735,,KS of column p-values
+2010,pos_type34,4362.91,4455,0.835312,0.164688,N=755507
+2010,pos_type34_row_ks,0.61681,0,0.61681,,KS of 136 row p-values
+2010,pos_type34_col_ks,0.289223,0,0.289223,,KS of column p-values
+2010,pos_type37,4748.93,4860,0.870451,0.129549,N=755507
+2010,pos_type37_row_ks,0.346089,0,0.346089,,KS of 136 row p-values
+2010,pos_type37_col_ks,0.222761,0,0.222761,,KS of column p-values
+2010,pair_type_family,9205.1,9044,0.115892,0.884108,mean=9180 var=18636 c=1.01504
+2010,pair_type_lag1_z,0.922297,0,0.356374,,adjacent positions pooled
+2010,pair_type_lag_maxabs,3.24074,0,0.160949,,"argmax lag 83, Bonferroni over 135 lags"
+2010,pair_suit_family,9029.34,9134,0.779137,0.220863,mean=9180 var=18453 c=1.00508
+2010,pair_suit_lag1_z,0.24606,0,0.805636,,adjacent positions pooled
+2010,pair_suit_lag_maxabs,2.89683,0,0.508882,,"argmax lag 58, Bonferroni over 135 lags"
+2010,hand_suit_block0,440.873,426,0.299267,0.700733,bins=427
+2010,hand_suit_block1,413.119,426,0.66382,0.33618,bins=427
+2010,hand_suit_block2,417.263,426,0.609689,0.390311,bins=427
+2010,hand_suit_block3,430.486,426,0.430155,0.569845,bins=427
+2010,hand_distinct_block0,2.6964,6,0.845873,0.154127,bins=7
+2010,hand_distinct_block1,4.55538,6,0.601963,0.398037,bins=7
+2010,hand_distinct_block2,13.5251,6,0.0354148,0.964585,bins=7
+2010,hand_distinct_block3,4.90402,6,0.55618,0.44382,bins=7
+2010,shanten_by_block,14.5124,18,0.695133,0.304867,cols=7
+2010,shanten_by_seat,19.38,18,0.368786,0.631214,cols=7
+2010,dice_joint_uniform,27.7055,35,0.805052,0.194948,
+2010,dice_d0_uniform,5.07543,5,0.406745,0.593255,
+2010,dice_d1_uniform,1.47567,5,0.915861,0.0841394,
+2010,dice_independence,21.1529,25,0.684056,0.315944,
+2010,dice_sum_triangular,5.99484,10,0.815697,0.184303,
+2010,consec_same_game_lag1_id_z,-0.3322,0,0.739739,,pairs=685279
+2010,consec_same_game_lag1_type_z,-0.253397,0,0.799962,,pairs=685279
+2010,consec_same_game_lag2_id_z,0.751017,0,0.452642,,pairs=615079
+2010,consec_same_game_lag2_type_z,0.346293,0,0.729123,,pairs=615079
+2010,consec_same_game_lag3_id_z,-1.04978,0,0.293821,,pairs=545016
+2010,consec_same_game_lag3_type_z,-1.98454,0,0.0471952,,pairs=545016
+2010,consec_cross_game_lag1_id_z,1.14338,0,0.252881,,pairs=70227
+2010,consec_cross_game_lag1_type_z,1.71789,0,0.0858159,,pairs=70227
+2011,pos_id136,18340.7,18225,0.271589,0.728411,N=1090233
+2011,pos_id136_row_ks,0.320481,0,0.320481,,KS of 136 row p-values
+2011,pos_id136_col_ks,0.418143,0,0.418143,,KS of column p-values
+2011,pos_type34,4455.78,4455,0.49389,0.50611,N=1090233
+2011,pos_type34_row_ks,0.716269,0,0.716269,,KS of 136 row p-values
+2011,pos_type34_col_ks,0.627362,0,0.627362,,KS of column p-values
+2011,pos_type37,4857.46,4860,0.50757,0.49243,N=1090233
+2011,pos_type37_row_ks,0.658598,0,0.658598,,KS of 136 row p-values
+2011,pos_type37_col_ks,0.624366,0,0.624366,,KS of column p-values
+2011,pair_type_family,8904.33,9044,0.850585,0.149415,mean=9180 var=18636 c=1.01504
+2011,pair_type_lag1_z,0.249399,0,0.803052,,adjacent positions pooled
+2011,pair_type_lag_maxabs,2.58102,0,1,,"argmax lag 81, Bonferroni over 135 lags"
+2011,pair_suit_family,8851.9,9134,0.98218,0.01782,mean=9180 var=18453 c=1.00508
+2011,pair_suit_lag1_z,1.41995,0,0.155623,,adjacent positions pooled
+2011,pair_suit_lag_maxabs,2.62595,0,1,,"argmax lag 79, Bonferroni over 135 lags"
+2011,hand_suit_block0,414.084,441,0.816701,0.183299,bins=442
+2011,hand_suit_block1,454.656,441,0.316487,0.683513,bins=442
+2011,hand_suit_block2,474.982,441,0.127473,0.872527,bins=442
+2011,hand_suit_block3,485.015,441,0.0724623,0.927538,bins=442
+2011,hand_distinct_block0,7.1013,6,0.311581,0.688419,bins=7
+2011,hand_distinct_block1,6.49138,6,0.37045,0.62955,bins=7
+2011,hand_distinct_block2,8.75018,6,0.188123,0.811877,bins=7
+2011,hand_distinct_block3,8.50825,6,0.20318,0.79682,bins=7
+2011,shanten_by_block,16.1896,18,0.57932,0.42068,cols=7
+2011,shanten_by_seat,21.6362,18,0.24854,0.75146,cols=7
+2011,dice_joint_uniform,27.0013,35,0.831228,0.168772,
+2011,dice_d0_uniform,3.00032,5,0.699936,0.300064,
+2011,dice_d1_uniform,7.30653,5,0.198823,0.801177,
+2011,dice_independence,16.7341,25,0.891212,0.108788,
+2011,dice_sum_triangular,4.917,10,0.896653,0.103347,
+2011,consec_same_game_lag1_id_z,-1.55123,0,0.120847,,pairs=989419
+2011,consec_same_game_lag1_type_z,0.435043,0,0.663531,,pairs=989419
+2011,consec_same_game_lag2_id_z,1.87763,0,0.0604312,,pairs=888637
+2011,consec_same_game_lag2_type_z,0.966536,0,0.333776,,pairs=888637
+2011,consec_same_game_lag3_id_z,2.467,0,0.0136252,,pairs=788045
+2011,consec_same_game_lag3_type_z,1.62165,0,0.104878,,pairs=788045
+2011,consec_cross_game_lag1_id_z,-0.636199,0,0.524647,,pairs=100813
+2011,consec_cross_game_lag1_type_z,-0.483135,0,0.629,,pairs=100813
+2012,pos_id136,18191.1,18225,0.56905,0.43095,N=1262637
+2012,pos_id136_row_ks,0.813208,0,0.813208,,KS of 136 row p-values
+2012,pos_id136_col_ks,0.488711,0,0.488711,,KS of column p-values
+2012,pos_type34,4408.24,4455,0.687946,0.312054,N=1262637
+2012,pos_type34_row_ks,0.570854,0,0.570854,,KS of 136 row p-values
+2012,pos_type34_col_ks,0.896522,0,0.896522,,KS of column p-values
+2012,pos_type37,4800.68,4860,0.724859,0.275141,N=1262637
+2012,pos_type37_row_ks,0.459964,0,0.459964,,KS of 136 row p-values
+2012,pos_type37_col_ks,0.827452,0,0.827452,,KS of column p-values
+2012,pair_type_family,9184.7,9044,0.14784,0.85216,mean=9180 var=18636 c=1.01504
+2012,pair_type_lag1_z,1.13587,0,0.256009,,adjacent positions pooled
+2012,pair_type_lag_maxabs,2.58104,0,1,,"argmax lag 85, Bonferroni over 135 lags"
+2012,pair_suit_family,9083.1,9134,0.644043,0.355957,mean=9180 var=18453 c=1.00508
+2012,pair_suit_lag1_z,0.645469,0,0.518623,,adjacent positions pooled
+2012,pair_suit_lag_maxabs,2.87622,0,0.543335,,"argmax lag 112, Bonferroni over 135 lags"
+2012,hand_suit_block0,453.999,441,0.32424,0.67576,bins=442
+2012,hand_suit_block1,391.437,441,0.956661,0.0433387,bins=442
+2012,hand_suit_block2,445.066,441,0.436868,0.563132,bins=442
+2012,hand_suit_block3,513.708,441,0.00945167,0.990548,bins=442
+2012,hand_distinct_block0,8.17947,6,0.225248,0.774752,bins=7
+2012,hand_distinct_block1,6.79887,6,0.339849,0.660151,bins=7
+2012,hand_distinct_block2,2.47034,6,0.871773,0.128227,bins=7
+2012,hand_distinct_block3,0.729617,6,0.993829,0.00617054,bins=7
+2012,shanten_by_block,11.6286,18,0.865809,0.134191,cols=7
+2012,shanten_by_seat,21.6854,18,0.246253,0.753747,cols=7
+2012,dice_joint_uniform,31.4361,35,0.6409,0.3591,
+2012,dice_d0_uniform,1.10636,5,0.953539,0.0464607,
+2012,dice_d1_uniform,5.08272,5,0.405868,0.594132,
+2012,dice_independence,25.2278,25,0.449667,0.550333,
+2012,dice_sum_triangular,7.10335,10,0.715653,0.284347,
+2012,consec_same_game_lag1_id_z,0.367169,0,0.713493,,pairs=1145652
+2012,consec_same_game_lag1_type_z,-0.310955,0,0.755835,,pairs=1145652
+2012,consec_same_game_lag2_id_z,-0.61917,0,0.535804,,pairs=1028725
+2012,consec_same_game_lag2_type_z,-0.458354,0,0.646698,,pairs=1028725
+2012,consec_same_game_lag3_id_z,1.6136,0,0.106614,,pairs=912038
+2012,consec_same_game_lag3_type_z,-0.223235,0,0.823353,,pairs=912038
+2012,consec_cross_game_lag1_id_z,1.06424,0,0.287222,,pairs=116984
+2012,consec_cross_game_lag1_type_z,1.67064,0,0.0947921,,pairs=116984
+2013,pos_id136,18574.1,18225,0.0343354,0.965665,N=1422580
+2013,pos_id136_row_ks,0.185008,0,0.185008,,KS of 136 row p-values
+2013,pos_id136_col_ks,0.0477029,0,0.0477029,,KS of column p-values
+2013,pos_type34,4479.84,4455,0.393671,0.606329,N=1422580
+2013,pos_type34_row_ks,0.867752,0,0.867752,,KS of 136 row p-values
+2013,pos_type34_col_ks,0.833603,0,0.833603,,KS of column p-values
+2013,pos_type37,4866.31,4860,0.471808,0.528192,N=1422580
+2013,pos_type37_row_ks,0.894913,0,0.894913,,KS of 136 row p-values
+2013,pos_type37_col_ks,0.895107,0,0.895107,,KS of column p-values
+2013,pair_type_family,9003.82,9044,0.615711,0.384289,mean=9180 var=18636 c=1.01504
+2013,pair_type_lag1_z,0.404353,0,0.685953,,adjacent positions pooled
+2013,pair_type_lag_maxabs,3.30095,0,0.130085,,"argmax lag 24, Bonferroni over 135 lags"
+2013,pair_suit_family,9288.12,9134,0.126739,0.873261,mean=9180 var=18453 c=1.00508
+2013,pair_suit_lag1_z,-0.166325,0,0.867901,,adjacent positions pooled
+2013,pair_suit_lag_maxabs,2.93008,0,0.457488,,"argmax lag 29, Bonferroni over 135 lags"
+2013,hand_suit_block0,487.759,441,0.0612622,0.938738,bins=442
+2013,hand_suit_block1,437.514,441,0.537932,0.462068,bins=442
+2013,hand_suit_block2,447.207,441,0.408864,0.591136,bins=442
+2013,hand_suit_block3,453.473,441,0.330515,0.669485,bins=442
+2013,hand_distinct_block0,4.02449,6,0.673362,0.326638,bins=7
+2013,hand_distinct_block1,4.25994,6,0.641545,0.358455,bins=7
+2013,hand_distinct_block2,2.18592,6,0.90183,0.0981696,bins=7
+2013,hand_distinct_block3,3.46658,6,0.74841,0.25159,bins=7
+2013,shanten_by_block,20.1655,18,0.323582,0.676418,cols=7
+2013,shanten_by_seat,10.4392,18,0.916626,0.0833745,cols=7
+2013,dice_joint_uniform,31.7097,35,0.627743,0.372257,
+2013,dice_d0_uniform,4.41625,5,0.491166,0.508834,
+2013,dice_d1_uniform,2.64445,5,0.7546,0.2454,
+2013,dice_independence,24.6718,25,0.480881,0.519119,
+2013,dice_sum_triangular,9.42868,10,0.49196,0.50804,
+2013,consec_same_game_lag1_id_z,0.206846,0,0.83613,,pairs=1290742
+2013,consec_same_game_lag1_type_z,1.80174,0,0.0715862,,pairs=1290742
+2013,consec_same_game_lag2_id_z,0.404069,0,0.686162,,pairs=1158956
+2013,consec_same_game_lag2_type_z,0.911682,0,0.361936,,pairs=1158956
+2013,consec_same_game_lag3_id_z,-0.880008,0,0.378855,,pairs=1027441
+2013,consec_same_game_lag3_type_z,1.13572,0,0.256076,,pairs=1027441
+2013,consec_cross_game_lag1_id_z,-0.198296,0,0.842814,,pairs=131837
+2013,consec_cross_game_lag1_type_z,-0.244434,0,0.806895,,pairs=131837
+2014,pos_id136,18444.6,18225,0.125285,0.874715,N=1519986
+2014,pos_id136_row_ks,0.00554655,0,0.00554655,,KS of 136 row p-values
+2014,pos_id136_col_ks,0.526984,0,0.526984,,KS of column p-values
+2014,pos_type34,4491.1,4455,0.34885,0.65115,N=1519986
+2014,pos_type34_row_ks,0.705563,0,0.705563,,KS of 136 row p-values
+2014,pos_type34_col_ks,0.606807,0,0.606807,,KS of column p-values
+2014,pos_type37,4943.48,4860,0.198035,0.801965,N=1519986
+2014,pos_type37_row_ks,0.113139,0,0.113139,,KS of 136 row p-values
+2014,pos_type37_col_ks,0.556215,0,0.556215,,KS of column p-values
+2014,pair_type_family,9073.37,9044,0.411735,0.588265,mean=9180 var=18636 c=1.01504
+2014,pair_type_lag1_z,-0.141129,0,0.887768,,adjacent positions pooled
+2014,pair_type_lag_maxabs,2.87624,0,0.543298,,"argmax lag 50, Bonferroni over 135 lags"
+2014,pair_suit_family,9112.5,9134,0.560071,0.439929,mean=9180 var=18453 c=1.00508
+2014,pair_suit_lag1_z,0.447682,0,0.654383,,adjacent positions pooled
+2014,pair_suit_lag_maxabs,2.98903,0,0.377816,,"argmax lag 14, Bonferroni over 135 lags"
+2014,hand_suit_block0,439.863,447,0.586144,0.413856,bins=448
+2014,hand_suit_block1,434.314,447,0.657628,0.342372,bins=448
+2014,hand_suit_block2,482.408,447,0.119699,0.880301,bins=448
+2014,hand_suit_block3,424.993,447,0.766106,0.233894,bins=448
+2014,hand_distinct_block0,7.59559,6,0.269253,0.730747,bins=7
+2014,hand_distinct_block1,5.09129,6,0.532159,0.467841,bins=7
+2014,hand_distinct_block2,7.81053,6,0.252315,0.747685,bins=7
+2014,hand_distinct_block3,4.36547,6,0.627347,0.372653,bins=7
+2014,shanten_by_block,17.0003,18,0.523083,0.476917,cols=7
+2014,shanten_by_seat,14.9271,18,0.666968,0.333032,cols=7
+2014,dice_joint_uniform,36.6741,35,0.391094,0.608906,
+2014,dice_d0_uniform,9.97385,5,0.0759795,0.92402,
+2014,dice_d1_uniform,6.39714,5,0.26947,0.73053,
+2014,dice_independence,20.3322,25,0.729191,0.270809,
+2014,dice_sum_triangular,10.2128,10,0.422025,0.577975,
+2014,consec_same_game_lag1_id_z,0.336386,0,0.73658,,pairs=1378854
+2014,consec_same_game_lag1_type_z,1.11077,0,0.266667,,pairs=1378854
+2014,consec_same_game_lag2_id_z,-1.61789,0,0.105686,,pairs=1237789
+2014,consec_same_game_lag2_type_z,-0.855146,0,0.39247,,pairs=1237789
+2014,consec_same_game_lag3_id_z,0.379999,0,0.703946,,pairs=1096985
+2014,consec_same_game_lag3_type_z,-1.10119,0,0.270816,,pairs=1096985
+2014,consec_cross_game_lag1_id_z,-2.25728,0,0.0239908,,pairs=141131
+2014,consec_cross_game_lag1_type_z,-2.44429,0,0.0145136,,pairs=141131
+2015,pos_id136,18111.7,18225,0.722867,0.277133,N=1635472
+2015,pos_id136_row_ks,0.540059,0,0.540059,,KS of 136 row p-values
+2015,pos_id136_col_ks,0.917999,0,0.917999,,KS of column p-values
+2015,pos_type34,4472.88,4455,0.42222,0.57778,N=1635472
+2015,pos_type34_row_ks,0.920282,0,0.920282,,KS of 136 row p-values
+2015,pos_type34_col_ks,0.639724,0,0.639724,,KS of column p-values
+2015,pos_type37,4893.81,4860,0.363568,0.636432,N=1635472
+2015,pos_type37_row_ks,0.916126,0,0.916126,,KS of 136 row p-values
+2015,pos_type37_col_ks,0.407648,0,0.407648,,KS of column p-values
+2015,pair_type_family,9286.91,9044,0.0363152,0.963685,mean=9180 var=18636 c=1.01504
+2015,pair_type_lag1_z,-0.607681,0,0.543399,,adjacent positions pooled
+2015,pair_type_lag_maxabs,2.40219,0,1,,"argmax lag 94, Bonferroni over 135 lags"
+2015,pair_suit_family,9103.78,9134,0.585443,0.414557,mean=9180 var=18453 c=1.00508
+2015,pair_suit_lag1_z,1.2626,0,0.206733,,adjacent positions pooled
+2015,pair_suit_lag_maxabs,2.91248,0,0.484066,,"argmax lag 83, Bonferroni over 135 lags"
+2015,hand_suit_block0,439.772,447,0.587349,0.412651,bins=448
+2015,hand_suit_block1,425.437,447,0.761375,0.238625,bins=448
+2015,hand_suit_block2,478.832,447,0.144001,0.855999,bins=448
+2015,hand_suit_block3,470.705,447,0.211448,0.788552,bins=448
+2015,hand_distinct_block0,4.56289,6,0.600966,0.399034,bins=7
+2015,hand_distinct_block1,4.58783,6,0.597654,0.402346,bins=7
+2015,hand_distinct_block2,1.37634,6,0.967282,0.0327178,bins=7
+2015,hand_distinct_block3,3.28348,6,0.772517,0.227483,bins=7
+2015,shanten_by_block,17.9397,18,0.459629,0.540371,cols=7
+2015,shanten_by_seat,8.96505,18,0.960547,0.0394532,cols=7
+2015,dice_joint_uniform,20.2296,35,0.978233,0.0217666,
+2015,dice_d0_uniform,4.98998,5,0.417104,0.582896,
+2015,dice_d1_uniform,3.33743,5,0.648117,0.351883,
+2015,dice_independence,11.9121,25,0.987261,0.0127387,
+2015,dice_sum_triangular,4.05439,10,0.94486,0.0551402,
+2015,consec_same_game_lag1_id_z,1.29735,0,0.19451,,pairs=1483194
+2015,consec_same_game_lag1_type_z,1.4053,0,0.159932,,pairs=1483194
+2015,consec_same_game_lag2_id_z,2.74165,0,0.00611309,,pairs=1330986
+2015,consec_same_game_lag2_type_z,2.11317,0,0.0345864,,pairs=1330986
+2015,consec_same_game_lag3_id_z,-1.79582,0,0.0725229,,pairs=1179079
+2015,consec_same_game_lag3_type_z,-1.38686,0,0.165485,,pairs=1179079
+2015,consec_cross_game_lag1_id_z,-1.54782,0,0.121666,,pairs=152277
+2015,consec_cross_game_lag1_type_z,-1.00516,0,0.31482,,pairs=152277
+2016,pos_id136,18074.1,18225,0.784989,0.215011,N=1709149
+2016,pos_id136_row_ks,0.629467,0,0.629467,,KS of 136 row p-values
+2016,pos_id136_col_ks,0.385737,0,0.385737,,KS of column p-values
+2016,pos_type34,4424.35,4455,0.624892,0.375108,N=1709149
+2016,pos_type34_row_ks,0.514179,0,0.514179,,KS of 136 row p-values
+2016,pos_type34_col_ks,0.217826,0,0.217826,,KS of column p-values
+2016,pos_type37,4876.11,4860,0.432528,0.567472,N=1709149
+2016,pos_type37_row_ks,0.563186,0,0.563186,,KS of 136 row p-values
+2016,pos_type37_col_ks,0.14219,0,0.14219,,KS of column p-values
+2016,pair_type_family,8966.43,9044,0.716836,0.283164,mean=9180 var=18636 c=1.01504
+2016,pair_type_lag1_z,0.363095,0,0.716534,,adjacent positions pooled
+2016,pair_type_lag_maxabs,2.71928,0,0.883232,,"argmax lag 127, Bonferroni over 135 lags"
+2016,pair_suit_family,9015.48,9134,0.808594,0.191406,mean=9180 var=18453 c=1.00508
+2016,pair_suit_lag1_z,0.44876,0,0.653605,,adjacent positions pooled
+2016,pair_suit_lag_maxabs,2.59328,0,1,,"argmax lag 127, Bonferroni over 135 lags"
+2016,hand_suit_block0,411.535,453,0.919197,0.080803,bins=454
+2016,hand_suit_block1,480.405,453,0.180156,0.819844,bins=454
+2016,hand_suit_block2,462.476,453,0.368903,0.631097,bins=454
+2016,hand_suit_block3,467.544,453,0.308468,0.691532,bins=454
+2016,hand_distinct_block0,7.7533,6,0.25674,0.74326,bins=7
+2016,hand_distinct_block1,1.25185,6,0.974246,0.025754,bins=7
+2016,hand_distinct_block2,6.36125,6,0.383962,0.616038,bins=7
+2016,hand_distinct_block3,5.30315,6,0.505561,0.494439,bins=7
+2016,shanten_by_block,5.73387,18,0.997161,0.00283859,cols=7
+2016,shanten_by_seat,14.0075,18,0.728602,0.271398,cols=7
+2016,dice_joint_uniform,27.3006,35,0.820333,0.179667,
+2016,dice_d0_uniform,2.23519,5,0.815737,0.184263,
+2016,dice_d1_uniform,8.62453,5,0.12501,0.87499,
+2016,dice_independence,16.4384,25,0.901146,0.0988536,
+2016,dice_sum_triangular,6.87632,10,0.737067,0.262933,
+2016,consec_same_game_lag1_id_z,-0.0988124,0,0.921287,,pairs=1549486
+2016,consec_same_game_lag1_type_z,0.221063,0,0.825043,,pairs=1549486
+2016,consec_same_game_lag2_id_z,0.333353,0,0.738868,,pairs=1389881
+2016,consec_same_game_lag2_type_z,0.259339,0,0.795374,,pairs=1389881
+2016,consec_same_game_lag3_id_z,0.524641,0,0.599833,,pairs=1230615
+2016,consec_same_game_lag3_type_z,1.29598,0,0.194981,,pairs=1230615
+2016,consec_cross_game_lag1_id_z,-0.60564,0,0.544754,,pairs=159662
+2016,consec_cross_game_lag1_type_z,-0.196128,0,0.84451,,pairs=159662
+2017,pos_id136,18581.5,18225,0.031549,0.968451,N=1807796
+2017,pos_id136_row_ks,0.11303,0,0.11303,,KS of 136 row p-values
+2017,pos_id136_col_ks,0.21493,0,0.21493,,KS of column p-values
+2017,pos_type34,4549.61,4455,0.15808,0.84192,N=1807796
+2017,pos_type34_row_ks,0.185303,0,0.185303,,KS of 136 row p-values
+2017,pos_type34_col_ks,0.40002,0,0.40002,,KS of column p-values
+2017,pos_type37,4943.16,4860,0.19893,0.80107,N=1807796
+2017,pos_type37_row_ks,0.374919,0,0.374919,,KS of 136 row p-values
+2017,pos_type37_col_ks,0.521727,0,0.521727,,KS of column p-values
+2017,pair_type_family,8741.05,9044,0.988494,0.0115061,mean=9180 var=18636 c=1.01504
+2017,pair_type_lag1_z,2.77098,0,0.00558879,,adjacent positions pooled
+2017,pair_type_lag_maxabs,2.77098,0,0.754487,,"argmax lag 1, Bonferroni over 135 lags"
+2017,pair_suit_family,9028.72,9134,0.780521,0.219479,mean=9180 var=18453 c=1.00508
+2017,pair_suit_lag1_z,-0.000840707,0,0.999329,,adjacent positions pooled
+2017,pair_suit_lag_maxabs,2.59893,0,1,,"argmax lag 26, Bonferroni over 135 lags"
+2017,hand_suit_block0,437.838,462,0.7844,0.2156,bins=463
+2017,hand_suit_block1,517.367,462,0.037942,0.962058,bins=463
+2017,hand_suit_block2,465.743,462,0.442466,0.557534,bins=463
+2017,hand_suit_block3,454.753,462,0.586174,0.413826,bins=463
+2017,hand_distinct_block0,1.50182,6,0.959374,0.0406264,bins=7
+2017,hand_distinct_block1,6.47091,6,0.372554,0.627446,bins=7
+2017,hand_distinct_block2,2.46632,6,0.872218,0.127782,bins=7
+2017,hand_distinct_block3,5.24561,6,0.512719,0.487281,bins=7
+2017,shanten_by_block,17.8538,18,0.465321,0.534679,cols=7
+2017,shanten_by_seat,12.1473,18,0.839539,0.160461,cols=7
+2017,dice_joint_uniform,41.956,35,0.194759,0.805241,
+2017,dice_d0_uniform,7.858,5,0.164237,0.835763,
+2017,dice_d1_uniform,7.71184,5,0.172848,0.827152,
+2017,dice_independence,26.4562,25,0.383582,0.616418,
+2017,dice_sum_triangular,9.20424,10,0.512837,0.487163,
+2017,consec_same_game_lag1_id_z,0.718747,0,0.472297,,pairs=1638414
+2017,consec_same_game_lag1_type_z,1.01997,0,0.307745,,pairs=1638414
+2017,consec_same_game_lag2_id_z,-0.662506,0,0.507647,,pairs=1469101
+2017,consec_same_game_lag2_type_z,-0.578481,0,0.562939,,pairs=1469101
+2017,consec_same_game_lag3_id_z,-0.394649,0,0.693102,,pairs=1300176
+2017,consec_same_game_lag3_type_z,0.0545553,0,0.956493,,pairs=1300176
+2017,consec_cross_game_lag1_id_z,-0.00485957,0,0.996123,,pairs=169381
+2017,consec_cross_game_lag1_type_z,0.869414,0,0.384621,,pairs=169381
+2018,pos_id136,17983.5,18225,0.897452,0.102548,N=1848988
+2018,pos_id136_row_ks,0.143534,0,0.143534,,KS of 136 row p-values
+2018,pos_id136_col_ks,0.427082,0,0.427082,,KS of column p-values
+2018,pos_type34,4448.88,4455,0.523041,0.476959,N=1848988
+2018,pos_type34_row_ks,0.516579,0,0.516579,,KS of 136 row p-values
+2018,pos_type34_col_ks,0.635875,0,0.635875,,KS of column p-values
+2018,pos_type37,4835.92,4860,0.594032,0.405968,N=1848988
+2018,pos_type37_row_ks,0.426849,0,0.426849,,KS of 136 row p-values
+2018,pos_type37_col_ks,0.468469,0,0.468469,,KS of column p-values
+2018,pair_type_family,8966.27,9044,0.717244,0.282756,mean=9180 var=18636 c=1.01504
+2018,pair_type_lag1_z,0.875527,0,0.381287,,adjacent positions pooled
+2018,pair_type_lag_maxabs,2.8415,0,0.606173,,"argmax lag 79, Bonferroni over 135 lags"
+2018,pair_suit_family,9302.4,9134,0.106319,0.893681,mean=9180 var=18453 c=1.00508
+2018,pair_suit_lag1_z,1.3415,0,0.179758,,adjacent positions pooled
+2018,pair_suit_lag_maxabs,2.36582,0,1,,"argmax lag 126, Bonferroni over 135 lags"
+2018,hand_suit_block0,478.593,462,0.287281,0.712719,bins=463
+2018,hand_suit_block1,506.484,462,0.074839,0.925161,bins=463
+2018,hand_suit_block2,481.692,462,0.254401,0.745599,bins=463
+2018,hand_suit_block3,460.551,462,0.510279,0.489721,bins=463
+2018,hand_distinct_block0,4.90236,6,0.556396,0.443604,bins=7
+2018,hand_distinct_block1,6.13717,6,0.408001,0.591999,bins=7
+2018,hand_distinct_block2,10.5871,6,0.102006,0.897994,bins=7
+2018,hand_distinct_block3,8.15324,6,0.227091,0.772909,bins=7
+2018,shanten_by_block,23.1133,18,0.186272,0.813728,cols=7
+2018,shanten_by_seat,13.074,18,0.787158,0.212842,cols=7
+2018,dice_joint_uniform,28.6199,35,0.768371,0.231629,
+2018,dice_d0_uniform,2.89965,5,0.715454,0.284546,
+2018,dice_d1_uniform,6.23416,5,0.284097,0.715903,
+2018,dice_independence,19.5009,25,0.77249,0.22751,
+2018,dice_sum_triangular,9.36654,10,0.497706,0.502294,
+2018,consec_same_game_lag1_id_z,0.278124,0,0.780917,,pairs=1675442
+2018,consec_same_game_lag1_type_z,-0.15148,0,0.879597,,pairs=1675442
+2018,consec_same_game_lag2_id_z,0.420222,0,0.674324,,pairs=1501958
+2018,consec_same_game_lag2_type_z,0.145453,0,0.884353,,pairs=1501958
+2018,consec_same_game_lag3_id_z,-1.02015,0,0.307658,,pairs=1328886
+2018,consec_same_game_lag3_type_z,-2.18731,0,0.0287197,,pairs=1328886
+2018,consec_cross_game_lag1_id_z,-0.355268,0,0.722389,,pairs=173545
+2018,consec_cross_game_lag1_type_z,-0.638373,0,0.523231,,pairs=173545
+2019,pos_id136,18621.6,18225,0.0194187,0.980581,N=1825404
+2019,pos_id136_row_ks,0.192626,0,0.192626,,KS of 136 row p-values
+2019,pos_id136_col_ks,0.0414297,0,0.0414297,,KS of column p-values
+2019,pos_type34,4610.43,4455,0.0510303,0.94897,N=1825404
+2019,pos_type34_row_ks,0.423174,0,0.423174,,KS of 136 row p-values
+2019,pos_type34_col_ks,0.0868969,0,0.0868969,,KS of column p-values
+2019,pos_type37,5056.81,4860,0.0240417,0.975958,N=1825404
+2019,pos_type37_row_ks,0.151213,0,0.151213,,KS of 136 row p-values
+2019,pos_type37_col_ks,0.0381086,0,0.0381086,,KS of column p-values
+2019,pair_type_family,8724.59,9044,0.991769,0.00823105,mean=9180 var=18636 c=1.01504
+2019,pair_type_lag1_z,-0.948581,0,0.342834,,adjacent positions pooled
+2019,pair_type_lag_maxabs,2.26945,0,1,,"argmax lag 113, Bonferroni over 135 lags"
+2019,pair_suit_family,9226.8,9134,0.244381,0.755619,mean=9180 var=18453 c=1.00508
+2019,pair_suit_lag1_z,-0.84052,0,0.400617,,adjacent positions pooled
+2019,pair_suit_lag_maxabs,2.58247,0,1,,"argmax lag 8, Bonferroni over 135 lags"
+2019,hand_suit_block0,494.789,462,0.140969,0.859031,bins=463
+2019,hand_suit_block1,381.858,462,0.997317,0.00268291,bins=463
+2019,hand_suit_block2,418.079,462,0.929395,0.0706052,bins=463
+2019,hand_suit_block3,439.454,462,0.767948,0.232052,bins=463
+2019,hand_distinct_block0,4.49719,6,0.609715,0.390285,bins=7
+2019,hand_distinct_block1,9.15529,6,0.165031,0.834969,bins=7
+2019,hand_distinct_block2,5.54601,6,0.475913,0.524087,bins=7
+2019,hand_distinct_block3,1.3619,6,0.968135,0.031865,bins=7
+2019,shanten_by_block,10.1878,18,0.925604,0.0743958,cols=7
+2019,shanten_by_seat,24.2163,18,0.148067,0.851933,cols=7
+2019,dice_joint_uniform,26.346,35,0.853817,0.146183,
+2019,dice_d0_uniform,2.35653,5,0.797929,0.202071,
+2019,dice_d1_uniform,5.75283,5,0.331018,0.668982,
+2019,dice_independence,18.2434,25,0.831884,0.168116,
+2019,dice_sum_triangular,7.65745,10,0.662256,0.337744,
+2019,consec_same_game_lag1_id_z,-1.07621,0,0.281833,,pairs=1653776
+2019,consec_same_game_lag1_type_z,-0.759622,0,0.44748,,pairs=1653776
+2019,consec_same_game_lag2_id_z,-0.543753,0,0.586612,,pairs=1482221
+2019,consec_same_game_lag2_type_z,1.58605,0,0.112728,,pairs=1482221
+2019,consec_same_game_lag3_id_z,-0.093448,0,0.925548,,pairs=1311075
+2019,consec_same_game_lag3_type_z,-1.91093,0,0.056014,,pairs=1311075
+2019,consec_cross_game_lag1_id_z,0.00241383,0,0.998074,,pairs=171627
+2019,consec_cross_game_lag1_type_z,-0.100377,0,0.920045,,pairs=171627
+2020,pos_id136,18325.4,18225,0.298669,0.701331,N=2328094
+2020,pos_id136_row_ks,0.292592,0,0.292592,,KS of 136 row p-values
+2020,pos_id136_col_ks,0.375383,0,0.375383,,KS of column p-values
+2020,pos_type34,4437.3,4455,0.571686,0.428314,N=2328094
+2020,pos_type34_row_ks,0.402831,0,0.402831,,KS of 136 row p-values
+2020,pos_type34_col_ks,0.575389,0,0.575389,,KS of column p-values
+2020,pos_type37,4883.67,4860,0.402672,0.597328,N=2328094
+2020,pos_type37_row_ks,0.411697,0,0.411697,,KS of 136 row p-values
+2020,pos_type37_col_ks,0.500474,0,0.500474,,KS of column p-values
+2020,pair_type_family,9112.57,9044,0.303793,0.696207,mean=9180 var=18636 c=1.01504
+2020,pair_type_lag1_z,1.06611,0,0.286376,,adjacent positions pooled
+2020,pair_type_lag_maxabs,2.2275,0,1,,"argmax lag 122, Bonferroni over 135 lags"
+2020,pair_suit_family,9272.81,9134,0.151547,0.848453,mean=9180 var=18453 c=1.00508
+2020,pair_suit_lag1_z,-1.09952,0,0.27154,,adjacent positions pooled
+2020,pair_suit_lag_maxabs,3.11401,0,0.249164,,"argmax lag 74, Bonferroni over 135 lags"
+2020,hand_suit_block0,493.046,468,0.204351,0.795649,bins=469
+2020,hand_suit_block1,413.074,468,0.967756,0.0322442,bins=469
+2020,hand_suit_block2,492.709,468,0.207382,0.792618,bins=469
+2020,hand_suit_block3,462.788,468,0.55929,0.44071,bins=469
+2020,hand_distinct_block0,3.59017,6,0.731937,0.268063,bins=7
+2020,hand_distinct_block1,8.36517,6,0.212552,0.787448,bins=7
+2020,hand_distinct_block2,2.68208,6,0.847559,0.152441,bins=7
+2020,hand_distinct_block3,0.853431,6,0.990564,0.00943607,bins=7
+2020,shanten_by_block,18.272,18,0.437876,0.562124,cols=7
+2020,shanten_by_seat,12.6224,18,0.8135,0.1865,cols=7
+2020,dice_joint_uniform,38.3789,35,0.318923,0.681077,
+2020,dice_d0_uniform,6.5694,5,0.254684,0.745316,
+2020,dice_d1_uniform,8.57813,5,0.127121,0.872879,
+2020,dice_independence,23.257,25,0.562558,0.437442,
+2020,dice_sum_triangular,12.3196,10,0.264238,0.735762,
+2020,consec_same_game_lag1_id_z,-0.303649,0,0.761395,,pairs=2109278
+2020,consec_same_game_lag1_type_z,0.794346,0,0.426994,,pairs=2109278
+2020,consec_same_game_lag2_id_z,-1.72803,0,0.0839831,,pairs=1890562
+2020,consec_same_game_lag2_type_z,-2.06896,0,0.0385502,,pairs=1890562
+2020,consec_same_game_lag3_id_z,0.981289,0,0.32645,,pairs=1672359
+2020,consec_same_game_lag3_type_z,1.27506,0,0.202288,,pairs=1672359
+2020,consec_cross_game_lag1_id_z,-1.08385,0,0.278431,,pairs=218815
+2020,consec_cross_game_lag1_type_z,-0.770969,0,0.440726,,pairs=218815
+2021,pos_id136,18250.5,18225,0.445598,0.554402,N=1993456
+2021,pos_id136_row_ks,0.973452,0,0.973452,,KS of 136 row p-values
+2021,pos_id136_col_ks,0.951518,0,0.951518,,KS of column p-values
+2021,pos_type34,4780.92,4455,0.000363724,0.999636,N=1993456
+2021,pos_type34_row_ks,0.000745171,0,0.000745171,,KS of 136 row p-values
+2021,pos_type34_col_ks,0.0225168,0,0.0225168,,KS of column p-values
+2021,pos_type37,5178.04,4860,0.000775896,0.999224,N=1993456
+2021,pos_type37_row_ks,0.0242871,0,0.0242871,,KS of 136 row p-values
+2021,pos_type37_col_ks,0.0465505,0,0.0465505,,KS of column p-values
+2021,pair_type_family,8776.95,9044,0.977281,0.022719,mean=9180 var=18636 c=1.01504
+2021,pair_type_lag1_z,0.780761,0,0.434943,,adjacent positions pooled
+2021,pair_type_lag_maxabs,2.74884,0,0.807382,,"argmax lag 63, Bonferroni over 135 lags"
+2021,pair_suit_family,8967.04,9134,0.891557,0.108443,mean=9180 var=18453 c=1.00508
+2021,pair_suit_lag1_z,-0.115929,0,0.907709,,adjacent positions pooled
+2021,pair_suit_lag_maxabs,2.99239,0,0.373688,,"argmax lag 84, Bonferroni over 135 lags"
+2021,hand_suit_block0,481.362,462,0.257799,0.742201,bins=463
+2021,hand_suit_block1,489.953,462,0.177871,0.822129,bins=463
+2021,hand_suit_block2,450.955,462,0.634698,0.365302,bins=463
+2021,hand_suit_block3,492.098,462,0.160779,0.839221,bins=463
+2021,hand_distinct_block0,3.93804,6,0.685061,0.314939,bins=7
+2021,hand_distinct_block1,3.52245,6,0.740981,0.259019,bins=7
+2021,hand_distinct_block2,3.09841,6,0.796398,0.203602,bins=7
+2021,hand_distinct_block3,4.57785,6,0.598977,0.401023,bins=7
+2021,shanten_by_block,24.3931,18,0.142567,0.857433,cols=7
+2021,shanten_by_seat,15.2508,18,0.644678,0.355322,cols=7
+2021,dice_joint_uniform,38.9098,35,0.298044,0.701956,
+2021,dice_d0_uniform,4.62442,5,0.463411,0.536589,
+2021,dice_d1_uniform,14.6553,5,0.0119413,0.988059,
+2021,dice_independence,19.648,25,0.765038,0.234962,
+2021,dice_sum_triangular,10.1116,10,0.430755,0.569245,
+2021,consec_same_game_lag1_id_z,0.162211,0,0.87114,,pairs=1806143
+2021,consec_same_game_lag1_type_z,-0.295264,0,0.767792,,pairs=1806143
+2021,consec_same_game_lag2_id_z,0.740355,0,0.459085,,pairs=1618908
+2021,consec_same_game_lag2_type_z,1.22427,0,0.22085,,pairs=1618908
+2021,consec_same_game_lag3_id_z,0.714471,0,0.474936,,pairs=1432066
+2021,consec_same_game_lag3_type_z,-0.11945,0,0.904919,,pairs=1432066
+2021,consec_cross_game_lag1_id_z,0.471354,0,0.637388,,pairs=187312
+2021,consec_cross_game_lag1_type_z,1.92721,0,0.0539538,,pairs=187312
+2022,pos_id136,18089.8,18225,0.759995,0.240005,N=1782346
+2022,pos_id136_row_ks,0.796497,0,0.796497,,KS of 136 row p-values
+2022,pos_id136_col_ks,0.520632,0,0.520632,,KS of column p-values
+2022,pos_type34,4294.83,4455,0.956413,0.0435873,N=1782346
+2022,pos_type34_row_ks,0.22611,0,0.22611,,KS of 136 row p-values
+2022,pos_type34_col_ks,0.230291,0,0.230291,,KS of column p-values
+2022,pos_type37,4713.89,4860,0.931937,0.0680628,N=1782346
+2022,pos_type37_row_ks,0.454807,0,0.454807,,KS of 136 row p-values
+2022,pos_type37_col_ks,0.222106,0,0.222106,,KS of column p-values
+2022,pair_type_family,8812.12,9044,0.958552,0.0414479,mean=9180 var=18636 c=1.01504
+2022,pair_type_lag1_z,0.164879,0,0.869039,,adjacent positions pooled
+2022,pair_type_lag_maxabs,2.68753,0,0.971768,,"argmax lag 8, Bonferroni over 135 lags"
+2022,pair_suit_family,9277.74,9134,0.14323,0.85677,mean=9180 var=18453 c=1.00508
+2022,pair_suit_lag1_z,-1.10851,0,0.267642,,adjacent positions pooled
+2022,pair_suit_lag_maxabs,3.09343,0,0.267107,,"argmax lag 102, Bonferroni over 135 lags"
+2022,hand_suit_block0,483.96,462,0.23174,0.76826,bins=463
+2022,hand_suit_block1,452.536,462,0.614673,0.385327,bins=463
+2022,hand_suit_block2,450.819,462,0.636398,0.363602,bins=463
+2022,hand_suit_block3,473.114,462,0.35026,0.64974,bins=463
+2022,hand_distinct_block0,2.20724,6,0.899686,0.100314,bins=7
+2022,hand_distinct_block1,5.41666,6,0.491586,0.508414,bins=7
+2022,hand_distinct_block2,4.72279,6,0.579826,0.420174,bins=7
+2022,hand_distinct_block3,6.21488,6,0.399555,0.600445,bins=7
+2022,shanten_by_block,14.4059,18,0.702273,0.297727,cols=7
+2022,shanten_by_seat,21.5233,18,0.253837,0.746163,cols=7
+2022,dice_joint_uniform,37.7265,35,0.34566,0.65434,
+2022,dice_d0_uniform,9.19586,5,0.101502,0.898498,
+2022,dice_d1_uniform,9.98486,5,0.0756654,0.924335,
+2022,dice_independence,18.5726,25,0.817138,0.182862,
+2022,dice_sum_triangular,7.89377,10,0.639212,0.360788,
+2022,consec_same_game_lag1_id_z,-0.118044,0,0.906033,,pairs=1614719
+2022,consec_same_game_lag1_type_z,-0.273932,0,0.784137,,pairs=1614719
+2022,consec_same_game_lag2_id_z,1.19952,0,0.230325,,pairs=1447159
+2022,consec_same_game_lag2_type_z,3.2481,0,0.00116178,,pairs=1447159
+2022,consec_same_game_lag3_id_z,-0.791963,0,0.428382,,pairs=1279989
+2022,consec_same_game_lag3_type_z,-0.475012,0,0.634778,,pairs=1279989
+2022,consec_cross_game_lag1_id_z,1.44594,0,0.148193,,pairs=167626
+2022,consec_cross_game_lag1_type_z,1.48402,0,0.137803,,pairs=167626
+2023,pos_id136,18244.2,18225,0.458487,0.541513,N=1791077
+2023,pos_id136_row_ks,0.522934,0,0.522934,,KS of 136 row p-values
+2023,pos_id136_col_ks,0.904245,0,0.904245,,KS of column p-values
+2023,pos_type34,4453.02,4455,0.505545,0.494455,N=1791077
+2023,pos_type34_row_ks,0.921656,0,0.921656,,KS of 136 row p-values
+2023,pos_type34_col_ks,0.981571,0,0.981571,,KS of column p-values
+2023,pos_type37,4859.23,4860,0.500435,0.499565,N=1791077
+2023,pos_type37_row_ks,0.992861,0,0.992861,,KS of 136 row p-values
+2023,pos_type37_col_ks,0.926476,0,0.926476,,KS of column p-values
+2023,pair_type_family,9048.84,9044,0.483668,0.516332,mean=9180 var=18636 c=1.01504
+2023,pair_type_lag1_z,0.355129,0,0.722493,,adjacent positions pooled
+2023,pair_type_lag_maxabs,2.73983,0,0.829868,,"argmax lag 134, Bonferroni over 135 lags"
+2023,pair_suit_family,9062.75,9134,0.698645,0.301355,mean=9180 var=18453 c=1.00508
+2023,pair_suit_lag1_z,-0.771298,0,0.44053,,adjacent positions pooled
+2023,pair_suit_lag_maxabs,2.7203,0,0.880509,,"argmax lag 76, Bonferroni over 135 lags"
+2023,hand_suit_block0,476.965,462,0.30539,0.69461,bins=463
+2023,hand_suit_block1,402.011,462,0.979516,0.020484,bins=463
+2023,hand_suit_block2,421.341,462,0.912587,0.0874125,bins=463
+2023,hand_suit_block3,470.047,462,0.387782,0.612218,bins=463
+2023,hand_distinct_block0,3.19807,6,0.783608,0.216392,bins=7
+2023,hand_distinct_block1,5.61709,6,0.46742,0.53258,bins=7
+2023,hand_distinct_block2,4.00433,6,0.676091,0.323909,bins=7
+2023,hand_distinct_block3,4.94599,6,0.550759,0.449241,bins=7
+2023,shanten_by_block,9.09123,18,0.957592,0.0424083,cols=7
+2023,shanten_by_seat,18.1741,18,0.444239,0.555761,cols=7
+2023,dice_joint_uniform,37.77,35,0.343842,0.656158,
+2023,dice_d0_uniform,8.82048,5,0.116442,0.883558,
+2023,dice_d1_uniform,6.9291,5,0.225967,0.774033,
+2023,dice_independence,22.0097,25,0.635182,0.364818,
+2023,dice_sum_triangular,6.3675,10,0.783501,0.216499,
+2023,consec_same_game_lag1_id_z,-0.761564,0,0.446321,,pairs=1622300
+2023,consec_same_game_lag1_type_z,0.47298,0,0.636227,,pairs=1622300
+2023,consec_same_game_lag2_id_z,-0.338405,0,0.735058,,pairs=1453605
+2023,consec_same_game_lag2_type_z,0.017608,0,0.985952,,pairs=1453605
+2023,consec_same_game_lag3_id_z,0.628913,0,0.529406,,pairs=1285281
+2023,consec_same_game_lag3_type_z,0.772651,0,0.439729,,pairs=1285281
+2023,consec_cross_game_lag1_id_z,0.73024,0,0.465243,,pairs=168776
+2023,consec_cross_game_lag1_type_z,1.93886,0,0.0525181,,pairs=168776
+2024,pos_id136,18142.7,18225,0.665822,0.334178,N=1952493
+2024,pos_id136_row_ks,0.540643,0,0.540643,,KS of 136 row p-values
+2024,pos_id136_col_ks,0.377977,0,0.377977,,KS of column p-values
+2024,pos_type34,4418.22,4455,0.649404,0.350596,N=1952493
+2024,pos_type34_row_ks,0.84831,0,0.84831,,KS of 136 row p-values
+2024,pos_type34_col_ks,0.920931,0,0.920931,,KS of column p-values
+2024,pos_type37,4783.71,4860,0.77968,0.22032,N=1952493
+2024,pos_type37_row_ks,0.485868,0,0.485868,,KS of 136 row p-values
+2024,pos_type37_col_ks,0.774169,0,0.774169,,KS of column p-values
+2024,pair_type_family,8924.01,9044,0.813576,0.186424,mean=9180 var=18636 c=1.01504
+2024,pair_type_lag1_z,-0.615917,0,0.537949,,adjacent positions pooled
+2024,pair_type_lag_maxabs,3.1331,0,0.233508,,"argmax lag 103, Bonferroni over 135 lags"
+2024,pair_suit_family,9144.89,9134,0.464709,0.535291,mean=9180 var=18453 c=1.00508
+2024,pair_suit_lag1_z,0.348795,0,0.727244,,adjacent positions pooled
+2024,pair_suit_lag_maxabs,2.64484,0,1,,"argmax lag 53, Bonferroni over 135 lags"
+2024,hand_suit_block0,453.977,462,0.596193,0.403807,bins=463
+2024,hand_suit_block1,478.982,462,0.28304,0.71696,bins=463
+2024,hand_suit_block2,443.31,462,0.726191,0.273809,bins=463
+2024,hand_suit_block3,444.455,462,0.713168,0.286832,bins=463
+2024,hand_distinct_block0,9.92464,6,0.127862,0.872138,bins=7
+2024,hand_distinct_block1,11.3998,6,0.0767792,0.923221,bins=7
+2024,hand_distinct_block2,8.6075,6,0.196885,0.803115,bins=7
+2024,hand_distinct_block3,3.02274,6,0.805987,0.194013,bins=7
+2024,shanten_by_block,11.7294,18,0.860887,0.139113,cols=7
+2024,shanten_by_seat,15.1738,18,0.650003,0.349997,cols=7
+2024,dice_joint_uniform,24.5821,35,0.905573,0.0944266,
+2024,dice_d0_uniform,1.27549,5,0.937433,0.062567,
+2024,dice_d1_uniform,8.23997,5,0.143497,0.856503,
+2024,dice_independence,15.0707,25,0.939714,0.0602855,
+2024,dice_sum_triangular,4.83537,10,0.9019,0.0980996,
+2024,consec_same_game_lag1_id_z,-0.442961,0,0.657794,,pairs=1768069
+2024,consec_same_game_lag1_type_z,-0.878857,0,0.379479,,pairs=1768069
+2024,consec_same_game_lag2_id_z,0.283681,0,0.776655,,pairs=1583714
+2024,consec_same_game_lag2_type_z,-0.595963,0,0.5512,,pairs=1583714
+2024,consec_same_game_lag3_id_z,-0.33978,0,0.734022,,pairs=1399767
+2024,consec_same_game_lag3_type_z,0.228962,0,0.818899,,pairs=1399767
+2024,consec_cross_game_lag1_id_z,-0.523932,0,0.600326,,pairs=184423
+2024,consec_cross_game_lag1_type_z,-0.306044,0,0.759571,,pairs=184423

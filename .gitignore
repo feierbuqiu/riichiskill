@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+.hypothesis/
+.ipynb_checkpoints/
+
+# Game records, intermediate data and trained weights never enter the repository
+*.parquet
+*.zst
+*.tar
+*.db
+*.sqlite
+*.npz
+*.pt
+*.pth
+*.ckpt

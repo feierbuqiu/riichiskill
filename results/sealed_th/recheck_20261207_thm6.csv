@@ -1,0 +1,9 @@
+metric,rule,group,n_acc,n_seats,z_sumL,z_quad,pass_flag
+7dan_pt,至少 60 局（原做法）,first50_low,746,219408,0.95,1.636,true
+7dan_pt,至少 60 局（原做法）,first50_high,692,251581,-0.612,-0.161,true
+7dan_pt,至少 50 局（事前）,first50_low,764,201683,0.494,1.312,true
+7dan_pt,至少 50 局（事前）,first50_high,761,269708,-0.28,0.288,true
+avg_rank,至少 60 局（原做法）,first50_low,791,290324,0.242,0.773,true
+avg_rank,至少 60 局（原做法）,first50_high,647,180665,-0.782,1.135,true
+avg_rank,至少 50 局（事前）,first50_low,815,290457,0.262,0.772,true
+avg_rank,至少 50 局（事前）,first50_high,710,180934,-0.613,1.137,true

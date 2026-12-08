@@ -1,0 +1,3 @@
+my_values,cells_x_tiles,max_abs_diff_O,cells_with_O_different,max_rel_diff_E,max_rel_diff_V,total_O_mine,total_O_core1_csv
+engine_acc_summed_over_years,8325,0,0,5e-05,4.97e-05,1190410007,1190410007
+fine_layers_summed_back,8325,0,0,5e-05,4.97e-05,1190410007,1190410007

@@ -1,0 +1,13 @@
+pairs,design,K_lags,selected_lags,min_abs_z_in_selection_half,mean_oriented_z_in_other_half,z_of_mean(se 1/sqrt K),p_one_sided
+same_type,"select in even years, test in odd years",1,60,3.05242,2.12746,2.12746,0.0166909
+same_type,"select in even years, test in odd years",5,60/5/50/42/102,2.38648,0.575636,1.28716,0.099019
+same_type,"select in even years, test in odd years",10,60/5/50/42/102/121/105/76/79/87,1.76075,0.29496,0.932746,0.175475
+same_type,"select in odd years, test in even years",1,100,2.83259,-0.60038,-0.60038,0.725874
+same_type,"select in odd years, test in even years",5,100/81/110/60/113,2.02631,0.367661,0.822115,0.205506
+same_type,"select in odd years, test in even years",10,100/81/110/60/113/70/11/24/34/6,1.68057,0.206627,0.653412,0.256745
+same_suit,"select in even years, test in odd years",1,58,3.09749,0.484026,0.484026,0.314184
+same_suit,"select in even years, test in odd years",5,58/50/132/28/3,2.12648,0.394106,0.881248,0.189092
+same_suit,"select in even years, test in odd years",10,58/50/132/28/3/32/44/130/23/72,1.59621,0.496895,1.57132,0.0580543
+same_suit,"select in odd years, test in even years",1,72,2.57419,1.59621,1.59621,0.0552206
+same_suit,"select in odd years, test in even years",5,72/118/48/123/134,1.86866,-0.128554,-0.287455,0.613118
+same_suit,"select in odd years, test in even years",10,72/118/48/123/134/24/75/28/105/38,1.67922,-0.0100835,-0.0318867,0.512719

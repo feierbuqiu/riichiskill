@@ -1,0 +1,21 @@
+room,record,s2_within_account,V_true_variance,target_confidence,hanchan_needed
+Throne,Raw record,23329.0,14.057,0.8,3144
+Throne,Raw record,23329.0,14.057,0.85,6393
+Throne,Raw record,23329.0,14.057,0.9,15720
+Throne,Raw record,23329.0,14.057,0.95,66158
+Throne,Luck-corrected record,12064.0,14.057,0.8,1626
+Throne,Luck-corrected record,12064.0,14.057,0.85,3306
+Throne,Luck-corrected record,12064.0,14.057,0.9,8130
+Throne,Luck-corrected record,12064.0,14.057,0.95,34212
+Jade,Raw record,17285.71,25.287,0.8,1295
+Jade,Raw record,17285.71,25.287,0.85,2634
+Jade,Raw record,17285.71,25.287,0.9,6475
+Jade,Raw record,17285.71,25.287,0.95,27250
+Jade,Corrected (old-format logs),10324.37,25.287,0.8,774
+Jade,Corrected (old-format logs),10324.37,25.287,0.85,1573
+Jade,Corrected (old-format logs),10324.37,25.287,0.9,3868
+Jade,Corrected (old-format logs),10324.37,25.287,0.95,16276
+Jade,Corrected (full information),9333.31,25.287,0.8,700
+Jade,Corrected (full information),9333.31,25.287,0.85,1422
+Jade,Corrected (full information),9333.31,25.287,0.9,3497
+Jade,Corrected (full information),9333.31,25.287,0.95,14714

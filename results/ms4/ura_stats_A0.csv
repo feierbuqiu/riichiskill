@@ -1,0 +1,9 @@
+房间,年份,games,candidates,triple_ron_skipped,jobs,ok_rows,delta_equals_real,actual_state_equals_real,actual_state_differs,yakuman_skipped,model_fail_skipped,unseen_lt_k,not_in_support,exception,kernel_not_ok,hand_not_ok,nhora_mismatch,riichi_flag_mismatch,no_riichi_winner,k_mismatch,ura_tiles_bad,winner_order_mismatch
+throne,2019,7580,27078,1,27078,27068,27068,27068,0,9,1,0,0,0,0,0,0,0,0,0,0,0
+throne,2020,20869,75777,3,75777,75701,75700,75701,0,75,1,0,0,0,0,0,0,0,0,0,0,0
+throne,2021,40798,152380,10,152380,152246,152246,152246,0,134,0,0,0,0,0,0,0,0,0,0,0,0
+throne,2022,158612,595350,20,595350,594908,594898,594901,7,442,0,0,0,0,0,0,0,0,0,0,0,0
+throne,2023,243728,921335,55,921335,920705,920695,920696,9,630,0,0,0,0,0,0,0,0,0,0,0,0
+throne,2024,288295,1100332,62,1100332,1099588,1099572,1099575,13,744,0,0,0,0,0,0,0,0,0,0,0,0
+jade,2019,12396,44470,4,44470,44429,44426,44427,2,40,1,0,0,0,0,0,0,0,0,0,0,0
+jade,2020,29101,108087,5,108087,107991,107989,107989,2,95,1,0,0,0,0,0,0,0,0,0,0,0

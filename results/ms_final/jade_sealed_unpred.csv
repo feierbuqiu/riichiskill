@@ -1,0 +1,6 @@
+outcome,n_seats,n_acc,r2_oos,cluster_z,z_raw_mean,z_corrected_mean,z_log_games,z_decision_score,max_games_per_account,p99_games_per_account,median_games_per_account,z_all,z_without_top1pct_by_games,share_S2_top1pct,share_games_top1pct_by_games,z_perm_sd,z_perm_min,z_perm_max
+"final score, unit coefficients",2045704,36061,-5.4e-06,-4.0637868,-4.6506881,-5.1348342,-2.2876565,-4.849546,828,304.4,35.0,-4.0637868,-4.0563928,0.3800557,0.0693786,,,
+"final score, without the seat-order term",2045704,36061,-5.4e-06,-4.047525,-4.7859977,-5.2130398,-2.7803823,-3.6574433,828,304.4,35.0,-4.047525,-3.9798703,0.3704388,0.0693786,,,
+"truncated score, coefficient C (frozen outcome)",2045704,36061,1.21e-05,4.9596717,0.8807793,-4.7388889,3.0219867,0.5297536,828,304.4,35.0,4.9596717,5.3046606,0.3392125,0.0693786,,,
+"final score, features permuted across accounts (20 draws)",2045704,36061,nan,-1.4550932,,,,,,,,,,,,1.8173498,-6.4133936,0.8432624
+"truncated score (frozen outcome), features permuted across accounts (20 draws)",2045704,36061,nan,-0.7601148,,,,,,,,,,,,1.4820831,-4.8121242,2.1289409

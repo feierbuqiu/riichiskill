@@ -1,0 +1,13 @@
+period,metric,metric_cn,check_type,group,n_obs_or_acc,stat1_name,stat1_val,stat2_name,stat2_val,pass_flag
+2023_2024_L5,7dan_pt,七段配分净PT,pregame_predictability,all_valid_ge20_prior,667911,r2_oos,5e-06,z_improve,1.04,True
+2023_2024_L5,7dan_pt,七段配分净PT,thm6_identities_post50,pre50_top_half,1054,z_sumL,-0.233,z_quad,-0.318,True
+2023_2024_L5,7dan_pt,七段配分净PT,thm6_identities_post50,pre50_bot_half,1053,z_sumL,1.208,z_quad,0.964,True
+2023_2024_L5,avg_rank,平均顺位,pregame_predictability,all_valid_ge20_prior,667911,r2_oos,3e-06,z_improve,0.519,True
+2023_2024_L5,avg_rank,平均顺位,thm6_identities_post50,pre50_top_half,1054,z_sumL,-0.81,z_quad,0.575,True
+2023_2024_L5,avg_rank,平均顺位,thm6_identities_post50,pre50_bot_half,1053,z_sumL,-0.271,z_quad,-0.205,True
+2021_2022_L4F,7dan_pt,七段配分净PT,pregame_predictability,all_valid_ge20_prior,652006,r2_oos,-2e-05,z_improve,-2.099,True
+2021_2022_L4F,7dan_pt,七段配分净PT,thm6_identities_post50,pre50_top_half,1142,z_sumL,-0.496,z_quad,1.274,True
+2021_2022_L4F,7dan_pt,七段配分净PT,thm6_identities_post50,pre50_bot_half,1142,z_sumL,1.919,z_quad,0.473,True
+2021_2022_L4F,avg_rank,平均顺位,pregame_predictability,all_valid_ge20_prior,652006,r2_oos,-9e-06,z_improve,-1.138,True
+2021_2022_L4F,avg_rank,平均顺位,thm6_identities_post50,pre50_top_half,1142,z_sumL,-1.95,z_quad,0.913,True
+2021_2022_L4F,avg_rank,平均顺位,thm6_identities_post50,pre50_bot_half,1142,z_sumL,0.651,z_quad,0.973,True

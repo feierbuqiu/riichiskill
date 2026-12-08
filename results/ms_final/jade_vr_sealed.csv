@@ -1,0 +1,3 @@
+set,games,seats,var_final_true,var_final_recon,mean_resid_var,var_corrected,vr_final,vr_final_se,vr_final_recon_den,vr_final_recon_den_se,L_mean,max_cat_corr,var_trunc,var_trunc_corrected_C,vr_trunc_C,corr_final_trunc,red_five_games,red_five_hands
+sealed 2026,86205,344820,17664.276299,17560.023517,104.252782,10429.147398,0.590409,0.001604,0.593914,0.001624,-1e-06,0.008626,17091.972258,10603.188385,0.620361,0.881279,569,571
+sealed 2025,933870,3735480,17667.038477,17563.598958,103.439519,10430.743107,0.590407,0.000464,0.593884,0.000466,-1e-06,0.00106,17093.874204,10602.980169,0.62028,0.880141,6625,6660

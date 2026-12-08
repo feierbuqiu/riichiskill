@@ -1,0 +1,5 @@
+set,accounts,seats,seats_with_L,per_game_var_raw,per_game_var_cor,acc100,within_raw_acc100,within_cor_acc100,blocks,within_cor_blocks,ratio_cor_to_raw_acc100,mean_resid_var_acc100,within_raw_true_acc100,mean_resid_var_all,within_true_final,within_true_final_minus_LA,within_recon_final,within_recon_final_minus_L_final,within_truncated,within_truncated_minus_L_C,mean_resid_var,within_recon_final_plus_resid
+"truncated score, IND-1 table (reproduction)",83978,7124378,7123982,16981.7705,10584.3579,21672,16766.2135,10411.6591,185603,10519.605,0.621,,,,,,,,,,,
+"reconstructed final score, unit-coefficient correction",94558,8465675,8465675,17465.3357,10412.2366,26050,17256.0768,10251.4674,216577,10344.9892,0.5905,103.3885,17359.4653,104.4256,,,,,,,,
+truncated score on the same rows (coefficient-C correction),94558,8465675,8465675,17009.0177,10597.092,26050,16837.8951,10459.3592,216577,10535.7865,0.6212,,,,,,,,,,,
+complete-log games 2019–2020 (v5_40 estimator),8014,139685,,,,,,,,,,,,,17372.0986,9333.7272,17265.7306,10526.2866,16840.936,10724.1747,110.5239,17376.2545

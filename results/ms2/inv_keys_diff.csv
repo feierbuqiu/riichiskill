@@ -1,0 +1,10 @@
+type,key,count,remark
+hora,pai,20405941,解析器认识该键但不读它
+ryukyoku,reason,228650,解析器不认识该键（跳过）
+start_game,names,3070224,解析器不认识该键（跳过）
+start_game,aka_flag,801658,只有 801658 / 3070224 个该类型事件带这个键
+start_game,kyoku_first,801658,只有 801658 / 3070224 个该类型事件带这个键
+kakan,consumed,280600,只有 280600 / 1451717 个该类型事件带这个键
+hora,deltas,7246045,只有 7246045 / 27651986 个该类型事件带这个键
+hora,ura_markers,7246045,只有 7246045 / 27651986 个该类型事件带这个键
+ryukyoku,deltas,1274102,只有 1274102 / 4830429 个该类型事件带这个键

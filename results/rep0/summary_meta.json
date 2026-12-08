@@ -1,0 +1,9 @@
+{
+  "created": "2026-12-05 20:31:11",
+  "elapsed_sec": 3.1,
+  "seed": 20261205,
+  "n_fictional_accounts": 4000,
+  "n_simulated_games": 645498,
+  "n_active_ge200": 2149,
+  "note": "全部为程序生成的虚构选手与模拟对局，不含任何真实账号或真实牌谱数据。"
+}

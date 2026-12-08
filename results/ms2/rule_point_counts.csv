@@ -1,0 +1,283 @@
+format,rule_point,unit,room,year,count,note
+A,games_replayed,games,jade,2019,12464,
+A,kyoku_replayed,kyoku,jade,2019,130258,
+A,triple_ron,kyoku,jade,2019,7,只保留两个 hora 事件：第一家和第二家；第一、二家都没有被接受的立直而第三家有时保留第一家和第三家；未保留那一家的点数变动并入第二个 hora
+A,triple_ron,games,jade,2019,7,
+A,chankan_kyoku,kyoku,jade,2019,41,
+A,rinshan_win_kyoku,kyoku,jade,2019,336,
+A,haitei_houtei_kyoku,kyoku,jade,2019,956,
+A,abort_with_pending_riichi,seats_paid_1000,jade,2019,16,中途流局时已宣言立直并已付 1000 的座位
+A,abort_with_pending_riichi,seats_not_paid,jade,2019,0,已宣言立直但没有付 1000 的座位
+A,abort_with_pending_riichi,seats_unknown_last_kyoku,jade,2019,0,最后一个小局，无法由下一局点数判断
+A,a_kan_dora_events_moved,kyoku,jade,2019,7519,dora 事件挪到开杠事件后面（CORE-1 的规则）
+A,a_unmatched_kan,kyoku,jade,2019,251,杠数多于 dora 事件数
+A,kan_events,events,jade,2019,14703,
+A,dora_events,events,jade,2019,14452,
+A,games_replayed,games,throne,2019,7603,
+A,kyoku_replayed,kyoku,throne,2019,80963,
+A,triple_ron,kyoku,throne,2019,4,只保留两个 hora 事件：第一家和第二家；第一、二家都没有被接受的立直而第三家有时保留第一家和第三家；未保留那一家的点数变动并入第二个 hora
+A,triple_ron,games,throne,2019,4,
+A,chankan_kyoku,kyoku,throne,2019,19,
+A,rinshan_win_kyoku,kyoku,throne,2019,199,
+A,haitei_houtei_kyoku,kyoku,throne,2019,589,
+A,abort_with_pending_riichi,seats_paid_1000,throne,2019,12,中途流局时已宣言立直并已付 1000 的座位
+A,abort_with_pending_riichi,seats_not_paid,throne,2019,0,已宣言立直但没有付 1000 的座位
+A,abort_with_pending_riichi,seats_unknown_last_kyoku,throne,2019,0,最后一个小局，无法由下一局点数判断
+A,a_kan_dora_events_moved,kyoku,throne,2019,3556,dora 事件挪到开杠事件后面（CORE-1 的规则）
+A,a_unmatched_kan,kyoku,throne,2019,119,杠数多于 dora 事件数
+A,kan_events,events,throne,2019,7559,
+A,dora_events,events,throne,2019,7440,
+A,games_replayed,games,jade,2020,29133,
+A,kyoku_replayed,kyoku,jade,2020,306125,
+A,triple_ron,kyoku,jade,2020,15,只保留两个 hora 事件：第一家和第二家；第一、二家都没有被接受的立直而第三家有时保留第一家和第三家；未保留那一家的点数变动并入第二个 hora
+A,triple_ron,games,jade,2020,15,
+A,chankan_kyoku,kyoku,jade,2020,93,
+A,rinshan_win_kyoku,kyoku,jade,2020,766,
+A,haitei_houtei_kyoku,kyoku,jade,2020,2324,
+A,abort_with_pending_riichi,seats_paid_1000,jade,2020,49,中途流局时已宣言立直并已付 1000 的座位
+A,abort_with_pending_riichi,seats_not_paid,jade,2020,0,已宣言立直但没有付 1000 的座位
+A,abort_with_pending_riichi,seats_unknown_last_kyoku,jade,2020,0,最后一个小局，无法由下一局点数判断
+A,a_kan_dora_events_moved,kyoku,jade,2020,15168,dora 事件挪到开杠事件后面（CORE-1 的规则）
+A,a_unmatched_kan,kyoku,jade,2020,512,杠数多于 dora 事件数
+A,kan_events,events,jade,2020,31421,
+A,dora_events,events,jade,2020,30908,
+A,games_replayed,games,throne,2020,20916,
+A,kyoku_replayed,kyoku,throne,2020,221659,
+A,triple_ron,kyoku,throne,2020,7,只保留两个 hora 事件：第一家和第二家；第一、二家都没有被接受的立直而第三家有时保留第一家和第三家；未保留那一家的点数变动并入第二个 hora
+A,triple_ron,games,throne,2020,7,
+A,chankan_kyoku,kyoku,throne,2020,43,
+A,rinshan_win_kyoku,kyoku,throne,2020,508,
+A,haitei_houtei_kyoku,kyoku,throne,2020,1705,
+A,abort_with_pending_riichi,seats_paid_1000,throne,2020,24,中途流局时已宣言立直并已付 1000 的座位
+A,abort_with_pending_riichi,seats_not_paid,throne,2020,0,已宣言立直但没有付 1000 的座位
+A,abort_with_pending_riichi,seats_unknown_last_kyoku,throne,2020,0,最后一个小局，无法由下一局点数判断
+A,a_kan_dora_events_moved,kyoku,throne,2020,9203,dora 事件挪到开杠事件后面（CORE-1 的规则）
+A,a_unmatched_kan,kyoku,throne,2020,308,杠数多于 dora 事件数
+A,kan_events,events,throne,2020,20562,
+A,dora_events,events,throne,2020,20252,
+A,games_replayed,games,jade,2021,0,
+A,kyoku_replayed,kyoku,jade,2021,0,
+A,triple_ron,kyoku,jade,2021,0,只保留两个 hora 事件：第一家和第二家；第一、二家都没有被接受的立直而第三家有时保留第一家和第三家；未保留那一家的点数变动并入第二个 hora
+A,triple_ron,games,jade,2021,0,
+A,chankan_kyoku,kyoku,jade,2021,0,
+A,rinshan_win_kyoku,kyoku,jade,2021,0,
+A,haitei_houtei_kyoku,kyoku,jade,2021,0,
+A,abort_with_pending_riichi,seats_paid_1000,jade,2021,0,中途流局时已宣言立直并已付 1000 的座位
+A,abort_with_pending_riichi,seats_not_paid,jade,2021,0,已宣言立直但没有付 1000 的座位
+A,abort_with_pending_riichi,seats_unknown_last_kyoku,jade,2021,0,最后一个小局，无法由下一局点数判断
+A,a_kan_dora_events_moved,kyoku,jade,2021,0,dora 事件挪到开杠事件后面（CORE-1 的规则）
+A,a_unmatched_kan,kyoku,jade,2021,0,杠数多于 dora 事件数
+A,kan_events,events,jade,2021,0,
+A,dora_events,events,jade,2021,0,
+A,games_replayed,games,throne,2021,40805,
+A,kyoku_replayed,kyoku,throne,2021,432924,
+A,triple_ron,kyoku,throne,2021,18,只保留两个 hora 事件：第一家和第二家；第一、二家都没有被接受的立直而第三家有时保留第一家和第三家；未保留那一家的点数变动并入第二个 hora
+A,triple_ron,games,throne,2021,18,
+A,chankan_kyoku,kyoku,throne,2021,76,
+A,rinshan_win_kyoku,kyoku,throne,2021,985,
+A,haitei_houtei_kyoku,kyoku,throne,2021,3242,
+A,abort_with_pending_riichi,seats_paid_1000,throne,2021,68,中途流局时已宣言立直并已付 1000 的座位
+A,abort_with_pending_riichi,seats_not_paid,throne,2021,0,已宣言立直但没有付 1000 的座位
+A,abort_with_pending_riichi,seats_unknown_last_kyoku,throne,2021,0,最后一个小局，无法由下一局点数判断
+A,a_kan_dora_events_moved,kyoku,throne,2021,16203,dora 事件挪到开杠事件后面（CORE-1 的规则）
+A,a_unmatched_kan,kyoku,throne,2021,556,杠数多于 dora 事件数
+A,kan_events,events,throne,2021,38088,
+A,dora_events,events,throne,2021,37530,
+A,games_replayed,games,jade,2022,0,
+A,kyoku_replayed,kyoku,jade,2022,0,
+A,triple_ron,kyoku,jade,2022,0,只保留两个 hora 事件：第一家和第二家；第一、二家都没有被接受的立直而第三家有时保留第一家和第三家；未保留那一家的点数变动并入第二个 hora
+A,triple_ron,games,jade,2022,0,
+A,chankan_kyoku,kyoku,jade,2022,0,
+A,rinshan_win_kyoku,kyoku,jade,2022,0,
+A,haitei_houtei_kyoku,kyoku,jade,2022,0,
+A,abort_with_pending_riichi,seats_paid_1000,jade,2022,0,中途流局时已宣言立直并已付 1000 的座位
+A,abort_with_pending_riichi,seats_not_paid,jade,2022,0,已宣言立直但没有付 1000 的座位
+A,abort_with_pending_riichi,seats_unknown_last_kyoku,jade,2022,0,最后一个小局，无法由下一局点数判断
+A,a_kan_dora_events_moved,kyoku,jade,2022,0,dora 事件挪到开杠事件后面（CORE-1 的规则）
+A,a_unmatched_kan,kyoku,jade,2022,0,杠数多于 dora 事件数
+A,kan_events,events,jade,2022,0,
+A,dora_events,events,jade,2022,0,
+A,games_replayed,games,throne,2022,158644,
+A,kyoku_replayed,kyoku,throne,2022,1679886,
+A,triple_ron,kyoku,throne,2022,45,只保留两个 hora 事件：第一家和第二家；第一、二家都没有被接受的立直而第三家有时保留第一家和第三家；未保留那一家的点数变动并入第二个 hora
+A,triple_ron,games,throne,2022,45,
+A,chankan_kyoku,kyoku,throne,2022,330,
+A,rinshan_win_kyoku,kyoku,throne,2022,3620,
+A,haitei_houtei_kyoku,kyoku,throne,2022,12714,
+A,abort_with_pending_riichi,seats_paid_1000,throne,2022,288,中途流局时已宣言立直并已付 1000 的座位
+A,abort_with_pending_riichi,seats_not_paid,throne,2022,0,已宣言立直但没有付 1000 的座位
+A,abort_with_pending_riichi,seats_unknown_last_kyoku,throne,2022,0,最后一个小局，无法由下一局点数判断
+A,a_kan_dora_events_moved,kyoku,throne,2022,62506,dora 事件挪到开杠事件后面（CORE-1 的规则）
+A,a_unmatched_kan,kyoku,throne,2022,2187,杠数多于 dora 事件数
+A,kan_events,events,throne,2022,147562,
+A,dora_events,events,throne,2022,145373,
+A,games_replayed,games,jade,2023,0,
+A,kyoku_replayed,kyoku,jade,2023,0,
+A,triple_ron,kyoku,jade,2023,0,只保留两个 hora 事件：第一家和第二家；第一、二家都没有被接受的立直而第三家有时保留第一家和第三家；未保留那一家的点数变动并入第二个 hora
+A,triple_ron,games,jade,2023,0,
+A,chankan_kyoku,kyoku,jade,2023,0,
+A,rinshan_win_kyoku,kyoku,jade,2023,0,
+A,haitei_houtei_kyoku,kyoku,jade,2023,0,
+A,abort_with_pending_riichi,seats_paid_1000,jade,2023,0,中途流局时已宣言立直并已付 1000 的座位
+A,abort_with_pending_riichi,seats_not_paid,jade,2023,0,已宣言立直但没有付 1000 的座位
+A,abort_with_pending_riichi,seats_unknown_last_kyoku,jade,2023,0,最后一个小局，无法由下一局点数判断
+A,a_kan_dora_events_moved,kyoku,jade,2023,0,dora 事件挪到开杠事件后面（CORE-1 的规则）
+A,a_unmatched_kan,kyoku,jade,2023,0,杠数多于 dora 事件数
+A,kan_events,events,jade,2023,0,
+A,dora_events,events,jade,2023,0,
+A,games_replayed,games,throne,2023,243752,
+A,kyoku_replayed,kyoku,throne,2023,2576961,
+A,triple_ron,kyoku,throne,2023,103,只保留两个 hora 事件：第一家和第二家；第一、二家都没有被接受的立直而第三家有时保留第一家和第三家；未保留那一家的点数变动并入第二个 hora
+A,triple_ron,games,throne,2023,103,
+A,chankan_kyoku,kyoku,throne,2023,474,
+A,rinshan_win_kyoku,kyoku,throne,2023,5527,
+A,haitei_houtei_kyoku,kyoku,throne,2023,19279,
+A,abort_with_pending_riichi,seats_paid_1000,throne,2023,434,中途流局时已宣言立直并已付 1000 的座位
+A,abort_with_pending_riichi,seats_not_paid,throne,2023,0,已宣言立直但没有付 1000 的座位
+A,abort_with_pending_riichi,seats_unknown_last_kyoku,throne,2023,0,最后一个小局，无法由下一局点数判断
+A,a_kan_dora_events_moved,kyoku,throne,2023,95201,dora 事件挪到开杠事件后面（CORE-1 的规则）
+A,a_unmatched_kan,kyoku,throne,2023,3278,杠数多于 dora 事件数
+A,kan_events,events,throne,2023,225402,
+A,dora_events,events,throne,2023,222121,
+A,games_replayed,games,jade,2024,0,
+A,kyoku_replayed,kyoku,jade,2024,0,
+A,triple_ron,kyoku,jade,2024,0,只保留两个 hora 事件：第一家和第二家；第一、二家都没有被接受的立直而第三家有时保留第一家和第三家；未保留那一家的点数变动并入第二个 hora
+A,triple_ron,games,jade,2024,0,
+A,chankan_kyoku,kyoku,jade,2024,0,
+A,rinshan_win_kyoku,kyoku,jade,2024,0,
+A,haitei_houtei_kyoku,kyoku,jade,2024,0,
+A,abort_with_pending_riichi,seats_paid_1000,jade,2024,0,中途流局时已宣言立直并已付 1000 的座位
+A,abort_with_pending_riichi,seats_not_paid,jade,2024,0,已宣言立直但没有付 1000 的座位
+A,abort_with_pending_riichi,seats_unknown_last_kyoku,jade,2024,0,最后一个小局，无法由下一局点数判断
+A,a_kan_dora_events_moved,kyoku,jade,2024,0,dora 事件挪到开杠事件后面（CORE-1 的规则）
+A,a_unmatched_kan,kyoku,jade,2024,0,杠数多于 dora 事件数
+A,kan_events,events,jade,2024,0,
+A,dora_events,events,jade,2024,0,
+A,games_replayed,games,throne,2024,288341,
+A,kyoku_replayed,kyoku,throne,2024,3038033,
+A,triple_ron,kyoku,throne,2024,116,只保留两个 hora 事件：第一家和第二家；第一、二家都没有被接受的立直而第三家有时保留第一家和第三家；未保留那一家的点数变动并入第二个 hora
+A,triple_ron,games,throne,2024,115,
+A,chankan_kyoku,kyoku,throne,2024,570,
+A,rinshan_win_kyoku,kyoku,throne,2024,6766,
+A,haitei_houtei_kyoku,kyoku,throne,2024,22059,
+A,abort_with_pending_riichi,seats_paid_1000,throne,2024,510,中途流局时已宣言立直并已付 1000 的座位
+A,abort_with_pending_riichi,seats_not_paid,throne,2024,0,已宣言立直但没有付 1000 的座位
+A,abort_with_pending_riichi,seats_unknown_last_kyoku,throne,2024,0,最后一个小局，无法由下一局点数判断
+A,a_kan_dora_events_moved,kyoku,throne,2024,117336,dora 事件挪到开杠事件后面（CORE-1 的规则）
+A,a_unmatched_kan,kyoku,throne,2024,4073,杠数多于 dora 事件数
+A,kan_events,events,throne,2024,273601,
+A,dora_events,events,throne,2024,269525,
+B,games_replayed,games,jade,2019,1117,
+B,kyoku_replayed,kyoku,jade,2019,11848,
+B,triple_ron,kyoku,jade,2019,0,只保留两个 hora 事件：第一家和第二家；第一、二家都没有被接受的立直而第三家有时保留第一家和第三家；未保留那一家的点数变动并入第二个 hora
+B,triple_ron,games,jade,2019,0,
+B,chankan_kyoku,kyoku,jade,2019,1,
+B,rinshan_win_kyoku,kyoku,jade,2019,35,
+B,haitei_houtei_kyoku,kyoku,jade,2019,105,
+B,abort_with_pending_riichi,seats_paid_1000,jade,2019,0,中途流局时已宣言立直并已付 1000 的座位
+B,abort_with_pending_riichi,seats_not_paid,jade,2019,0,已宣言立直但没有付 1000 的座位
+B,abort_with_pending_riichi,seats_unknown_last_kyoku,jade,2019,0,最后一个小局，无法由下一局点数判断
+B,dealer_14_tiles_split,kyoku,jade,2019,11848,庄家 14 张里序号最大的一张拆出来当第一个 tsumo
+B,b_call_target_repaired,events,jade,2019,24463,chi + pon + daiminkan
+B,b_ankan_kakan_names_swapped,ankan_events_after_repair,jade,2019,567,
+B,b_ankan_kakan_names_swapped,kakan_events_after_repair,jade,2019,448,
+B,b_chankan_hora_target_repaired,kyoku,jade,2019,1,缓存里标了抢杠的小局（抢杠和了的 target 换成开杠者）
+B,b_hora_deltas_reconstructed,kyoku,jade,2019,10187,荣和 + 自摸 + 双响（三家和了计入双响）
+B,b_ryukyoku_deltas_reconstructed,kyoku,jade,2019,1645,荒牌 + 中途流局 + 流局满贯
+B,b_no_kan_dora_events,kyoku_with_kan,jade,2019,1135,有杠的小局：杠宝牌指示牌不在缓存里
+B,b_ura_placeholder,kyoku,jade,2019,4072,立直家和了的小局放一枚占位的里宝指示牌
+B,games_replayed,games,jade,2020,26616,
+B,kyoku_replayed,kyoku,jade,2020,280431,
+B,triple_ron,kyoku,jade,2020,8,只保留两个 hora 事件：第一家和第二家；第一、二家都没有被接受的立直而第三家有时保留第一家和第三家；未保留那一家的点数变动并入第二个 hora
+B,triple_ron,games,jade,2020,8,
+B,chankan_kyoku,kyoku,jade,2020,73,
+B,rinshan_win_kyoku,kyoku,jade,2020,677,
+B,haitei_houtei_kyoku,kyoku,jade,2020,2215,
+B,abort_with_pending_riichi,seats_paid_1000,jade,2020,0,中途流局时已宣言立直并已付 1000 的座位
+B,abort_with_pending_riichi,seats_not_paid,jade,2020,0,已宣言立直但没有付 1000 的座位
+B,abort_with_pending_riichi,seats_unknown_last_kyoku,jade,2020,0,最后一个小局，无法由下一局点数判断
+B,dealer_14_tiles_split,kyoku,jade,2020,280431,庄家 14 张里序号最大的一张拆出来当第一个 tsumo
+B,b_call_target_repaired,events,jade,2020,535908,chi + pon + daiminkan
+B,b_ankan_kakan_names_swapped,ankan_events_after_repair,jade,2020,13467,
+B,b_ankan_kakan_names_swapped,kakan_events_after_repair,jade,2020,9862,
+B,b_chankan_hora_target_repaired,kyoku,jade,2020,73,缓存里标了抢杠的小局（抢杠和了的 target 换成开杠者）
+B,b_hora_deltas_reconstructed,kyoku,jade,2020,237399,荣和 + 自摸 + 双响（三家和了计入双响）
+B,b_ryukyoku_deltas_reconstructed,kyoku,jade,2020,43025,荒牌 + 中途流局 + 流局满贯
+B,b_no_kan_dora_events,kyoku_with_kan,jade,2020,24599,有杠的小局：杠宝牌指示牌不在缓存里
+B,b_ura_placeholder,kyoku,jade,2020,99916,立直家和了的小局放一枚占位的里宝指示牌
+B,games_replayed,games,jade,2021,152801,
+B,kyoku_replayed,kyoku,jade,2021,1609650,
+B,triple_ron,kyoku,jade,2021,76,只保留两个 hora 事件：第一家和第二家；第一、二家都没有被接受的立直而第三家有时保留第一家和第三家；未保留那一家的点数变动并入第二个 hora
+B,triple_ron,games,jade,2021,76,
+B,chankan_kyoku,kyoku,jade,2021,367,
+B,rinshan_win_kyoku,kyoku,jade,2021,3565,
+B,haitei_houtei_kyoku,kyoku,jade,2021,12784,
+B,abort_with_pending_riichi,seats_paid_1000,jade,2021,0,中途流局时已宣言立直并已付 1000 的座位
+B,abort_with_pending_riichi,seats_not_paid,jade,2021,0,已宣言立直但没有付 1000 的座位
+B,abort_with_pending_riichi,seats_unknown_last_kyoku,jade,2021,0,最后一个小局，无法由下一局点数判断
+B,dealer_14_tiles_split,kyoku,jade,2021,1609650,庄家 14 张里序号最大的一张拆出来当第一个 tsumo
+B,b_call_target_repaired,events,jade,2021,3039417,chi + pon + daiminkan
+B,b_ankan_kakan_names_swapped,ankan_events_after_repair,jade,2021,78656,
+B,b_ankan_kakan_names_swapped,kakan_events_after_repair,jade,2021,56530,
+B,b_chankan_hora_target_repaired,kyoku,jade,2021,367,缓存里标了抢杠的小局（抢杠和了的 target 换成开杠者）
+B,b_hora_deltas_reconstructed,kyoku,jade,2021,1361258,荣和 + 自摸 + 双响（三家和了计入双响）
+B,b_ryukyoku_deltas_reconstructed,kyoku,jade,2021,248392,荒牌 + 中途流局 + 流局满贯
+B,b_no_kan_dora_events,kyoku_with_kan,jade,2021,142200,有杠的小局：杠宝牌指示牌不在缓存里
+B,b_ura_placeholder,kyoku,jade,2021,574844,立直家和了的小局放一枚占位的里宝指示牌
+B,games_replayed,games,jade,2022,426892,
+B,kyoku_replayed,kyoku,jade,2022,4480446,
+B,triple_ron,kyoku,jade,2022,196,只保留两个 hora 事件：第一家和第二家；第一、二家都没有被接受的立直而第三家有时保留第一家和第三家；未保留那一家的点数变动并入第二个 hora
+B,triple_ron,games,jade,2022,196,
+B,chankan_kyoku,kyoku,jade,2022,1171,
+B,rinshan_win_kyoku,kyoku,jade,2022,10244,
+B,haitei_houtei_kyoku,kyoku,jade,2022,35499,
+B,abort_with_pending_riichi,seats_paid_1000,jade,2022,0,中途流局时已宣言立直并已付 1000 的座位
+B,abort_with_pending_riichi,seats_not_paid,jade,2022,0,已宣言立直但没有付 1000 的座位
+B,abort_with_pending_riichi,seats_unknown_last_kyoku,jade,2022,0,最后一个小局，无法由下一局点数判断
+B,dealer_14_tiles_split,kyoku,jade,2022,4480446,庄家 14 张里序号最大的一张拆出来当第一个 tsumo
+B,b_call_target_repaired,events,jade,2022,8528628,chi + pon + daiminkan
+B,b_ankan_kakan_names_swapped,ankan_events_after_repair,jade,2022,220530,
+B,b_ankan_kakan_names_swapped,kakan_events_after_repair,jade,2022,160028,
+B,b_chankan_hora_target_repaired,kyoku,jade,2022,1171,缓存里标了抢杠的小局（抢杠和了的 target 换成开杠者）
+B,b_hora_deltas_reconstructed,kyoku,jade,2022,3809492,荣和 + 自摸 + 双响（三家和了计入双响）
+B,b_ryukyoku_deltas_reconstructed,kyoku,jade,2022,670954,荒牌 + 中途流局 + 流局满贯
+B,b_no_kan_dora_events,kyoku_with_kan,jade,2022,403018,有杠的小局：杠宝牌指示牌不在缓存里
+B,b_ura_placeholder,kyoku,jade,2022,1628938,立直家和了的小局放一枚占位的里宝指示牌
+B,games_replayed,games,jade,2023,728090,
+B,kyoku_replayed,kyoku,jade,2023,7641470,
+B,triple_ron,kyoku,jade,2023,332,只保留两个 hora 事件：第一家和第二家；第一、二家都没有被接受的立直而第三家有时保留第一家和第三家；未保留那一家的点数变动并入第二个 hora
+B,triple_ron,games,jade,2023,332,
+B,chankan_kyoku,kyoku,jade,2023,1782,
+B,rinshan_win_kyoku,kyoku,jade,2023,16914,
+B,haitei_houtei_kyoku,kyoku,jade,2023,60169,
+B,abort_with_pending_riichi,seats_paid_1000,jade,2023,0,中途流局时已宣言立直并已付 1000 的座位
+B,abort_with_pending_riichi,seats_not_paid,jade,2023,0,已宣言立直但没有付 1000 的座位
+B,abort_with_pending_riichi,seats_unknown_last_kyoku,jade,2023,0,最后一个小局，无法由下一局点数判断
+B,dealer_14_tiles_split,kyoku,jade,2023,7641470,庄家 14 张里序号最大的一张拆出来当第一个 tsumo
+B,b_call_target_repaired,events,jade,2023,14460383,chi + pon + daiminkan
+B,b_ankan_kakan_names_swapped,ankan_events_after_repair,jade,2023,374920,
+B,b_ankan_kakan_names_swapped,kakan_events_after_repair,jade,2023,265836,
+B,b_chankan_hora_target_repaired,kyoku,jade,2023,1782,缓存里标了抢杠的小局（抢杠和了的 target 换成开杠者）
+B,b_hora_deltas_reconstructed,kyoku,jade,2023,6494105,荣和 + 自摸 + 双响（三家和了计入双响）
+B,b_ryukyoku_deltas_reconstructed,kyoku,jade,2023,1147365,荒牌 + 中途流局 + 流局满贯
+B,b_no_kan_dora_events,kyoku_with_kan,jade,2023,673310,有杠的小局：杠宝牌指示牌不在缓存里
+B,b_ura_placeholder,kyoku,jade,2023,2790006,立直家和了的小局放一枚占位的里宝指示牌
+B,games_replayed,games,jade,2024,933050,
+B,kyoku_replayed,kyoku,jade,2024,9780910,
+B,triple_ron,kyoku,jade,2024,418,只保留两个 hora 事件：第一家和第二家；第一、二家都没有被接受的立直而第三家有时保留第一家和第三家；未保留那一家的点数变动并入第二个 hora
+B,triple_ron,games,jade,2024,418,
+B,chankan_kyoku,kyoku,jade,2024,2281,
+B,rinshan_win_kyoku,kyoku,jade,2024,21776,
+B,haitei_houtei_kyoku,kyoku,jade,2024,75593,
+B,abort_with_pending_riichi,seats_paid_1000,jade,2024,0,中途流局时已宣言立直并已付 1000 的座位
+B,abort_with_pending_riichi,seats_not_paid,jade,2024,0,已宣言立直但没有付 1000 的座位
+B,abort_with_pending_riichi,seats_unknown_last_kyoku,jade,2024,0,最后一个小局，无法由下一局点数判断
+B,dealer_14_tiles_split,kyoku,jade,2024,9780910,庄家 14 张里序号最大的一张拆出来当第一个 tsumo
+B,b_call_target_repaired,events,jade,2024,18561715,chi + pon + daiminkan
+B,b_ankan_kakan_names_swapped,ankan_events_after_repair,jade,2024,482977,
+B,b_ankan_kakan_names_swapped,kakan_events_after_repair,jade,2024,344747,
+B,b_chankan_hora_target_repaired,kyoku,jade,2024,2281,缓存里标了抢杠的小局（抢杠和了的 target 换成开杠者）
+B,b_hora_deltas_reconstructed,kyoku,jade,2024,8335966,荣和 + 自摸 + 双响（三家和了计入双响）
+B,b_ryukyoku_deltas_reconstructed,kyoku,jade,2024,1444944,荒牌 + 中途流局 + 流局满贯
+B,b_no_kan_dora_events,kyoku_with_kan,jade,2024,866118,有杠的小局：杠宝牌指示牌不在缓存里
+B,b_ura_placeholder,kyoku,jade,2024,3580828,立直家和了的小局放一枚占位的里宝指示牌

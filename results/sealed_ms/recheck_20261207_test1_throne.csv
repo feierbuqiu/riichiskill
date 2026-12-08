@@ -1,0 +1,6 @@
+variant,n_games,n_seats,var_raw,var_cor,var_ratio,luck_mean,luck_mean_z,max_abs_cat_z,max_cat_corr,cat_z_detail,pass_vr,pass_zero,pass_ortho,note
+frozen,23178,92712,23720.0,11971.6,0.5047,-0.0121,-0.033,6.833,0.00495,"start:-6.83, deal:+0.00, ind:-0.00, draw:+0.00, ura:-0.00",true,false,true,
+centred,23178,92712,23720.0,11971.6,0.5047,-0.0,-0.0,0.001,0.00495,"start:-0.00, deal:+0.00, ind:-0.00, draw:+0.00, ura:-0.00",true,true,true,
+centred_era,23176,92704,23719.9,11971.3,0.5047,-0.0,-0.0,0.001,0.00498,"start:-0.00, deal:+0.00, ind:-0.00, draw:+0.00, ura:-0.00",true,true,true,去掉旧规则误判为指定牌的 2 局
+offset_fold0,11649,,,,,-0.012151,,,,,,,,本折漏减的常数；本折内最小 -0.012151、最大 -0.012151
+offset_fold1,11529,,,,,-0.012138,,,,,,,,本折漏减的常数；本折内最小 -0.012138、最大 -0.012138

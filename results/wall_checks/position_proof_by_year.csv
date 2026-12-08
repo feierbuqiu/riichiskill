@@ -1,0 +1,301 @@
+year,item,j,n_observed,top1_position,top1_count,top2_position,top2_count
+2009,rinshan,0,4512,0,4512,,0
+2009,rinshan,1,221,1,221,,0
+2009,rinshan,2,8,2,8,,0
+2009,"dora_indicator (opening j=0, kan-dora j>=1)",0,65258,4,65258,,0
+2009,"dora_indicator (opening j=0, kan-dora j>=1)",1,4462,6,4462,,0
+2009,"dora_indicator (opening j=0, kan-dora j>=1)",2,216,8,216,,0
+2009,"dora_indicator (opening j=0, kan-dora j>=1)",3,8,10,8,,0
+2009,ura_indicator (agari tag),0,21937,5,21937,,0
+2009,ura_indicator (agari tag),1,1089,7,1089,,0
+2009,ura_indicator (agari tag),2,32,9,32,,0
+2009,agari_dora_indicator (agari tag),0,55447,4,55447,,0
+2009,agari_dora_indicator (agari tag),1,3314,6,3314,,0
+2009,agari_dora_indicator (agari tag),2,140,8,140,,0
+2009,agari_dora_indicator (agari tag),3,3,10,3,,0
+2010,rinshan,0,51883,1,45620,0,6263
+2010,rinshan,1,2798,0,2465,1,333
+2010,rinshan,2,129,3,114,2,15
+2010,rinshan,3,8,2,6,3,2
+2010,"dora_indicator (opening j=0, kan-dora j>=1)",0,755507,5,670990,4,84517
+2010,"dora_indicator (opening j=0, kan-dora j>=1)",1,51204,7,45024,6,6180
+2010,"dora_indicator (opening j=0, kan-dora j>=1)",2,2722,9,2401,8,321
+2010,"dora_indicator (opening j=0, kan-dora j>=1)",3,127,11,112,10,15
+2010,"dora_indicator (opening j=0, kan-dora j>=1)",4,8,13,6,12,2
+2010,ura_indicator (agari tag),0,247560,4,219392,5,28168
+2010,ura_indicator (agari tag),1,12597,6,11045,7,1552
+2010,ura_indicator (agari tag),2,455,8,404,9,51
+2010,ura_indicator (agari tag),3,16,10,15,11,1
+2010,agari_dora_indicator (agari tag),0,639881,5,567973,4,71908
+2010,agari_dora_indicator (agari tag),1,37755,7,33117,6,4638
+2010,agari_dora_indicator (agari tag),2,1682,9,1473,8,209
+2010,agari_dora_indicator (agari tag),3,62,11,54,10,8
+2011,rinshan,0,74084,1,74084,,0
+2011,rinshan,1,3785,0,3785,,0
+2011,rinshan,2,169,3,169,,0
+2011,rinshan,3,14,2,14,,0
+2011,"dora_indicator (opening j=0, kan-dora j>=1)",0,1090233,5,1090233,,0
+2011,"dora_indicator (opening j=0, kan-dora j>=1)",1,73101,7,73101,,0
+2011,"dora_indicator (opening j=0, kan-dora j>=1)",2,3735,9,3735,,0
+2011,"dora_indicator (opening j=0, kan-dora j>=1)",3,166,11,166,,0
+2011,"dora_indicator (opening j=0, kan-dora j>=1)",4,14,13,14,,0
+2011,ura_indicator (agari tag),0,347856,4,347856,,0
+2011,ura_indicator (agari tag),1,17301,6,17301,,0
+2011,ura_indicator (agari tag),2,624,8,624,,0
+2011,ura_indicator (agari tag),3,13,10,13,,0
+2011,agari_dora_indicator (agari tag),0,915933,5,915933,,0
+2011,agari_dora_indicator (agari tag),1,52708,7,52708,,0
+2011,agari_dora_indicator (agari tag),2,2274,9,2274,,0
+2011,agari_dora_indicator (agari tag),3,79,11,79,,0
+2012,rinshan,0,90726,1,90726,,0
+2012,rinshan,1,4897,0,4897,,0
+2012,rinshan,2,217,3,217,,0
+2012,rinshan,3,10,2,10,,0
+2012,"dora_indicator (opening j=0, kan-dora j>=1)",0,1262637,5,1262637,,0
+2012,"dora_indicator (opening j=0, kan-dora j>=1)",1,89574,7,89574,,0
+2012,"dora_indicator (opening j=0, kan-dora j>=1)",2,4789,9,4789,,0
+2012,"dora_indicator (opening j=0, kan-dora j>=1)",3,211,11,211,,0
+2012,"dora_indicator (opening j=0, kan-dora j>=1)",4,10,13,10,,0
+2012,ura_indicator (agari tag),0,396863,4,396863,,0
+2012,ura_indicator (agari tag),1,20489,6,20489,,0
+2012,ura_indicator (agari tag),2,726,8,726,,0
+2012,ura_indicator (agari tag),3,26,10,26,,0
+2012,agari_dora_indicator (agari tag),0,1062201,5,1062201,,0
+2012,agari_dora_indicator (agari tag),1,65263,7,65263,,0
+2012,agari_dora_indicator (agari tag),2,2931,9,2931,,0
+2012,agari_dora_indicator (agari tag),3,106,11,106,,0
+2013,rinshan,0,103397,1,103397,,0
+2013,rinshan,1,5704,0,5704,,0
+2013,rinshan,2,280,3,280,,0
+2013,rinshan,3,30,2,30,,0
+2013,"dora_indicator (opening j=0, kan-dora j>=1)",0,1422580,5,1422580,,0
+2013,"dora_indicator (opening j=0, kan-dora j>=1)",1,102100,7,102100,,0
+2013,"dora_indicator (opening j=0, kan-dora j>=1)",2,5601,9,5601,,0
+2013,"dora_indicator (opening j=0, kan-dora j>=1)",3,277,11,277,,0
+2013,"dora_indicator (opening j=0, kan-dora j>=1)",4,30,13,30,,0
+2013,ura_indicator (agari tag),0,446015,4,446015,,0
+2013,ura_indicator (agari tag),1,23206,6,23206,,0
+2013,ura_indicator (agari tag),2,864,8,864,,0
+2013,ura_indicator (agari tag),3,24,10,24,,0
+2013,agari_dora_indicator (agari tag),0,1200620,5,1200620,,0
+2013,agari_dora_indicator (agari tag),1,74683,7,74683,,0
+2013,agari_dora_indicator (agari tag),2,3375,9,3375,,0
+2013,agari_dora_indicator (agari tag),3,122,11,122,,0
+2013,agari_dora_indicator (agari tag),4,2,13,2,,0
+2014,rinshan,0,111258,1,111258,,0
+2014,rinshan,1,5990,0,5990,,0
+2014,rinshan,2,283,3,283,,0
+2014,rinshan,3,22,2,22,,0
+2014,"dora_indicator (opening j=0, kan-dora j>=1)",0,1519986,5,1519986,,0
+2014,"dora_indicator (opening j=0, kan-dora j>=1)",1,109753,7,109753,,0
+2014,"dora_indicator (opening j=0, kan-dora j>=1)",2,5883,9,5883,,0
+2014,"dora_indicator (opening j=0, kan-dora j>=1)",3,278,11,278,,0
+2014,"dora_indicator (opening j=0, kan-dora j>=1)",4,22,13,22,,0
+2014,ura_indicator (agari tag),0,487407,4,487407,,0
+2014,ura_indicator (agari tag),1,25785,6,25785,,0
+2014,ura_indicator (agari tag),2,959,8,959,,0
+2014,ura_indicator (agari tag),3,22,10,22,,0
+2014,agari_dora_indicator (agari tag),0,1279346,5,1279346,,0
+2014,agari_dora_indicator (agari tag),1,80143,7,80143,,0
+2014,agari_dora_indicator (agari tag),2,3555,9,3555,,0
+2014,agari_dora_indicator (agari tag),3,129,11,129,,0
+2015,rinshan,0,122828,1,122828,,0
+2015,rinshan,1,6785,0,6785,,0
+2015,rinshan,2,326,3,326,,0
+2015,rinshan,3,22,2,22,,0
+2015,"dora_indicator (opening j=0, kan-dora j>=1)",0,1635472,5,1635472,,0
+2015,"dora_indicator (opening j=0, kan-dora j>=1)",1,121190,7,121190,,0
+2015,"dora_indicator (opening j=0, kan-dora j>=1)",2,6662,9,6662,,0
+2015,"dora_indicator (opening j=0, kan-dora j>=1)",3,317,11,317,,0
+2015,"dora_indicator (opening j=0, kan-dora j>=1)",4,20,13,20,,0
+2015,ura_indicator (agari tag),0,530831,4,530831,,0
+2015,ura_indicator (agari tag),1,28623,6,28623,,0
+2015,ura_indicator (agari tag),2,984,8,984,,0
+2015,ura_indicator (agari tag),3,31,10,31,,0
+2015,agari_dora_indicator (agari tag),0,1379685,5,1379685,,0
+2015,agari_dora_indicator (agari tag),1,88666,7,88666,,0
+2015,agari_dora_indicator (agari tag),2,4006,9,4006,,0
+2015,agari_dora_indicator (agari tag),3,156,11,156,,0
+2016,rinshan,0,131616,1,131616,,0
+2016,rinshan,1,7386,0,7386,,0
+2016,rinshan,2,336,3,336,,0
+2016,rinshan,3,23,2,23,,0
+2016,"dora_indicator (opening j=0, kan-dora j>=1)",0,1709149,5,1709149,,0
+2016,"dora_indicator (opening j=0, kan-dora j>=1)",1,129924,7,129924,,0
+2016,"dora_indicator (opening j=0, kan-dora j>=1)",2,7252,9,7252,,0
+2016,"dora_indicator (opening j=0, kan-dora j>=1)",3,330,11,330,,0
+2016,"dora_indicator (opening j=0, kan-dora j>=1)",4,23,13,23,,0
+2016,ura_indicator (agari tag),0,563806,4,563806,,0
+2016,ura_indicator (agari tag),1,31011,6,31011,,0
+2016,ura_indicator (agari tag),2,1147,8,1147,,0
+2016,ura_indicator (agari tag),3,33,10,33,,0
+2016,agari_dora_indicator (agari tag),0,1441739,5,1441739,,0
+2016,agari_dora_indicator (agari tag),1,95127,7,95127,,0
+2016,agari_dora_indicator (agari tag),2,4402,9,4402,,0
+2016,agari_dora_indicator (agari tag),3,168,11,168,,0
+2016,agari_dora_indicator (agari tag),4,2,13,2,,0
+2017,rinshan,0,143803,1,143803,,0
+2017,rinshan,1,8474,0,8474,,0
+2017,rinshan,2,428,3,428,,0
+2017,rinshan,3,24,2,24,,0
+2017,"dora_indicator (opening j=0, kan-dora j>=1)",0,1807796,5,1807796,,0
+2017,"dora_indicator (opening j=0, kan-dora j>=1)",1,142030,7,142030,,0
+2017,"dora_indicator (opening j=0, kan-dora j>=1)",2,8321,9,8321,,0
+2017,"dora_indicator (opening j=0, kan-dora j>=1)",3,420,11,420,,0
+2017,"dora_indicator (opening j=0, kan-dora j>=1)",4,24,13,24,,0
+2017,ura_indicator (agari tag),0,602555,4,602555,,0
+2017,ura_indicator (agari tag),1,34111,6,34111,,0
+2017,ura_indicator (agari tag),2,1263,8,1263,,0
+2017,ura_indicator (agari tag),3,38,10,38,,0
+2017,ura_indicator (agari tag),4,1,12,1,,0
+2017,agari_dora_indicator (agari tag),0,1524198,5,1524198,,0
+2017,agari_dora_indicator (agari tag),1,104283,7,104283,,0
+2017,agari_dora_indicator (agari tag),2,5053,9,5053,,0
+2017,agari_dora_indicator (agari tag),3,214,11,214,,0
+2017,agari_dora_indicator (agari tag),4,1,13,1,,0
+2018,rinshan,0,152174,1,152174,,0
+2018,rinshan,1,9090,0,9090,,0
+2018,rinshan,2,430,3,430,,0
+2018,rinshan,3,26,2,26,,0
+2018,"dora_indicator (opening j=0, kan-dora j>=1)",0,1848988,5,1848988,,0
+2018,"dora_indicator (opening j=0, kan-dora j>=1)",1,150303,7,150303,,0
+2018,"dora_indicator (opening j=0, kan-dora j>=1)",2,8912,9,8912,,0
+2018,"dora_indicator (opening j=0, kan-dora j>=1)",3,422,11,422,,0
+2018,"dora_indicator (opening j=0, kan-dora j>=1)",4,26,13,26,,0
+2018,ura_indicator (agari tag),0,625499,4,625499,,0
+2018,ura_indicator (agari tag),1,36518,6,36518,,0
+2018,ura_indicator (agari tag),2,1420,8,1420,,0
+2018,ura_indicator (agari tag),3,43,10,43,,0
+2018,agari_dora_indicator (agari tag),0,1560450,5,1560450,,0
+2018,agari_dora_indicator (agari tag),1,111203,7,111203,,0
+2018,agari_dora_indicator (agari tag),2,5463,9,5463,,0
+2018,agari_dora_indicator (agari tag),3,190,11,190,,0
+2019,rinshan,0,145603,1,145603,,0
+2019,rinshan,1,8298,0,8298,,0
+2019,rinshan,2,414,3,414,,0
+2019,rinshan,3,20,2,20,,0
+2019,"dora_indicator (opening j=0, kan-dora j>=1)",0,1825404,5,1825404,,0
+2019,"dora_indicator (opening j=0, kan-dora j>=1)",1,143764,7,143764,,0
+2019,"dora_indicator (opening j=0, kan-dora j>=1)",2,8146,9,8146,,0
+2019,"dora_indicator (opening j=0, kan-dora j>=1)",3,405,11,405,,0
+2019,"dora_indicator (opening j=0, kan-dora j>=1)",4,20,13,20,,0
+2019,ura_indicator (agari tag),0,631422,4,631422,,0
+2019,ura_indicator (agari tag),1,35918,6,35918,,0
+2019,ura_indicator (agari tag),2,1301,8,1301,,0
+2019,ura_indicator (agari tag),3,35,10,35,,0
+2019,ura_indicator (agari tag),4,1,12,1,,0
+2019,agari_dora_indicator (agari tag),0,1540726,5,1540726,,0
+2019,agari_dora_indicator (agari tag),1,105695,7,105695,,0
+2019,agari_dora_indicator (agari tag),2,4955,9,4955,,0
+2019,agari_dora_indicator (agari tag),3,197,11,197,,0
+2019,agari_dora_indicator (agari tag),4,1,13,1,,0
+2020,rinshan,0,180552,1,180552,,0
+2020,rinshan,1,10315,0,10315,,0
+2020,rinshan,2,535,3,535,,0
+2020,rinshan,3,35,2,35,,0
+2020,"dora_indicator (opening j=0, kan-dora j>=1)",0,2328094,5,2328094,,0
+2020,"dora_indicator (opening j=0, kan-dora j>=1)",1,178340,7,178340,,0
+2020,"dora_indicator (opening j=0, kan-dora j>=1)",2,10098,9,10098,,0
+2020,"dora_indicator (opening j=0, kan-dora j>=1)",3,523,11,523,,0
+2020,"dora_indicator (opening j=0, kan-dora j>=1)",4,35,13,35,,0
+2020,ura_indicator (agari tag),0,816360,4,816360,,0
+2020,ura_indicator (agari tag),1,45178,6,45178,,0
+2020,ura_indicator (agari tag),2,1638,8,1638,,0
+2020,ura_indicator (agari tag),3,50,10,50,,0
+2020,agari_dora_indicator (agari tag),0,1958431,5,1958431,,0
+2020,agari_dora_indicator (agari tag),1,130290,7,130290,,0
+2020,agari_dora_indicator (agari tag),2,6092,9,6092,,0
+2020,agari_dora_indicator (agari tag),3,241,11,241,,0
+2020,agari_dora_indicator (agari tag),4,1,13,1,,0
+2021,rinshan,0,154766,1,154766,,0
+2021,rinshan,1,8780,0,8780,,0
+2021,rinshan,2,405,3,405,,0
+2021,rinshan,3,26,2,26,,0
+2021,"dora_indicator (opening j=0, kan-dora j>=1)",0,1993456,5,1993456,,0
+2021,"dora_indicator (opening j=0, kan-dora j>=1)",1,152833,7,152833,,0
+2021,"dora_indicator (opening j=0, kan-dora j>=1)",2,8620,9,8620,,0
+2021,"dora_indicator (opening j=0, kan-dora j>=1)",3,396,11,396,,0
+2021,"dora_indicator (opening j=0, kan-dora j>=1)",4,26,13,26,,0
+2021,ura_indicator (agari tag),0,696109,4,696109,,0
+2021,ura_indicator (agari tag),1,38389,6,38389,,0
+2021,ura_indicator (agari tag),2,1401,8,1401,,0
+2021,ura_indicator (agari tag),3,43,10,43,,0
+2021,ura_indicator (agari tag),4,1,12,1,,0
+2021,agari_dora_indicator (agari tag),0,1676866,5,1676866,,0
+2021,agari_dora_indicator (agari tag),1,111455,7,111455,,0
+2021,agari_dora_indicator (agari tag),2,5156,9,5156,,0
+2021,agari_dora_indicator (agari tag),3,186,11,186,,0
+2021,agari_dora_indicator (agari tag),4,3,13,3,,0
+2022,rinshan,0,137881,1,137881,,0
+2022,rinshan,1,7842,0,7842,,0
+2022,rinshan,2,369,3,369,,0
+2022,rinshan,3,15,2,15,,0
+2022,"dora_indicator (opening j=0, kan-dora j>=1)",0,1782346,5,1782346,,0
+2022,"dora_indicator (opening j=0, kan-dora j>=1)",1,136174,7,136174,,0
+2022,"dora_indicator (opening j=0, kan-dora j>=1)",2,7704,9,7704,,0
+2022,"dora_indicator (opening j=0, kan-dora j>=1)",3,359,11,359,,0
+2022,"dora_indicator (opening j=0, kan-dora j>=1)",4,15,13,15,,0
+2022,ura_indicator (agari tag),0,628012,4,628012,,0
+2022,ura_indicator (agari tag),1,34435,6,34435,,0
+2022,ura_indicator (agari tag),2,1244,8,1244,,0
+2022,ura_indicator (agari tag),3,41,10,41,,0
+2022,agari_dora_indicator (agari tag),0,1499346,5,1499346,,0
+2022,agari_dora_indicator (agari tag),1,99290,7,99290,,0
+2022,agari_dora_indicator (agari tag),2,4647,9,4647,,0
+2022,agari_dora_indicator (agari tag),3,177,11,177,,0
+2022,agari_dora_indicator (agari tag),4,1,13,1,,0
+2023,rinshan,0,139932,1,139932,,0
+2023,rinshan,1,7819,0,7819,,0
+2023,rinshan,2,358,3,358,,0
+2023,rinshan,3,23,2,23,,0
+2023,"dora_indicator (opening j=0, kan-dora j>=1)",0,1791077,5,1791077,,0
+2023,"dora_indicator (opening j=0, kan-dora j>=1)",1,138237,7,138237,,0
+2023,"dora_indicator (opening j=0, kan-dora j>=1)",2,7678,9,7678,,0
+2023,"dora_indicator (opening j=0, kan-dora j>=1)",3,352,11,352,,0
+2023,"dora_indicator (opening j=0, kan-dora j>=1)",4,23,13,23,,0
+2023,ura_indicator (agari tag),0,630489,4,630489,,0
+2023,ura_indicator (agari tag),1,34925,6,34925,,0
+2023,ura_indicator (agari tag),2,1252,8,1252,,0
+2023,ura_indicator (agari tag),3,33,10,33,,0
+2023,agari_dora_indicator (agari tag),0,1511561,5,1511561,,0
+2023,agari_dora_indicator (agari tag),1,101328,7,101328,,0
+2023,agari_dora_indicator (agari tag),2,4624,9,4624,,0
+2023,agari_dora_indicator (agari tag),3,177,11,177,,0
+2023,agari_dora_indicator (agari tag),4,2,13,2,,0
+2024,rinshan,0,154743,1,154743,,0
+2024,rinshan,1,8829,0,8829,,0
+2024,rinshan,2,379,3,379,,0
+2024,rinshan,3,29,2,29,,0
+2024,"dora_indicator (opening j=0, kan-dora j>=1)",0,1952493,5,1952493,,0
+2024,"dora_indicator (opening j=0, kan-dora j>=1)",1,152948,7,152948,,0
+2024,"dora_indicator (opening j=0, kan-dora j>=1)",2,8665,9,8665,,0
+2024,"dora_indicator (opening j=0, kan-dora j>=1)",3,369,11,369,,0
+2024,"dora_indicator (opening j=0, kan-dora j>=1)",4,28,13,28,,0
+2024,ura_indicator (agari tag),0,690581,4,690581,,0
+2024,ura_indicator (agari tag),1,39203,6,39203,,0
+2024,ura_indicator (agari tag),2,1424,8,1424,,0
+2024,ura_indicator (agari tag),3,39,10,39,,0
+2024,ura_indicator (agari tag),4,1,12,1,,0
+2024,agari_dora_indicator (agari tag),0,1657366,5,1657366,,0
+2024,agari_dora_indicator (agari tag),1,113693,7,113693,,0
+2024,agari_dora_indicator (agari tag),2,5301,9,5301,,0
+2024,agari_dora_indicator (agari tag),3,167,11,167,,0
+2024,agari_dora_indicator (agari tag),4,1,13,1,,0
+
+year,normal_draws_observed,at_position_83_minus_j,share
+2009,3011745,3011745,1.000000
+2010,34922531,34922531,1.000000
+2011,50603983,50603983,1.000000
+2012,58452012,58452012,1.000000
+2013,65688530,65688530,1.000000
+2014,70453469,70453469,1.000000
+2015,75677854,75677854,1.000000
+2016,79257660,79257660,1.000000
+2017,84170457,84170457,1.000000
+2018,86031682,86031682,1.000000
+2019,85072736,85072736,1.000000
+2020,108879177,108879177,1.000000
+2021,93119386,93119386,1.000000
+2022,83213009,83213009,1.000000
+2023,83343325,83343325,1.000000
+2024,90464312,90464312,1.000000
