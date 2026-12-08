@@ -163,7 +163,9 @@ def winner_tilt_groups(ev: np.ndarray, lo: int, hi: int, first_reveal: int, wsea
 
 def load_kan_tilt(room: str, path: str | None = None) -> dict:
     """杠宝牌倾斜参数 {组: θ}，取本房间的估计（scripts/final/fit_kan_tilt.py 在新格式对局最后一局以外的和了上估出）。"""
-    p = path or os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "..", "results", "ms_final", "kan_tilt.json")
+    # 默认读随软件包一起安装的那份（kan_tilt.json，与 results/ms_final/kan_tilt.json 逐字节相同；fit_kan_tilt.py 估完后两处都写）。
+    # 以前默认从源码目录往上找 results/，只有在源码目录里运行才找得到。
+    p = path or os.path.join(os.path.dirname(os.path.abspath(__file__)), "kan_tilt.json")
     with open(p, encoding="utf-8") as f:
         z = json.load(f)
     return {g: float(z["theta"][room][TILT_GROUP_NAMES[g]]) for g in TILT_GROUP_NAMES}

@@ -1,6 +1,6 @@
 # Design documents
 
-These documents were written before the analyses they govern, in Chinese, the working language of the project. They are kept as they were, apart from the redactions listed in [`../results/freeze/README.md`](../results/freeze/README.md).
+These documents were written before the analyses they govern, in Chinese, the working language of the project. They are kept as they were, apart from the redactions listed in [`../results/freeze/README.md`](../results/freeze/README.md), which also states, file by file, whether the copy published here matches its frozen digest. Section 6.4 of the paper lists the departures from the frozen plans and the edits made after freezing.
 
 | Document | Contents | Role |
 |---|---|---|

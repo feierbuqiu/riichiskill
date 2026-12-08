@@ -1,7 +1,9 @@
 # -*- coding: utf-8 -*-
 """MS-FINAL 重建模块的单元测试：精确枚举与暴力逐张抽取一致、倾斜、杠宝牌翻开时机、取整。"""
 import itertools
+import json
 import math
+from pathlib import Path
 
 import numpy as np
 
@@ -106,3 +108,17 @@ def test_ceil_and_score():
     assert [R.ceil_k(x) for x in (-1500, -1000, -100, 0, 100, 1000, 1100)] == [-1, -1, 0, 0, 1, 1, 2]
     y = R.score_y([40000, 30000, 20000, 10000], [1, 2, 3, 4], R.W_JADE)
     assert list(y) == [15 + 125, 5 + 60, -5 - 5, -15 - 195]
+
+
+def test_kan_tilt_is_packaged_with_the_module():
+    """默认读软件包里的参数文件（普通安装之后也在）；仓库里有 results/ms_final/kan_tilt.json 时，两份内容相同。"""
+    here = Path(R.__file__).resolve().parent
+    packaged = here / "kan_tilt.json"
+    assert packaged.is_file()
+    for room in ("throne", "jade"):
+        th = R.load_kan_tilt(room)
+        assert sorted(th) == [0, 1, 2] and all(math.isfinite(v) for v in th.values())
+    in_results = here.parents[3] / "results" / "ms_final" / "kan_tilt.json"
+    if in_results.is_file():
+        assert json.loads(in_results.read_text(encoding="utf-8")) == json.loads(packaged.read_text(encoding="utf-8"))
+        assert R.load_kan_tilt("jade", str(in_results)) == R.load_kan_tilt("jade")

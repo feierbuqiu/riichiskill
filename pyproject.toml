@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "riichiskill"
-version = "0.7"
+version = "0.8"
 description = "Provably unbiased luck correction and account-level skill inference for four-player riichi mahjong"
 readme = "README.md"
 requires-python = ">=3.11"
@@ -41,6 +41,9 @@ Paper = "https://github.com/feierbuqiu/riichiskill/blob/main/paper/paper.md"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.package-data]
+riichiskill = ["ms/final/kan_tilt.json"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

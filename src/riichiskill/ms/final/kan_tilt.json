@@ -1,0 +1,56 @@
+{
+ "theta": {
+  "throne": {
+   "free": 0.035952885535054116,
+   "riichi_after": -0.016930603416757676,
+   "riichi_before": -0.030667794136389273
+  },
+  "jade": {
+   "free": 0.01065008870130357,
+   "riichi_after": -0.001249305007398018,
+   "riichi_before": -0.07462089778679791
+  },
+  "all": {
+   "free": 0.03428639211440582,
+   "riichi_after": -0.015993631102748523,
+   "riichi_before": -0.033058700525016214
+  }
+ },
+ "se": {
+  "throne": {
+   "free": 0.002113285145488142,
+   "riichi_after": 0.004252056441908708,
+   "riichi_before": 0.005610606472540532
+  },
+  "jade": {
+   "free": 0.008055433562356305,
+   "riichi_after": 0.016759940153207673,
+   "riichi_before": 0.023844886295647388
+  },
+  "all": {
+   "free": 0.0020440519574574517,
+   "riichi_after": 0.004121440617988299,
+   "riichi_before": 0.0054617066654382125
+  }
+ },
+ "n": {
+  "throne": {
+   "free": 300144,
+   "riichi_after": 102742,
+   "riichi_before": 56684
+  },
+  "jade": {
+   "free": 21059,
+   "riichi_after": 6533,
+   "riichi_before": 3482
+  },
+  "all": {
+   "free": 321203,
+   "riichi_after": 109275,
+   "riichi_before": 60166
+  }
+ },
+ "groups": "free 没有立直；riichi_after 立直成立在第一张杠宝牌指示牌翻开之后；riichi_before 立直成立在翻开之前",
+ "use": "每个房间的对局用本房间估出的 θ（玉之间旧格式用玉之间新格式对局估出的 θ）",
+ "source": "新格式对局（王座之间 2019–2024、玉之间 2019–2020）最后一局以外的全部开杠后和了，每张杠宝牌指示牌一个观测；scripts/final/fit_kan_tilt.py"
+}

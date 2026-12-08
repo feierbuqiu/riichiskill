@@ -8,6 +8,7 @@ import csv
 import json
 import multiprocessing as mp
 import os
+import shutil
 
 import numpy as np
 from scipy.optimize import minimize_scalar
@@ -129,13 +130,17 @@ def main():
         for r in rows:
             w.writerow({k: (round(v, 6) if isinstance(v, float) else v) for k, v in r.items()})
     by = {room: {r["group"]: r for r in rows if r["room"] == room} for room in ("throne", "jade", "all")}
-    json.dump(dict(theta={room: {g: by[room][g]["theta"] for g in by[room]} for room in by},
-                   se={room: {g: by[room][g]["se"] for g in by[room]} for room in by},
-                   n={room: {g: by[room][g]["n"] for g in by[room]} for room in by},
-                   groups="free 没有立直；riichi_after 立直成立在第一张杠宝牌指示牌翻开之后；riichi_before 立直成立在翻开之前",
-                   use="每个房间的对局用本房间估出的 θ（玉之间旧格式用玉之间新格式对局估出的 θ）",
-                   source="新格式对局（王座之间 2019–2024、玉之间 2019–2020）最后一局以外的全部开杠后和了，每张杠宝牌指示牌一个观测；scripts/final/fit_kan_tilt.py"),
-              open(os.path.join(OUT, "kan_tilt.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    tilt = dict(theta={room: {g: by[room][g]["theta"] for g in by[room]} for room in by},
+                se={room: {g: by[room][g]["se"] for g in by[room]} for room in by},
+                n={room: {g: by[room][g]["n"] for g in by[room]} for room in by},
+                groups="free 没有立直；riichi_after 立直成立在第一张杠宝牌指示牌翻开之后；riichi_before 立直成立在翻开之前",
+                use="每个房间的对局用本房间估出的 θ（玉之间旧格式用玉之间新格式对局估出的 θ）",
+                source="新格式对局（王座之间 2019–2024、玉之间 2019–2020）最后一局以外的全部开杠后和了，每张杠宝牌指示牌一个观测；scripts/final/fit_kan_tilt.py")
+    tilt_path = os.path.join(OUT, "kan_tilt.json")
+    with open(tilt_path, "w", encoding="utf-8") as f:
+        json.dump(tilt, f, ensure_ascii=False, indent=1)
+    # 软件包里也放一份（reconstruct.load_kan_tilt 默认读它），与结果目录里的逐字节相同
+    shutil.copyfile(tilt_path, os.path.join(os.path.dirname(os.path.abspath(R.__file__)), "kan_tilt.json"))
     for r in rows:
         print(r)
 

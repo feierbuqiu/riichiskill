@@ -26,7 +26,7 @@ Here $`Y`$ is the score of one seat in one game, $`H_{t-}`$ is everything any pl
 - **Exactness.** On an exhaustively enumerated toy game (all 34,650 wall permutations) the largest difference between corrected and raw expectations is $`2.1 \times 10^{-16}`$; each of seven deliberately planted errors is caught by at least one diagnostic, and neither of two controls is flagged.
 - **Scale.** 2.32 million Tenhou and 3.07 million Mahjong Soul games were replayed and checked tile by tile, with one inconsistent Tenhou game and 301 Mahjong Soul games (0.0098%) excluded, and 24.8 million Tenhou walls were reconstructed from their seeds with zero mismatches.
 - **Blind tests.** 1.23 million games from 2025–2026 stayed sealed until the analysis plans, parameters and code were frozen and hashed; the registration was internal, and the hashes are in [`results/freeze/`](results/freeze/). The removed luck could not be predicted by any pre-game predictor tested, and the 80% and 95% prediction intervals for future account averages stayed inside their pre-registered coverage bands in every pre-registered cell (32 on Tenhou, 6 in the Throne Room).
-- **Negative results.** One year ahead, pairs predicted with at least 70% confidence were ordered correctly 4 to 7 percentage points less often than predicted on Tenhou, and 10.5 percentage points less often in the Throne Room; superiority over dan, rating and stable dan was significant in 2 of 6 pre-registered comparisons, and over the raw posterior in neither of 2; one pre-registered zero-mean check failed because the sealed script omitted a centring step; a decision-level skill score did not outperform the luck-corrected record in the only clean blind test; and the blind test exposed a seat-linkage defect in the Jade Room records from 20 August 2024 onwards.
+- **Negative results.** One year ahead, pairs predicted with at least 70% confidence were ordered correctly 4 to 7 percentage points less often than predicted on Tenhou, and 10.5 (corrected outcomes) to 12.4 (raw outcomes) percentage points less often in the Throne Room; superiority over dan, rating and stable dan was significant in 2 of 6 pre-registered comparisons, and over the raw posterior in neither of 2; one pre-registered zero-mean check failed because the sealed script omitted a centring step; a decision-level skill score did not outperform the luck-corrected record in the only clean blind test; and the blind test exposed a seat-linkage defect in the Jade Room records from 20 August 2024 onwards.
 
 ## Repository layout
 
@@ -44,7 +44,7 @@ The paper and the README files are in English. Code comments, script messages, t
 ## Not included
 
 - **Game records and game identifiers.** None are redistributed; every table about real accounts aggregates at least 20 accounts, and no individual estimate or ranking is published.
-- **Trained weights.** The value networks were trained on Tenhou records, whose conditions of use do not allow applying them to services that do not require play on Tenhou. Their SHA-256 digests are in [`results/freeze/`](results/freeze/), and the training code is included.
+- **Trained weights.** The value networks were trained on Tenhou records, whose conditions of use do not allow applying them to services that do not require play on Tenhou. Their SHA-256 digests are in [`results/freeze/`](results/freeze/), and the training code is included. The six fitted parameters of the final-score reconstruction, which are not a network, are included ([`results/ms_final/kan_tilt.json`](results/ms_final/kan_tilt.json)).
 - **The per-decision network of the decision layer.** A network that scores every legal discard would be a discard model, so neither its code nor its weights are released. The evaluation framework and the playing-style statistics, which contain no model, are included.
 - **Readers for the raw archives and the account catalogue.** They are specific to how the records were obtained. The library reads standard per-game mjai event streams and Tenhou XML.
 
@@ -56,7 +56,7 @@ The code was developed and tested with Python 3.12 on Linux, with numpy 2.5, num
 git clone https://github.com/feierbuqiu/riichiskill.git
 cd riichiskill
 pip install -e ".[test,figures]"
-pytest                       # 496 tests, about 5 minutes
+pytest                       # 498 tests, about 5 minutes
 ```
 
 Compiled numba kernels and intermediate files are kept under `~/riichiskill/`. Three things run without any game records:
@@ -67,17 +67,19 @@ python scripts/rep/run_rep0_league.py   # simulated league with known true level
 python scripts/paper/make_figures.py    # every figure of the paper, from the tables in results/paper/
 ```
 
+The tables in `results/` that come from real game records cannot be regenerated from this repository alone: that takes game records of your own, a reader for them and newly trained networks.
+
 To replay a game of your own, give the engine one game as an mjai event stream (one JSON event per line):
 
 ```python
 from riichiskill.replay import api
 
 game = api.parse_bytes(open("game.mjai.jsonl", "rb").read())   # one of your own games
-nodes = api.extract_nodes(game)   # every chance node in time order: kind, seat, outcome and unseen-tile counts
+nodes = api.extract_nodes(game)   # the tile chance nodes in time order: kind, seat, outcome and unseen-tile counts
 law = api.node_probs(nodes)       # its exact conditional law over the 37 tile kinds
 ```
 
-The corrections themselves need value functions; [`src/riichiskill/luck2/`](src/riichiskill/luck2/) and [`scripts/luck2/`](scripts/luck2/) hold the network definitions and the training procedure used in the paper.
+The nodes returned are the initial dora indicator, draws, replacement draws, kan-dora indicators and ura-dora indicators; seat order and the assignment of the dealt hands are handled separately in the correction code. The corrections themselves need value functions; [`src/riichiskill/luck2/`](src/riichiskill/luck2/) and [`scripts/luck2/`](scripts/luck2/) hold the network definitions and the training procedure used in the paper.
 
 ## Responsible use
 
@@ -106,4 +108,4 @@ The source code is licensed under the [MIT License](LICENSE). The paper, its fig
 
 ## Contact
 
-Questions, corrections and requests: please [open an issue](https://github.com/feierbuqiu/riichiskill/issues) and mention @feierbuqiu.
+Questions, corrections and requests: please [open an issue](https://github.com/feierbuqiu/riichiskill/issues) and mention @feierbuqiu. Please do not put game records, account names or game identifiers in an issue; a synthetic example is enough to show a problem.

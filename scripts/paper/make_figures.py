@@ -469,7 +469,7 @@ def fig_dan_boundary():
     rows = read_csv(os.path.join(RES, "acc", "c9_within_account_dan_shift.csv"))
     pairs = ["七段→八段", "八段→九段", "九段→十段", "七段→九段", "七段→十段", "八段→十段"]
     en = {"七段→八段": r"7 $\rightarrow$ 8 dan", "八段→九段": r"8 $\rightarrow$ 9 dan", "九段→十段": r"9 $\rightarrow$ 10 dan", "七段→九段": r"7 $\rightarrow$ 9 dan", "七段→十段": r"7 $\rightarrow$ 10 dan", "八段→十段": r"8 $\rightarrow$ 10 dan"}
-    modes = [("全量配对(每段≥50局)", "All games of each dan period", "o", RED, RED), ("剔除升降段前后10局内部段(每段≥50局)", "Excluding 10 games either side of each promotion/demotion", "s", BLUE, BLUE)]
+    modes = [("全量配对(每段≥50局)", "All games of each dan period", "o", RED, RED), ("剔除升降段前后10局内部段(每段≥50局)", "Excluding the first and last 10 games of each dan period", "s", BLUE, BLUE)]
     out = []
     fig, ax = plt.subplots(figsize=(5.6, 3.0))
     y = np.arange(len(pairs))

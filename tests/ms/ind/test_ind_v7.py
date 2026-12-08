@@ -423,3 +423,17 @@ def test_external_csv_unsorted_nan_and_cli(tmp_path: Path):
     assert "三、预计接下来的水平" in out2
     assert "四、水平有没有在变" in out2
     assert "甲 高于 乙 的把握" in out2
+
+
+def test_external_table_upto_takes_the_earliest_games(tmp_path):
+    """外部逐半庄表的行不按时间排列时，upto=N 取时间上最早的 N 场（各列一起排序）；N 必须为正整数。"""
+    f = tmp_path / "games.csv"
+    f.write_text("\n".join(["date,score,tech", "2024-01-03,30,3", "2024-01-02,20,2", "2024-01-01,10,1"]) + "\n", encoding="utf-8")
+    d = PE.load_external_table(f, upto=2)
+    assert d["scores"].tolist() == [10.0, 20.0]
+    assert d["tech"].tolist() == [1.0, 2.0]
+    assert np.all(np.diff(d["dates"]) > 0)
+    assert PE.load_external_table(f)["scores"].tolist() == [10.0, 20.0, 30.0]
+    for bad in (0, -1):
+        with pytest.raises(ValueError):
+            PE.load_external_table(f, upto=bad)

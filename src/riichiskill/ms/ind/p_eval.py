@@ -220,6 +220,16 @@ def load_external_table(path: str | Path, style_keys: list[str] | None = None, u
         style_num = np.column_stack([df[f"num_{j}"].to_numpy().astype(np.float64) for j in range(26)])
         style_den = np.column_stack([df[f"den_{j}"].to_numpy().astype(np.float64) for j in range(26)])
 
+    # 逐场的各列一律先按日期排好（稳定排序：同一天的各场保持文件里的先后），再取时间上最早的 upto 场；
+    # 文件里的行不一定按时间排列，先截断再排序会取错场次。
+    if upto is not None and upto < 1:
+        raise ValueError("upto 必须为正整数")
+    order = np.argsort(dates, kind="stable")
+    dates, scores = dates[order], scores[order]
+    if tech is not None:
+        tech = tech[order]
+    if style_num is not None:
+        style_num, style_den = style_num[order], style_den[order]
     if upto is not None:
         dates, scores = dates[:upto], scores[:upto]
         if tech is not None:
