@@ -1,5 +1,5 @@
 """IND-1c：跨房间关系（玉之间结构模型的后验均值 → 王座之间前 100 个半庄的修正后平均）的拟合。
-账号对由 scripts/ms/ind/v3_60_cross_room.py 生成（个别账号的数只存在 WSL 运行目录里）；指定账号的报告用不含它们的账号对重拟（账号自己的数据不进它用的关系）。"""
+账号对由 scripts/ms/ind/v3_60_cross_room.py 生成（个别账号的数只存在 WSL 运行目录里）；评价某个账号时用不含它的账号对重拟（账号自己的数据不进它用的关系）。"""
 from __future__ import annotations
 
 import numpy as np

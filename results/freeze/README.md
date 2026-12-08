@@ -58,7 +58,7 @@ Each line gives the digest, the size in bytes, a tag and the path of one file. I
 
 ## Redactions
 
-The released copies of the following frozen files differ from their digests because text naming the source files of the records was removed; each removal is marked in place.
+The released copies of the following frozen files differ from their digests because text naming the source of the records, or describing internal reports, was removed; each removal is marked in place.
 
 - `scripts/checks/ms_sealed_eval.py`, line 6: the names of the sealed source files
 - `scripts/checks/ms_sealed_eval.py`, line 7: a note on a mislabelled source file
@@ -67,6 +67,8 @@ The released copies of the following frozen files differ from their digests beca
 - `scripts/checks/th_sealed_eval.py`, line 34: the name of the source directory
 - `scripts/checks/th_sealed_eval.py`, line 146: the naming pattern of the source files
 - `docs/定义与被估量规格_v2.md`, line 16: a note on a mislabelled source file
+- `docs/定义与被估量规格_v2.md`, line 76: a description of how the records were obtained
+- `docs/定义与被估量规格_v2.md`, line 107: a note on internal reports
 - `docs/验证方案_v1.md`, line 10: the file names of the Tenhou sealed source files
 - `docs/验证方案_v1.md`, line 19: a note on a mislabelled source file
 - `docs/验证方案_v1.md`, line 29: the name of the source directory

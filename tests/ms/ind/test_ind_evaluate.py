@@ -234,7 +234,7 @@ def test_crossroom_map_and_relation_fit():
     assert rel2["tau2_true"] == pytest.approx(v_pred + sd_gap ** 2, rel=0.08)
     assert rel2["share"] == pytest.approx(v_pred / (v_pred + sd_gap ** 2), abs=0.05)
     assert rel2["excluded"] == 0
-    # 排除若干账号：账号数与组均值都不含它们（交叉拟合：指定账号自己的数据不进它用的关系）
+    # 排除若干账号：账号数与组均值都不含它们（交叉拟合：这些账号自己的数据不进它用的关系）
     ex = np.array([0, 1, 2, 5, 17])
     gm_ex = CR.group_means(js, exclude=ex)
     keep = ~np.isin(acc, ex)

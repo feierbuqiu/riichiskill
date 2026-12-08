@@ -4,7 +4,7 @@
 
 A single game of riichi mahjong says very little about how well it was played: the spread of one game's result is about fifty times the spread of true playing strength among regular players in a top-tier room. RiichiSkill removes the part of each result that the tiles decided, by a correction that is unbiased by proof for every playing strategy, and turns the corrected results into account-level estimates with honest uncertainty. The method was tested blind on games from two online platforms that stayed sealed until the analysis plans, parameters and code were frozen and hashed.
 
-**Paper:** [Measuring Skill from Game Records in Riichi Mahjong: Provably Unbiased Luck Correction, Account-Level Inference, and Blind Tests on Sealed Data from Two Online Platforms](paper/paper.md) (feierbuqiu, 2026; draft v0.5).
+**Paper:** [Measuring Skill from Game Records in Riichi Mahjong: Provably Unbiased Luck Correction, Account-Level Inference, and Blind Tests on Sealed Data from Two Online Platforms](paper/paper.md) (feierbuqiu, 2026; draft v0.6). The manuscript is written in GitHub Markdown and reads best here on GitHub, which renders its formulas and diagrams.
 
 ## The method in brief
 
@@ -21,12 +21,12 @@ Here $`Y`$ is the score of one seat in one game, $`H_{t-}`$ is everything any pl
 | | Tenhou, average rank | Mahjong Soul, Throne Room | Mahjong Soul, Jade Room |
 |---|---:|---:|---:|
 | Single-game variance after correction on the sealed games, as a share of the raw variance | 0.5034 | 0.5047 | 0.6203 (2025) and 0.6204 (2026); 0.5904 after unsealing, with reconstructed final scores |
-| Games needed for a given precision in a fixed group of players, divided by | — | 1.93× | 1.67× (old-format logs), 1.85× (complete logs) |
+| Games needed for a given precision in a fixed group of players, divided by | 2.00× | 1.93× | 1.67× (old-format logs), 1.85× (complete logs) |
 
 - **Exactness.** On an exhaustively enumerated toy game (34,650 shuffles) the largest difference between corrected and raw expectations is $`2.1 \times 10^{-16}`$, and all five deliberately planted errors are detected.
 - **Scale.** 2.32 million Tenhou and 3.07 million Mahjong Soul games were replayed and checked tile by tile, with one inconsistent Tenhou game and 301 Mahjong Soul games (0.0098%) excluded, and 24.8 million Tenhou walls were reconstructed from their seeds with zero mismatches.
 - **Blind tests.** 1.23 million games from 2025–2026 stayed sealed until the analysis plans, parameters and code were frozen and hashed. The removed luck could not be predicted by any pre-game predictor tested, and the 80% and 95% prediction intervals for future account averages stayed inside their pre-registered coverage bands in every pre-registered cell (32 on Tenhou, 6 in the Throne Room).
-- **Negative results, reported in full.** One year ahead, pairs predicted with at least 70% confidence were ordered correctly 4 to 7 percentage points less often than predicted on Tenhou, and 10.5 percentage points less often in the Throne Room; superiority over dan, rating and stable dan was significant in 2 of 6 pre-registered comparisons; one pre-registered zero-mean check failed because the sealed script omitted a centring step; a decision-level skill score did not outperform the luck-corrected record in the clean blind test; and the blind test exposed a seat-linkage defect in the Jade Room records from 20 August 2024 onwards.
+- **Negative results, reported in full.** One year ahead, pairs predicted with at least 70% confidence were ordered correctly 4 to 7 percentage points less often than predicted on Tenhou, and 10.5 percentage points less often in the Throne Room; superiority over dan, rating and stable dan was significant in 2 of 6 pre-registered comparisons, and over the raw posterior in neither of 2; one pre-registered zero-mean check failed because the sealed script omitted a centring step; a decision-level skill score did not outperform the luck-corrected record in the clean blind test; and the blind test exposed a seat-linkage defect in the Jade Room records from 20 August 2024 onwards.
 
 ## Repository layout
 
@@ -38,6 +38,8 @@ Here $`Y`$ is the score of one seat in one game, $`H_{t-}`$ is everything any pl
 | [`tests/`](tests/) | Tests that run without any game records |
 | [`results/`](results/) | The aggregate tables behind every table and figure of the paper |
 | [`docs/`](docs/) | The frozen validation protocol and estimand specification, and the working proofs |
+
+The paper and the README files are in English. Code comments, script messages, the text outputs in `results/` and the documents in `docs/` are in Chinese, the working language of the project.
 
 ## Not included
 
@@ -54,7 +56,7 @@ The code was developed and tested with Python 3.12 on Linux, with numpy 2.5, num
 git clone https://github.com/feierbuqiu/riichiskill.git
 cd riichiskill
 pip install -e ".[test,figures]"
-pytest
+pytest                       # 496 tests, about 5 minutes
 ```
 
 Compiled numba kernels and intermediate files are kept under `~/riichiskill/`. Three things run without any game records:
@@ -70,7 +72,7 @@ To replay a game of your own, give the engine one game as an mjai event stream (
 ```python
 from riichiskill.replay import api
 
-game = api.parse_bytes(open("game.mjai.jsonl", "rb").read())
+game = api.parse_bytes(open("game.mjai.jsonl", "rb").read())   # one of your own games
 nodes = api.extract_nodes(game)   # every chance node in time order: kind, seat, outcome and unseen-tile counts
 law = api.node_probs(nodes)       # its exact conditional law over the 37 tile kinds
 ```
@@ -99,7 +101,7 @@ The source code is licensed under the [MIT License](LICENSE). The paper, its fig
                   Account-Level Inference, and Blind Tests on Sealed Data from Two Online Platforms},
   year         = {2026},
   howpublished = {\url{https://github.com/feierbuqiu/riichiskill}},
-  note         = {Draft v0.5}
+  note         = {Draft v0.6}
 }
 ```
 

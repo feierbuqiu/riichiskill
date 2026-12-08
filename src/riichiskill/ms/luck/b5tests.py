@@ -65,7 +65,7 @@ def scope_defs():
 
 
 SCOPE_ZH = {"fit": "A 指定牌时期（估系数的范围）", "throne": "王座之间 全部", "throne_e0": "王座之间 指定牌时期", "throne_e1": "王座之间 真实摸牌时期（装作旧格式）",
-            "jade": "玉之间 A", "B_total": "玉之间旧格式（B 通道）合计", "B_p1": "玉之间旧格式 第一档（指定账号与 201 个半庄以上账号的对局）",
+            "jade": "玉之间 A", "B_total": "玉之间旧格式（B 通道）合计", "B_p1": "玉之间旧格式 第一档（201 个半庄以上账号等先行处理的对局）",
             "B_p2": "玉之间旧格式 第二档", "B_p3": "玉之间旧格式 第三档"}
 B_STATS = [s for s in STATS if s[0] not in ("ak_draw0", "ak_draw1", "ak_ind", "ura", "plant_p1")]
 

@@ -1,7 +1,7 @@
 """IND-1 的路径、常数与进度记录。
 
 读写分区
-  可写  ~/riichiskill/ms/runs/ind1/（账号的半庄表、参数文件、中间结果；不超过 5 GB）、~/riichiskill/ms/private/ind1_subjects.txt、
+  可写  ~/riichiskill/ms/runs/ind1/（账号的半庄表、参数文件、中间结果；不超过 5 GB）、
         results/ind1/、progress/IND-1.txt、src/riichiskill/ms/ind/、scripts/ms/ind/、tests/ms/ind/
   只读  其余一切（目录库、MS-4 与 MS-5 的修正项导出表、DEC-2 与 DEC-3 的技术分表）
 """

@@ -1,7 +1,7 @@
 """IND-3 的路径、常数与进度记录。
 
 读写分区（任务单“规矩”）
-  可写  ~/riichiskill/ms/runs/ind3/（运行目录，不超过 5 GB；个别账号的数只放这里）、~/riichiskill/ms/private/ind3_subjects.txt、results/ind3/、progress/IND-3.txt、
+  可写  ~/riichiskill/ms/runs/ind3/（运行目录，不超过 5 GB；个别账号的数只放这里）、results/ind3/、progress/IND-3.txt、
         src/riichiskill/ms/ind/w_*.py、scripts/ms/ind/v6_*、tests/ms/ind/test_ind_v6.py
   只读  其余一切（IND-1、IND-2 的代码与参数、目录库、MS-4 与 MS-5 的修正项导出表、DEC-2 与 DEC-3 的技术分表）
 2025、2026 年封存，任何情况下不碰；不打开 accounts.parquet；不联网；不用显卡。

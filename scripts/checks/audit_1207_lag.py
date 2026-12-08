@@ -36,7 +36,7 @@ def run(room, cuts, K):
             if not p1.get("ok"):
                 continue
             if not shown:
-                print(room, "第一部分的字段：", {k: (round(float(v), 3) if isinstance(v, (int, float, np.floating)) else type(v).__name__) for k, v in p1.items()})
+                print(room, "第一部分的字段：", sorted(p1))
                 shown = True
             c = rec.c[st:st + N + K]
             tot = int(rec.start[a + 1] - st) if a + 1 < len(rec.start) else len(rec.c) - st

@@ -1,4 +1,4 @@
-"""IND-1 第四步：一个账号的评价（命令 evaluate_account.py 与指定账号报告共用）。只用账号编号；只读本机的账号半庄表与 params.json；不联网。
+"""IND-1 第四步：一个账号的评价（命令 evaluate_account.py 用）。只用账号编号；只读本机的账号半庄表与 params.json；不联网。
 
 流程：取这个账号的前 upto 个半庄 → 算原始记录平均、修正后记录平均、技术分窗口平均 → 从 params.json 取该账号折的参数（折 f 的账号用折 1−f 的账号估的参数，所以这个账号自己的数据不在参数里）
 → 三种做法各给后验均值与标准差 → 加上额外方差 ω² 得到校准过的区间 → 人群百分位及其区间 → 玉之间另给换算后的真实终局成绩口径。
@@ -177,7 +177,7 @@ def calib_line(params: dict, room: str, hz: str, N: float, method: str) -> str:
 
 
 def fmt_report(res: dict, params: dict, vs: list[dict] | None = None, show_params: bool = True, name: str | None = None, vs_names: list[str] | None = None) -> str:
-    """name：报告里对这个账号的称呼（默认“账号 编号”；指定账号的私人文件里用标签甲到辛，不出现编号）。"""
+    """name：报告里对这个账号的称呼（默认“账号 编号”）。"""
     room = res["room"]
     who = name or f"账号 {res['account']}"
     hzn = {"h100": f"紧接着的 {HORIZON_GAMES} 个半庄的平均得分水平（假如这个账号接着打满 {HORIZON_GAMES} 个半庄）",

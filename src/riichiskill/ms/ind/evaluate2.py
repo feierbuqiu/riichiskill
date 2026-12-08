@@ -1,4 +1,4 @@
-"""IND-1b / IND-1c / IND-1d：一个账号的评价（结构模型版；命令 evaluate_account.py 与指定账号报告共用）。只用账号编号；只读本机的账号半庄表与 params_v4.json（IND-1c 的 params_v3.json、IND-1b 的 params_v2.json 仍可用 --params 指定）；不联网。
+"""IND-1b / IND-1c / IND-1d：一个账号的评价（结构模型版；命令 evaluate_account.py 用）。只用账号编号；只读本机的账号半庄表与 params_v4.json（IND-1c 的 params_v3.json、IND-1b 的 params_v2.json 仍可用 --params 指定）；不联网。
 IND-1d：玉之间按窗口取参数——N ≤ 200 个半庄用第二版，N ≥ 300 用第三版，之间线性过渡（公式与理由见 blend.py）；王座之间只有一套参数。params_v4.json 里 rooms 是第三版的参数，blend.early 是第二版的玉之间参数。
 
 流程：取这个账号的前 upto 个半庄 → 切成块（前 100 个半庄每 25 个一块，之后每 100 个一块）→ 从参数文件（默认 params_v3.json）取该账号折的参数
@@ -300,7 +300,7 @@ def segment_lines(res: dict) -> list[str]:
 
 
 def fmt_report(res: dict, params: dict, vs: list[dict] | None = None, show_params: bool = True, name: str | None = None, vs_names: list[str] | None = None) -> str:
-    """name：报告里对这个账号的称呼（默认“账号 编号”；指定账号的私人文件里用标签甲到辛，不出现编号）。"""
+    """name：报告里对这个账号的称呼（默认“账号 编号”）。"""
     room = res["room"]
     who = name or f"账号 {res['account']}"
     cut = f"（只用前 {res['upto']} 个半庄）" if res.get("upto") else ""

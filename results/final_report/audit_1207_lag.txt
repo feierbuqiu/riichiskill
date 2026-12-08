@@ -1,4 +1,4 @@
-jade 第一部分的字段： {'ok': 1.0, 'object': 'str', 'n': 100.0, 'x': -0.083, 's2': 10538.959, 'prior_mu': -1.567, 'prior_V': 25.132, 'R': 0.193, 'post_mean': -1.282, 'post_sd': 4.505, 'ci80': 'list', 'ci95': 'list', 'pct_same': 0.517, 'pct_room': 0.559, 'bin': 'dict', 'flags': 'list', 'basis': 'str', 'final_scale': 'dict'}
+jade 第一部分的字段： ['R', 'basis', 'bin', 'ci80', 'ci95', 'final_scale', 'flags', 'n', 'object', 'ok', 'pct_room', 'pct_same', 'post_mean', 'post_sd', 'prior_V', 'prior_mu', 's2', 'x']
 
 ===== jade，前 100 个 → 其后 25 个，账号 2,500；从第一个到最后一个半庄平均隔 520 天 =====
   前一半平均 -2.51，后一半平均 -0.58（后减前 +1.93，标准误 0.41）
@@ -20,7 +20,7 @@ jade 第一部分的字段： {'ok': 1.0, 'object': 'str', 'n': 100.0, 'x': -0.0
   成品第一部分的估计平均 +0.07（估计减前 N 个的平均 +0.07；其后减估计 +1.97，标准误 0.68）
   总记录较短的一半（总记录中位 451 个）：前 N 个平均 +0.55，其后 +2.58，估计 +0.24，其后减估计 +2.34（标准误 0.95）
   总记录较长的一半（总记录中位 592 个）：前 N 个平均 -0.55，其后 +1.49，估计 -0.10，其后减估计 +1.60（标准误 0.97）
-throne 第一部分的字段： {'ok': 1.0, 'object': 'str', 'n': 200.0, 'x': -1.052, 's2': 12037.578, 'prior_mu': -9.269, 'prior_V': 24.2, 'R': 0.287, 'post_mean': -6.913, 'post_sd': 4.155, 'ci80': 'list', 'ci95': 'list', 'pct_same': 0.643, 'pct_room': 0.551, 'bin': 'dict', 'flags': 'list', 'basis': 'str'}
+throne 第一部分的字段： ['R', 'basis', 'bin', 'ci80', 'ci95', 'flags', 'n', 'object', 'ok', 'pct_room', 'pct_same', 'post_mean', 'post_sd', 'prior_V', 'prior_mu', 's2', 'x']
 
 ===== throne，前 200 个 → 其后 100 个，账号 2,353；从第一个到最后一个半庄平均隔 392 天 =====
   前一半平均 -8.07，后一半平均 -7.92（后减前 +0.15，标准误 0.31）

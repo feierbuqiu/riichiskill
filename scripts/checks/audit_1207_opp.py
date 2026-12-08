@@ -99,5 +99,4 @@ for room in ("throne", "jade"):
     if room == "throne":
         pd_ = s2.group_by(["account_id", "date"]).agg(pl.len().alias("g"))
         gg = pd_["g"].to_numpy()
-        print(f"二(2) 王座之间“账号 × 天”共 {len(gg):,} 个；一天超过 30 个对局的 {int((gg > 30).sum()):,}，超过 40 个的 {int((gg > 40).sum()):,}，超过 50 个的 {int((gg > 50).sum()):,}，最多 {int(gg.max())} 个；"
-              f"涉及的账号数（超过 40 个的）{pd_.filter(pl.col('g') > 40)['account_id'].n_unique()}")
+        print(f"二(2) 王座之间“账号 × 天”共 {len(gg):,} 个；一天超过 30 个对局的 {int((gg > 30).sum()):,}，超过 50 个的 {int((gg > 50).sum()):,}")

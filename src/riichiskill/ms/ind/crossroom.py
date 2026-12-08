@@ -5,7 +5,7 @@
   结果 = 同一账号在王座之间全部半庄的修正后得分平均（王座之间权重），按王座之间半庄数加权；
   账号 = 玉之间至少 101 个半庄、又在王座之间有技术分（DEC-2 的被评价账号）的账号。
 关系：结果 = a + β × 预测量；被解释的方差 V = 协方差² ÷ 预测量方差（与 DEC-3 的 V 相同）；王座之间真实差距的方差 τ²真 = 结果的加权方差 − 账号内抽样噪声（DEC-3 的写法）；占比 = V ÷ τ²真。
-exclude 参数：指定账号的跨房间比较用“不含这些账号”的一套（任务的交叉拟合规则：账号自己的数据不进它用的参数）。
+exclude 参数：给出一组账号时，用“不含这些账号”的一套参数（交叉拟合规则：账号自己的数据不进它用的参数）。
 读的是 DEC-3 的技术分表（只读）与本任务的王座之间半庄表；只输出人群层面的数。
 """
 from __future__ import annotations
@@ -62,7 +62,7 @@ def throne_outcomes(path=None) -> dict:
 
 def fit_relation(js: dict, th: dict, gm: dict | None = None, need: float = 0.9, exclude: np.ndarray | None = None) -> dict:
     """账号交集上的加权回归（权重 = 王座之间半庄数）：结果 = a + β x，x = 去组均值的玉之间技术分窗口平均。返回人群层面的数（含重算的 τ²真 与占比）。
-    exclude：不参与组均值与回归的账号（指定账号的跨房间比较用）。"""
+    exclude：不参与组均值与回归的账号（评价这些账号自己时用）。"""
     gm = gm or group_means(js, need, exclude)
     x_all = js["single"] - np.array([gm[int(g)] for g in js["grp"]])
     ok_j = js["n_s"] >= need * js["win"]
