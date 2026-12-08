@@ -96,12 +96,15 @@ The source code is licensed under the [MIT License](LICENSE). The paper, its fig
 
 ## Citation
 
+Please cite the paper. Release 1.0.0 of this repository holds the paper, the code and the results in the state the entry below refers to.
+
 ```bibtex
 @misc{feierbuqiu2026riichiskill,
   author       = {feierbuqiu},
   title        = {Measuring Skill from Game Records in Riichi Mahjong: Provably Unbiased Luck Correction,
                   Account-Level Inference, and Blind Tests on Sealed Data from Two Online Platforms},
   year         = {2026},
+  version      = {1.0.0},
   howpublished = {\url{https://github.com/feierbuqiu/riichiskill}}
 }
 ```

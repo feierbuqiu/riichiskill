@@ -1,7 +1,10 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite the paper."
-title: "RiichiSkill: measuring skill from game records in riichi mahjong"
+title: "RiichiSkill: Provably Unbiased Luck Correction and Account-Level Skill Inference for Riichi Mahjong"
+abstract: "RiichiSkill measures playing strength in four-player riichi mahjong from game records. It subtracts from each game's result an estimate of the tile luck it contained, with a correction whose unbiasedness is proved; it infers the skill of an account from the corrected results, with prediction intervals; and it reports blind tests on game records that stayed sealed until the analysis plans and the code were frozen. The repository holds the paper, the source code, tests that need no game records, and aggregate result tables. It contains no game records, no account names and no trained networks."
 type: software
+version: "1.0.0"
+date-released: "2026-12-08"
 authors:
   - name: feierbuqiu
 repository-code: "https://github.com/feierbuqiu/riichiskill"
@@ -11,6 +14,7 @@ license:
 keywords:
   - riichi mahjong
   - skill measurement
+  - luck correction
   - variance reduction
   - control variates
   - empirical Bayes

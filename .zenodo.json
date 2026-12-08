@@ -1,0 +1,25 @@
+{
+  "title": "RiichiSkill: Provably Unbiased Luck Correction and Account-Level Skill Inference for Riichi Mahjong (Paper, Source Code and Aggregate Results)",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "feierbuqiu",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "license": "other-open",
+  "keywords": [
+    "riichi mahjong",
+    "skill measurement",
+    "luck correction",
+    "variance reduction",
+    "control variates",
+    "martingales",
+    "empirical Bayes",
+    "blind testing",
+    "game AI evaluation",
+    "reproducible research"
+  ],
+  "notes": "Licences: the source code is under the MIT License (file LICENSE). The paper, its figures and the result tables are under the Creative Commons Attribution-NoDerivatives 4.0 International licence, with an additional permission to publish faithful translations (file paper/LICENSE.md). This record holds no game records, no account names, no game identifiers and no trained networks. Questions and corrections: https://github.com/feierbuqiu/riichiskill/issues"
+}

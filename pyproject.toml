@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "riichiskill"
-version = "0.8"
+version = "1.0.0"
 description = "Provably unbiased luck correction and account-level skill inference for four-player riichi mahjong"
 readme = "README.md"
 requires-python = ">=3.11"
