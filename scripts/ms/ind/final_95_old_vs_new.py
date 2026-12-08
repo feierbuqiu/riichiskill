@@ -2,7 +2,7 @@
 """IND-FINAL 交回：论文里每一个玉之间数字的旧值与新值并排 → results/ind_final/old_vs_new.csv（另有 old_vs_new_extra.csv：论文没写、但管线内部变了的量）。
 
 三列数：
-  paper_value         论文草稿现在写的值（表 14、V、三档 s² 是总控 12-07 的“换算版”：results/ms_final/step5_jade_final_main.csv、jade_s2.csv；
+  paper_value         论文在这次重跑之前写的值（表 14、V、三档 s² 是总控 12-07 的“换算版”：results/ms_final/step5_jade_final_main.csv、jade_s2.csv；
                       表 13、表 11、§7.6、§7.7 的玉之间行论文自己写明是“截断成绩、重建之前算的”：= 旧管线的输出；§7.12 = results/final_report/audit_1207_lag.txt；决策分折合局数由换算版表 14 算出）；
                       论文没写、管线内部变了的量（old_vs_new_extra.csv）这一列为空；
   old_pipeline_value  IND-FINAL 之前的管线本身的输出（截断成绩口径，备份在 results/ind_backup_trunc/ 与 backup_pre_final_*/）；论文值本来就是旧管线输出的行，两列相同；

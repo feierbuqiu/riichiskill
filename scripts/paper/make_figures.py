@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Figures for the paper draft (2026-12-07), journal style.
+"""Figures for the paper, journal style.
 
 Every figure is drawn from result tables already in results/ (no estimate is recomputed here);
 the exact numbers plotted are written next to each figure as a CSV in results/paper/.

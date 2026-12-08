@@ -4,7 +4,7 @@
 
 A single game of riichi mahjong says very little about how well it was played: the standard deviation of one game's result is about fifty times that of true playing strength among regular players in a top-tier room. RiichiSkill subtracts from each result an estimate of the luck it contained, with a correction whose unbiasedness is proved for every playing strategy, and builds account-level inference of playing strength on the corrected results. The method was tested blind on games from two online platforms that stayed sealed until the analysis plans, parameters and code were frozen and hashed.
 
-**Paper:** [Measuring Skill from Game Records in Riichi Mahjong: Provably Unbiased Luck Correction, Account-Level Inference, and Blind Tests on Sealed Data from Two Online Platforms](paper/paper.md) (feierbuqiu, 2026; version 0.7). The manuscript is written in GitHub Markdown and reads best here on GitHub, which renders its formulas and diagrams.
+**Paper:** [Measuring Skill from Game Records in Riichi Mahjong: Provably Unbiased Luck Correction, Account-Level Inference, and Blind Tests on Sealed Data from Two Online Platforms](paper/paper.md) (feierbuqiu, 2026). The manuscript is written in GitHub Markdown and reads best here on GitHub, which renders its formulas and diagrams.
 
 ## The method in brief
 
@@ -32,7 +32,7 @@ Here $`Y`$ is the score of one seat in one game, $`H_{t-}`$ is everything any pl
 
 | Folder | Contents |
 |---|---|
-| [`paper/`](paper/) | The manuscript, its figures (PNG and vector PDF), its licence and the [record of versions and errata](paper/CHANGELOG.md) |
+| [`paper/`](paper/) | The manuscript, its figures (PNG and vector PDF), its licence and the [record of revisions and errata](paper/CHANGELOG.md) |
 | [`src/riichiskill/`](src/riichiskill/) | The library: replay engine and chance nodes, exact conditional laws, value networks (architecture and training code), luck corrections, account-level inference, the resampling simulator and the exhaustive toy game |
 | [`scripts/`](scripts/) | The analysis scripts cited in the paper's reproduction map (Appendix D) |
 | [`tests/`](tests/) | Tests that run without any game records |
@@ -100,8 +100,7 @@ The source code is licensed under the [MIT License](LICENSE). The paper, its fig
   title        = {Measuring Skill from Game Records in Riichi Mahjong: Provably Unbiased Luck Correction,
                   Account-Level Inference, and Blind Tests on Sealed Data from Two Online Platforms},
   year         = {2026},
-  howpublished = {\url{https://github.com/feierbuqiu/riichiskill}},
-  note         = {Version 0.7}
+  howpublished = {\url{https://github.com/feierbuqiu/riichiskill}}
 }
 ```
 
