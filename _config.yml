@@ -1,0 +1,27 @@
+# GitHub Pages, https://feierbuqiu.github.io/riichiskill/
+title: RiichiSkill
+tagline: Measuring skill from game records in riichi mahjong
+description: >-
+  A luck correction with a proof of unbiasedness, and skill inference for accounts, in four-player riichi mahjong
+  (Japanese mahjong), with blind tests on sealed games from Tenhou and Mahjong Soul.
+author: feierbuqiu
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-sitemap
+defaults:
+  - scope:
+      path: paper/figures/pdf   # single figures, of no use as search results
+    values:
+      sitemap: false
+  - scope:
+      path: paper/paper.md
+    values:
+      description: >-
+        How much of a riichi mahjong result is luck, and how well does an account really play? A luck correction whose
+        unbiasedness is proved, skill inference with prediction intervals, and blind tests on sealed games from two
+        online platforms.
+      publication_date: 2026/12/08
+      doi: 10.5281/zenodo.24968708
+      keywords: >-
+        riichi mahjong; Japanese mahjong; skill measurement; luck and skill; luck correction; variance reduction;
+        control variates; martingales; empirical Bayes; blind testing; game AI evaluation

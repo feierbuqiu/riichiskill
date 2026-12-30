@@ -1,0 +1,63 @@
+{% comment %} Added to the head of every page of the web site.  The citation tags are for scholarly search engines. {% endcomment %}
+<meta name="google-site-verification" content="1wiRFmejtRl2ITT_CznvTB5_jxwPxLXMmdS-wIdx94E">
+{% if page.publication_date %}
+<meta name="citation_title" content="{{ page.title | escape }}">
+<meta name="citation_author" content="{{ site.author }}">
+<meta name="citation_publication_date" content="{{ page.publication_date }}">
+<meta name="citation_doi" content="{{ page.doi }}">
+<meta name="citation_abstract_html_url" content="{{ page.url | absolute_url }}">
+<meta name="citation_fulltext_html_url" content="{{ page.url | absolute_url }}">
+<meta name="citation_keywords" content="{{ page.keywords | escape }}">
+<meta name="citation_language" content="en">
+<meta name="keywords" content="{{ page.keywords | replace: ';', ',' | escape }}">
+{% endif %}
+<script>
+  // Formulas and diagrams are written as on GitHub: $`...`$ in a line, ```math and ```mermaid blocks on their own.
+  // MathJax and Mermaid are loaded where there are any.
+  document.addEventListener("DOMContentLoaded", function () {
+    var formulas = 0;
+    function load(source, integrity, ready) {
+      var script = document.createElement("script");
+      script.src = "https://cdnjs.cloudflare.com/ajax/libs/" + source;
+      script.integrity = integrity;
+      script.crossOrigin = "anonymous";
+      if (ready) { script.onload = ready; }
+      document.head.appendChild(script);
+    }
+    document.querySelectorAll("code").forEach(function (code) {
+      var before = code.previousSibling, after = code.nextSibling, element;
+      if (code.classList.contains("language-math")) {
+        element = document.createElement("div");
+        element.textContent = "\\[" + code.textContent + "\\]";
+        code.closest("pre").replaceWith(element);
+      } else if (before && after && before.nodeType === 3 && after.nodeType === 3 &&
+                 before.data.endsWith("$") && after.data.startsWith("$")) {
+        before.data = before.data.slice(0, -1);
+        after.data = after.data.slice(1);
+        element = document.createElement("span");
+        element.textContent = "\\(" + code.textContent + "\\)";
+        code.replaceWith(element);
+      } else {
+        return;
+      }
+      formulas += 1;
+    });
+    if (formulas) {
+      load("mathjax/3.2.2/es5/tex-chtml.min.js",
+           "sha384-vO3GhWOnJNToPPbwt7p2sFBxI/klrkF8WbEn4uFdj6Mf3Y305DcOVeAkQN/KdOoV");
+    }
+    var diagrams = document.querySelectorAll("code.language-mermaid");
+    diagrams.forEach(function (code) {
+      var element = document.createElement("div");
+      element.className = "mermaid";
+      element.textContent = code.textContent;
+      code.closest("pre").replaceWith(element);
+    });
+    if (diagrams.length) {
+      load("mermaid/13.0.0/mermaid.min.js", "sha384-TxQHtmX41zT7+Usuq2Lc2q3Scx8O5jnvSSzQp9Gc4i6ikEsihcZ8gi3eLehP3b5F", function () {
+        mermaid.initialize({ startOnLoad: false, theme: "neutral" });
+        mermaid.run();
+      });
+    }
+  });
+</script>
