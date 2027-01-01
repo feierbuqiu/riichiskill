@@ -18,9 +18,8 @@ defaults:
     values:
       description: >-
         How strong are the mahjong programs of RiichiLab, and which of any two is the stronger? Ratings with the luck of
-        the tiles removed for 214 programs, all pairwise comparisons, and what a place on the daily board is worth.
+        the tiles removed for 214 accounts, all pairwise comparisons, and what a place on the daily board is worth.
       publication_date: 2027/01/01
-      doi: 10.5281/zenodo.24968708
       keywords: >-
         riichi mahjong; mahjong AI; RiichiLab; evaluation of game AI; leaderboard; pairwise comparison; luck;
         Plackett-Luce model; variance reduction; uncertainty of rankings

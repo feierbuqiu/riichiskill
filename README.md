@@ -36,11 +36,11 @@ RiichiLab is an arena where the programs of many authors play each other day and
 
 <a href="paper/riichilab/paper.md#56-ranking-and-pairwise-comparisons-of-the-214-accounts"><img src="paper/riichilab/figures/fig5_pairwise.png" alt="Pairwise comparisons among the first 30 accounts: each cell gives the confidence that the account in the row is stronger than the account in the column" width="820"></a>
 
-- **Who is stronger than whom.** Each cell is the confidence, in percent, that the account in the row is stronger than the account in the column; in the darkest cells it has reached 95%. All 22,791 pairs are in [`pairwise.csv`](results/riichilab/pairwise.csv), the ranking is in [`ranking.csv`](results/riichilab/ranking.csv).
+- **Who is stronger than whom.** Each cell gives the confidence, in percent, that the account in the row is stronger than the account in the column. Dark blue means at least 95% in favour of the account in the row, dark orange at least 95% in favour of the account in the column. All 22,791 pairs are in [`pairwise.csv`](results/riichilab/pairwise.csv), the ranking is in [`ranking.csv`](results/riichilab/ranking.csv).
 - **Nobody can claim to be the strongest yet.** Not one pair among the first ten accounts can be separated after a month of play.
-- **Fewer hanchan for the same precision.** Removing luck cuts the variance of one hanchan by 49%. Two random halves of the month order 9.9% of the pairs differently, against 14.5% with the arena's formula.
-- **First place is partly luck.** On average, 17 rating points of the daily leader came from luck, more than the 12.6 points estimated between the strongest and the tenth strongest account.
-- **No human records needed.** The networks were trained from scratch on records of play between programs, in 28 minutes on a consumer graphics card.
+- **Fewer hanchan for the same precision.** Removing luck cuts the variance of the rank score of one hanchan by 49%. Two random halves of the month order 9.9% of the pairs differently, against 14.5% with the arena's formula.
+- **First place is partly luck.** Removing luck and the effect of seats lowers the rating of the daily leader by about 17 points on average; the strongest and the tenth strongest account are estimated to be only about 13 points apart.
+- **New networks trained on bot games alone.** The training took 28 minutes on a consumer graphics card. An older set, trained on human records and not released, serves for comparison and for the hanchan of 6 November to 1 December.
 
 ## Repository layout
 
@@ -61,7 +61,7 @@ The paper and the README files are in English. Code comments, script messages, t
 - **Trained weights.** The value networks were trained on Tenhou records, whose conditions of use do not allow applying them to services that do not require play on Tenhou. Their SHA-256 digests are in [`results/freeze/`](results/freeze/), and the training code is included. The six fitted parameters of the final-score reconstruction, which are not a network, are included ([`results/ms_final/kan_tilt.json`](results/ms_final/kan_tilt.json)).
 - **The networks of the second paper.** They were trained on records that the arena provides for non-commercial research. The training code is included; the records of 13 December 2026 and later are under CC BY 4.0, so that anyone can train a set of their own.
 - **The per-decision network of the decision layer.** A network that scores every legal discard would be a discard model, so neither its code nor its weights are released. The evaluation framework and the playing-style statistics, which contain no model, are included.
-- **Readers for the raw archives and the account catalogue.** They are specific to how the records were obtained. The library reads standard per-game mjai event streams and Tenhou XML.
+- **Readers for the raw archives of the first paper, and its account catalogue.** They are specific to how the records were obtained. The library reads standard per-game mjai event streams and Tenhou XML; the scripts of the second paper read the day archives of RiichiLab.
 
 ## Getting started
 
@@ -125,14 +125,13 @@ Please cite the paper. Release 1.0.0 of this repository is archived on Zenodo at
 }
 ```
 
-For the ranking of the programs of RiichiLab, please cite the second paper:
+For the ranking of the programs of RiichiLab, please cite the second paper. It was added after release 1.0.0 and is not part of the archive of that release.
 
 ```bibtex
 @misc{feierbuqiu2027riichilab,
   author       = {feierbuqiu},
   title        = {Measuring the Strength of Mahjong {AI}: An Application of {RiichiSkill} to a Public Arena},
   year         = {2027},
-  doi          = {10.5281/zenodo.24968708},
   howpublished = {\url{https://github.com/feierbuqiu/riichiskill/blob/main/paper/riichilab/paper.md}}
 }
 ```

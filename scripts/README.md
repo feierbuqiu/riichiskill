@@ -2,7 +2,7 @@
 
 These are the scripts behind the results of the [paper](../paper/paper.md). Appendix D of the paper maps every table and figure to its script and to its result table; this page says what each folder holds. The scripts of the [second paper](../paper/riichilab/paper.md), on the strength of the programs of RiichiLab, are in [`riichilab/`](riichilab/) with [their own guide](riichilab/README.md).
 
-The scripts read and write their data under `~/riichiskill/` (replay caches, correction tables, intermediate results) and write the aggregate tables in [`../results/`](../results/). They start from records already replayed into caches: the readers of the raw archives are specific to how the records were obtained and are not part of the repository, and neither are the per-decision network of the decision layer and the account catalogue (see the [README](../README.md)). Within a folder, numbered scripts run in the order of their numbers; the shell scripts set up the environment and run a step or a chain of steps.
+The scripts read and write their data under `~/riichiskill/` (replay caches, correction tables, intermediate results) and write the aggregate tables in [`../results/`](../results/). The scripts of the first paper start from records already replayed into caches: the readers of the raw archives are specific to how the records were obtained and are not part of the repository, and neither are the per-decision network of the decision layer and the account catalogue (see the [README](../README.md)). Within a folder, numbered scripts run in the order of their numbers; the shell scripts set up the environment and run a step or a chain of steps.
 
 | Folder | What it does | Paper |
 |---|---|---|
