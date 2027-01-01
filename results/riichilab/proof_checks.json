@@ -1,0 +1,54 @@
+{
+ "leaves": 5760,
+ "max_change_of_mean_score": 1.6653345369377348e-15,
+ "variance_ratio_exact_values": 0.956,
+ "variance_ratio_random_network": 1.284,
+ "max_change_of_strength_points": 4.579436337827677e-13,
+ "planted_error_change_of_mean_score": 0.2816,
+ "information_diagonal": [
+  0.4791666664305874,
+  0.4791666666666667
+ ],
+ "information_off_diagonal": [
+  -0.15972222214491114,
+  -0.1597222222222222
+ ],
+ "opponent_change": [
+  {
+   "share_of_hanchan": 0.1,
+   "opponent_overrated_by": 20,
+   "exact": 0.67,
+   "formula": 0.67
+  },
+  {
+   "share_of_hanchan": 0.1,
+   "opponent_overrated_by": 60,
+   "exact": 2.02,
+   "formula": 2.0
+  },
+  {
+   "share_of_hanchan": 0.3,
+   "opponent_overrated_by": 20,
+   "exact": 2.01,
+   "formula": 2.0
+  },
+  {
+   "share_of_hanchan": 0.3,
+   "opponent_overrated_by": 60,
+   "exact": 6.06,
+   "formula": 6.0
+  },
+  {
+   "share_of_hanchan": 0.6,
+   "opponent_overrated_by": 20,
+   "exact": 4.02,
+   "formula": 4.0
+  },
+  {
+   "share_of_hanchan": 0.6,
+   "opponent_overrated_by": 60,
+   "exact": 12.13,
+   "formula": 12.0
+  }
+ ]
+}

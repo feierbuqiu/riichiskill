@@ -1,0 +1,4703 @@
+{
+ "top": [
+  {
+   "rank": 1,
+   "name": "Miai C",
+   "id": 245,
+   "games": 10936,
+   "strength": 1893.2,
+   "lo": 1884.4,
+   "hi": 1902.1,
+   "rank_range": [
+    1,
+    14
+   ],
+   "p_best": 7.2,
+   "p_top10": 89.5,
+   "luck": 0.0,
+   "version": -8.0,
+   "platform_rank": 5,
+   "platform": 1889.7,
+   "platform_p1": 1.8,
+   "segments": 3
+  },
+  {
+   "rank": 2,
+   "name": "Tensei",
+   "id": 552,
+   "games": 8653,
+   "strength": 1893.0,
+   "lo": 1883.1,
+   "hi": 1902.9,
+   "rank_range": [
+    1,
+    15
+   ],
+   "p_best": 8.2,
+   "p_top10": 86.4,
+   "luck": 5.6,
+   "version": -8.2,
+   "platform_rank": 3,
+   "platform": 1895.2,
+   "platform_p1": 8.3,
+   "segments": 3
+  },
+  {
+   "rank": 3,
+   "name": "Epsilon-Prism u4",
+   "id": 357,
+   "games": 16925,
+   "strength": 1892.9,
+   "lo": 1885.9,
+   "hi": 1899.9,
+   "rank_range": [
+    1,
+    13
+   ],
+   "p_best": 4.0,
+   "p_top10": 92.5,
+   "luck": -0.1,
+   "version": -8.1,
+   "platform_rank": 6,
+   "platform": 1889.0,
+   "platform_p1": 0.2,
+   "segments": 6
+  },
+  {
+   "rank": 4,
+   "name": "Miai H",
+   "id": 833,
+   "games": 6330,
+   "strength": 1892.6,
+   "lo": 1881.1,
+   "hi": 1904.2,
+   "rank_range": [
+    1,
+    18
+   ],
+   "p_best": 10.3,
+   "p_top10": 81.0,
+   "luck": -3.4,
+   "version": -7.0,
+   "platform_rank": 9,
+   "platform": 1887.4,
+   "platform_p1": 2.3,
+   "segments": 3
+  },
+  {
+   "rank": 5,
+   "name": "mayumi",
+   "id": 894,
+   "games": 5558,
+   "strength": 1892.3,
+   "lo": 1880.5,
+   "hi": 1904.1,
+   "rank_range": [
+    1,
+    19
+   ],
+   "p_best": 10.2,
+   "p_top10": 79.4,
+   "luck": 11.4,
+   "version": -8.9,
+   "platform_rank": 1,
+   "platform": 1900.2,
+   "platform_p1": 27.4,
+   "segments": 1
+  },
+  {
+   "rank": 6,
+   "name": "KAI-M2",
+   "id": 762,
+   "games": 2907,
+   "strength": 1890.2,
+   "lo": 1873.8,
+   "hi": 1907.1,
+   "rank_range": [
+    1,
+    29
+   ],
+   "p_best": 12.5,
+   "p_top10": 63.0,
+   "luck": -17.7,
+   "version": -3.3,
+   "platform_rank": 21,
+   "platform": 1874.7,
+   "platform_p1": 0.6,
+   "segments": 2
+  },
+  {
+   "rank": 7,
+   "name": "Epsilon-Prism Balance",
+   "id": 877,
+   "games": 3250,
+   "strength": 1889.0,
+   "lo": 1873.7,
+   "hi": 1904.6,
+   "rank_range": [
+    1,
+    30
+   ],
+   "p_best": 9.1,
+   "p_top10": 58.3,
+   "luck": -0.1,
+   "version": -6.6,
+   "platform_rank": 8,
+   "platform": 1887.4,
+   "platform_p1": 6.3,
+   "segments": 4
+  },
+  {
+   "rank": 8,
+   "name": "Mushin",
+   "id": 780,
+   "games": 8508,
+   "strength": 1888.5,
+   "lo": 1878.7,
+   "hi": 1898.4,
+   "rank_range": [
+    2,
+    21
+   ],
+   "p_best": 2.2,
+   "p_top10": 58.7,
+   "luck": 9.0,
+   "version": -7.0,
+   "platform_rank": 2,
+   "platform": 1895.4,
+   "platform_p1": 9.3,
+   "segments": 4
+  },
+  {
+   "rank": 9,
+   "name": "pxr_7M_latest",
+   "id": 842,
+   "games": 8362,
+   "strength": 1887.9,
+   "lo": 1878.1,
+   "hi": 1898.0,
+   "rank_range": [
+    2,
+    22
+   ],
+   "p_best": 1.9,
+   "p_top10": 53.2,
+   "luck": 1.5,
+   "version": -8.0,
+   "platform_rank": 13,
+   "platform": 1885.5,
+   "platform_p1": 0.7,
+   "segments": 1
+  },
+  {
+   "rank": 10,
+   "name": "Cynefin-1.0-귤청",
+   "id": 931,
+   "games": 4230,
+   "strength": 1885.8,
+   "lo": 1872.3,
+   "hi": 1899.3,
+   "rank_range": [
+    1,
+    33
+   ],
+   "p_best": 3.2,
+   "p_top10": 41.2,
+   "luck": -12.4,
+   "version": -7.5,
+   "platform_rank": 34,
+   "platform": 1869.3,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 11,
+   "name": "KAI-M3",
+   "id": 763,
+   "games": 2272,
+   "strength": 1885.5,
+   "lo": 1867.6,
+   "hi": 1903.7,
+   "rank_range": [
+    1,
+    43
+   ],
+   "p_best": 7.2,
+   "p_top10": 40.8,
+   "luck": -10.3,
+   "version": -2.8,
+   "platform_rank": 19,
+   "platform": 1877.0,
+   "platform_p1": 1.6,
+   "segments": 2
+  },
+  {
+   "rank": 12,
+   "name": "YomiYori",
+   "id": 551,
+   "games": 10872,
+   "strength": 1884.8,
+   "lo": 1875.8,
+   "hi": 1893.6,
+   "rank_range": [
+    4,
+    26
+   ],
+   "p_best": 0.4,
+   "p_top10": 27.7,
+   "luck": 5.5,
+   "version": -7.4,
+   "platform_rank": 10,
+   "platform": 1886.7,
+   "platform_p1": 0.8,
+   "segments": 3
+  },
+  {
+   "rank": 13,
+   "name": "kanosan",
+   "id": 460,
+   "games": 2241,
+   "strength": 1884.6,
+   "lo": 1867.3,
+   "hi": 1902.3,
+   "rank_range": [
+    1,
+    43
+   ],
+   "p_best": 5.7,
+   "p_top10": 36.7,
+   "luck": -17.1,
+   "version": -5.9,
+   "platform_rank": 43,
+   "platform": 1865.8,
+   "platform_p1": 0.1,
+   "segments": 1
+  },
+  {
+   "rank": 14,
+   "name": "Yuuaku",
+   "id": 933,
+   "games": 3896,
+   "strength": 1883.9,
+   "lo": 1869.4,
+   "hi": 1898.1,
+   "rank_range": [
+    2,
+    38
+   ],
+   "p_best": 2.7,
+   "p_top10": 30.8,
+   "luck": 7.6,
+   "version": -7.0,
+   "platform_rank": 7,
+   "platform": 1888.6,
+   "platform_p1": 5.2,
+   "segments": 1
+  },
+  {
+   "rank": 15,
+   "name": "Miai B",
+   "id": 553,
+   "games": 2258,
+   "strength": 1883.4,
+   "lo": 1865.6,
+   "hi": 1901.6,
+   "rank_range": [
+    1,
+    47
+   ],
+   "p_best": 5.3,
+   "p_top10": 33.2,
+   "luck": 17.2,
+   "version": -7.0,
+   "platform_rank": 4,
+   "platform": 1895.1,
+   "platform_p1": 21.1,
+   "segments": 2
+  },
+  {
+   "rank": 16,
+   "name": "ハク（Mリーグ画報）",
+   "id": 932,
+   "games": 4746,
+   "strength": 1883.4,
+   "lo": 1870.1,
+   "hi": 1896.4,
+   "rank_range": [
+    3,
+    37
+   ],
+   "p_best": 1.6,
+   "p_top10": 26.3,
+   "luck": 2.4,
+   "version": -7.5,
+   "platform_rank": 14,
+   "platform": 1882.5,
+   "platform_p1": 0.7,
+   "segments": 2
+  },
+  {
+   "rank": 17,
+   "name": "PT9",
+   "id": 972,
+   "games": 3073,
+   "strength": 1882.3,
+   "lo": 1866.2,
+   "hi": 1897.9,
+   "rank_range": [
+    2,
+    45
+   ],
+   "p_best": 2.7,
+   "p_top10": 25.2,
+   "luck": 1.1,
+   "version": -7.6,
+   "platform_rank": 16,
+   "platform": 1879.6,
+   "platform_p1": 0.6,
+   "segments": 1
+  },
+  {
+   "rank": 18,
+   "name": "Hydra-7.1.1",
+   "id": 172,
+   "games": 9651,
+   "strength": 1881.0,
+   "lo": 1871.8,
+   "hi": 1890.2,
+   "rank_range": [
+    8,
+    34
+   ],
+   "p_best": 0.1,
+   "p_top10": 8.4,
+   "luck": 7.6,
+   "version": -7.1,
+   "platform_rank": 12,
+   "platform": 1885.5,
+   "platform_p1": 0.4,
+   "segments": 2
+  },
+  {
+   "rank": 19,
+   "name": "Miai-Fork-L",
+   "id": 885,
+   "games": 4537,
+   "strength": 1880.0,
+   "lo": 1866.5,
+   "hi": 1893.7,
+   "rank_range": [
+    5,
+    44
+   ],
+   "p_best": 0.8,
+   "p_top10": 13.7,
+   "luck": -4.0,
+   "version": -7.4,
+   "platform_rank": 31,
+   "platform": 1871.7,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 20,
+   "name": "KAI-M1",
+   "id": 761,
+   "games": 2715,
+   "strength": 1878.9,
+   "lo": 1863.1,
+   "hi": 1894.7,
+   "rank_range": [
+    4,
+    52
+   ],
+   "p_best": 1.4,
+   "p_top10": 13.8,
+   "luck": -5.1,
+   "version": -5.4,
+   "platform_rank": 33,
+   "platform": 1870.4,
+   "platform_p1": 0.2,
+   "segments": 2
+  },
+  {
+   "rank": 21,
+   "name": "recs.moe",
+   "id": 858,
+   "games": 3143,
+   "strength": 1878.0,
+   "lo": 1862.4,
+   "hi": 1893.7,
+   "rank_range": [
+    5,
+    53
+   ],
+   "p_best": 1.1,
+   "p_top10": 11.8,
+   "luck": 2.9,
+   "version": -6.0,
+   "platform_rank": 17,
+   "platform": 1877.9,
+   "platform_p1": 1.7,
+   "segments": 1
+  },
+  {
+   "rank": 22,
+   "name": "Shesha",
+   "id": 805,
+   "games": 7377,
+   "strength": 1877.9,
+   "lo": 1867.1,
+   "hi": 1888.5,
+   "rank_range": [
+    9,
+    43
+   ],
+   "p_best": 0.1,
+   "p_top10": 4.3,
+   "luck": -7.2,
+   "version": -6.3,
+   "platform_rank": 41,
+   "platform": 1867.1,
+   "platform_p1": 0.0,
+   "segments": 2
+  },
+  {
+   "rank": 23,
+   "name": "new_0",
+   "id": 914,
+   "games": 3033,
+   "strength": 1877.1,
+   "lo": 1860.8,
+   "hi": 1893.1,
+   "rank_range": [
+    5,
+    57
+   ],
+   "p_best": 0.9,
+   "p_top10": 9.6,
+   "luck": 1.2,
+   "version": -6.4,
+   "platform_rank": 20,
+   "platform": 1875.1,
+   "platform_p1": 0.6,
+   "segments": 1
+  },
+  {
+   "rank": 24,
+   "name": "Epsilon-Prism Defence",
+   "id": 358,
+   "games": 16977,
+   "strength": 1876.4,
+   "lo": 1869.3,
+   "hi": 1883.2,
+   "rank_range": [
+    15,
+    39
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.2,
+   "luck": 2.6,
+   "version": -8.2,
+   "platform_rank": 24,
+   "platform": 1873.5,
+   "platform_p1": 0.0,
+   "segments": 2
+  },
+  {
+   "rank": 25,
+   "name": "v32 EMA",
+   "id": 891,
+   "games": 5282,
+   "strength": 1876.0,
+   "lo": 1863.7,
+   "hi": 1888.5,
+   "rank_range": [
+    9,
+    51
+   ],
+   "p_best": 0.1,
+   "p_top10": 3.7,
+   "luck": -5.6,
+   "version": -7.8,
+   "platform_rank": 44,
+   "platform": 1865.6,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 26,
+   "name": "Hisa",
+   "id": 759,
+   "games": 11659,
+   "strength": 1875.8,
+   "lo": 1867.4,
+   "hi": 1884.3,
+   "rank_range": [
+    14,
+    43
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.6,
+   "luck": -0.1,
+   "version": -6.8,
+   "platform_rank": 30,
+   "platform": 1871.8,
+   "platform_p1": 0.0,
+   "segments": 5
+  },
+  {
+   "rank": 27,
+   "name": "new_2",
+   "id": 435,
+   "games": 12997,
+   "strength": 1875.6,
+   "lo": 1867.5,
+   "hi": 1883.4,
+   "rank_range": [
+    15,
+    43
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.2,
+   "luck": 1.8,
+   "version": -7.2,
+   "platform_rank": 27,
+   "platform": 1872.7,
+   "platform_p1": 0.0,
+   "segments": 2
+  },
+  {
+   "rank": 28,
+   "name": "Teru4p-A",
+   "id": 587,
+   "games": 16631,
+   "strength": 1875.4,
+   "lo": 1868.4,
+   "hi": 1882.6,
+   "rank_range": [
+    15,
+    41
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.1,
+   "luck": 2.9,
+   "version": -7.7,
+   "platform_rank": 25,
+   "platform": 1873.2,
+   "platform_p1": 0.0,
+   "segments": 4
+  },
+  {
+   "rank": 29,
+   "name": "Teru4p",
+   "id": 628,
+   "games": 17269,
+   "strength": 1873.4,
+   "lo": 1866.4,
+   "hi": 1880.5,
+   "rank_range": [
+    18,
+    45
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 4.9,
+   "version": -7.7,
+   "platform_rank": 26,
+   "platform": 1873.2,
+   "platform_p1": 0.0,
+   "segments": 5
+  },
+  {
+   "rank": 30,
+   "name": "Amrita",
+   "id": 804,
+   "games": 6159,
+   "strength": 1873.4,
+   "lo": 1861.7,
+   "hi": 1885.0,
+   "rank_range": [
+    13,
+    55
+   ],
+   "p_best": 0.0,
+   "p_top10": 1.0,
+   "luck": 2.3,
+   "version": -6.2,
+   "platform_rank": 29,
+   "platform": 1871.9,
+   "platform_p1": 0.1,
+   "segments": 1
+  },
+  {
+   "rank": 31,
+   "name": "yomi",
+   "id": 147,
+   "games": 8138,
+   "strength": 1872.7,
+   "lo": 1862.6,
+   "hi": 1883.1,
+   "rank_range": [
+    15,
+    53
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.3,
+   "luck": 0.3,
+   "version": -6.2,
+   "platform_rank": 37,
+   "platform": 1869.1,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 32,
+   "name": "瀧山隆成「段位場」",
+   "id": 758,
+   "games": 10262,
+   "strength": 1872.4,
+   "lo": 1863.2,
+   "hi": 1881.3,
+   "rank_range": [
+    17,
+    52
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.1,
+   "luck": 9.4,
+   "version": -7.2,
+   "platform_rank": 18,
+   "platform": 1877.6,
+   "platform_p1": 0.0,
+   "segments": 3
+  },
+  {
+   "rank": 33,
+   "name": "Dr.Atozuke",
+   "id": 144,
+   "games": 10177,
+   "strength": 1869.7,
+   "lo": 1860.4,
+   "hi": 1879.0,
+   "rank_range": [
+    21,
+    58
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 7.2,
+   "version": -6.8,
+   "platform_rank": 28,
+   "platform": 1872.3,
+   "platform_p1": 0.0,
+   "segments": 4
+  },
+  {
+   "rank": 34,
+   "name": "new_255",
+   "id": 964,
+   "games": 2061,
+   "strength": 1869.4,
+   "lo": 1849.1,
+   "hi": 1888.2,
+   "rank_range": [
+    10,
+    77
+   ],
+   "p_best": 0.5,
+   "p_top10": 3.0,
+   "luck": -3.4,
+   "version": -4.8,
+   "platform_rank": 48,
+   "platform": 1862.2,
+   "platform_p1": 0.3,
+   "segments": 1
+  },
+  {
+   "rank": 35,
+   "name": "pxr_7M_v0",
+   "id": 799,
+   "games": 9723,
+   "strength": 1868.4,
+   "lo": 1859.1,
+   "hi": 1877.7,
+   "rank_range": [
+    23,
+    60
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 4.1,
+   "version": -7.2,
+   "platform_rank": 40,
+   "platform": 1867.4,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 36,
+   "name": "Dr.Atozuke_3",
+   "id": 146,
+   "games": 12339,
+   "strength": 1868.3,
+   "lo": 1860.1,
+   "hi": 1876.5,
+   "rank_range": [
+    25,
+    59
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 5.3,
+   "version": -6.7,
+   "platform_rank": 35,
+   "platform": 1869.3,
+   "platform_p1": 0.0,
+   "segments": 4
+  },
+  {
+   "rank": 37,
+   "name": "altair",
+   "id": 3,
+   "games": 16075,
+   "strength": 1867.6,
+   "lo": 1860.5,
+   "hi": 1874.9,
+   "rank_range": [
+    27,
+    58
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 8.0,
+   "version": -7.4,
+   "platform_rank": 32,
+   "platform": 1870.5,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 38,
+   "name": "maxwell-32M",
+   "id": 980,
+   "games": 3163,
+   "strength": 1867.5,
+   "lo": 1851.6,
+   "hi": 1882.9,
+   "rank_range": [
+    16,
+    73
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.5,
+   "luck": 19.4,
+   "version": -7.5,
+   "platform_rank": 15,
+   "platform": 1880.7,
+   "platform_p1": 1.9,
+   "segments": 1
+  },
+  {
+   "rank": 39,
+   "name": "rules0-wa116",
+   "id": 955,
+   "games": 3000,
+   "strength": 1867.1,
+   "lo": 1850.8,
+   "hi": 1883.4,
+   "rank_range": [
+    15,
+    75
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.8,
+   "luck": 3.7,
+   "version": -7.2,
+   "platform_rank": 45,
+   "platform": 1864.3,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 40,
+   "name": "rl-distill-big2",
+   "id": 906,
+   "games": 5319,
+   "strength": 1866.9,
+   "lo": 1853.9,
+   "hi": 1879.8,
+   "rank_range": [
+    20,
+    69
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.1,
+   "luck": 12.5,
+   "version": -7.6,
+   "platform_rank": 23,
+   "platform": 1873.5,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 41,
+   "name": "RIN3-B",
+   "id": 940,
+   "games": 4582,
+   "strength": 1866.4,
+   "lo": 1852.9,
+   "hi": 1879.5,
+   "rank_range": [
+    20,
+    71
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.1,
+   "luck": 13.3,
+   "version": -7.4,
+   "platform_rank": 22,
+   "platform": 1874.3,
+   "platform_p1": 0.4,
+   "segments": 1
+  },
+  {
+   "rank": 42,
+   "name": "msmj_lab_fn2",
+   "id": 994,
+   "games": 2166,
+   "strength": 1866.3,
+   "lo": 1847.9,
+   "hi": 1884.0,
+   "rank_range": [
+    14,
+    79
+   ],
+   "p_best": 0.1,
+   "p_top10": 0.9,
+   "luck": -2.4,
+   "version": -3.5,
+   "platform_rank": 49,
+   "platform": 1861.5,
+   "platform_p1": 0.2,
+   "segments": 1
+  },
+  {
+   "rank": 43,
+   "name": "はじけるv1.0",
+   "id": 719,
+   "games": 4159,
+   "strength": 1866.2,
+   "lo": 1852.5,
+   "hi": 1880.1,
+   "rank_range": [
+    19,
+    72
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.1,
+   "luck": 6.5,
+   "version": -4.9,
+   "platform_rank": 36,
+   "platform": 1869.2,
+   "platform_p1": 0.0,
+   "segments": 2
+  },
+  {
+   "rank": 44,
+   "name": "L47",
+   "id": 941,
+   "games": 4444,
+   "strength": 1866.0,
+   "lo": 1852.1,
+   "hi": 1879.5,
+   "rank_range": [
+    20,
+    72
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.1,
+   "luck": -11.0,
+   "version": -5.9,
+   "platform_rank": 64,
+   "platform": 1850.5,
+   "platform_p1": 0.0,
+   "segments": 3
+  },
+  {
+   "rank": 45,
+   "name": "instrument",
+   "id": 662,
+   "games": 12881,
+   "strength": 1865.9,
+   "lo": 1857.9,
+   "hi": 1873.9,
+   "rank_range": [
+    29,
+    63
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -0.6,
+   "version": -7.2,
+   "platform_rank": 51,
+   "platform": 1859.9,
+   "platform_p1": 0.0,
+   "segments": 3
+  },
+  {
+   "rank": 46,
+   "name": "Senriyama Girls' High School",
+   "id": 566,
+   "games": 7395,
+   "strength": 1865.4,
+   "lo": 1854.8,
+   "hi": 1875.9,
+   "rank_range": [
+    25,
+    69
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 8.1,
+   "version": -6.9,
+   "platform_rank": 39,
+   "platform": 1868.3,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 47,
+   "name": "extreme-v33",
+   "id": 673,
+   "games": 2412,
+   "strength": 1864.5,
+   "lo": 1846.5,
+   "hi": 1882.0,
+   "rank_range": [
+    17,
+    82
+   ],
+   "p_best": 0.1,
+   "p_top10": 0.5,
+   "luck": 26.0,
+   "version": -2.8,
+   "platform_rank": 11,
+   "platform": 1886.6,
+   "platform_p1": 6.2,
+   "segments": 1
+  },
+  {
+   "rank": 48,
+   "name": "哈基米Dual_V18",
+   "id": 981,
+   "games": 2417,
+   "strength": 1864.4,
+   "lo": 1845.4,
+   "hi": 1882.7,
+   "rank_range": [
+    16,
+    83
+   ],
+   "p_best": 0.1,
+   "p_top10": 0.6,
+   "luck": 6.6,
+   "version": -4.6,
+   "platform_rank": 38,
+   "platform": 1868.5,
+   "platform_p1": 0.6,
+   "segments": 2
+  },
+  {
+   "rank": 49,
+   "name": "Cynefin-1.0-유자청",
+   "id": 730,
+   "games": 3750,
+   "strength": 1864.3,
+   "lo": 1849.7,
+   "hi": 1878.8,
+   "rank_range": [
+    22,
+    76
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.1,
+   "luck": -6.1,
+   "version": -5.7,
+   "platform_rank": 57,
+   "platform": 1853.8,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 50,
+   "name": "哈基米ALLSTAR B",
+   "id": 984,
+   "games": 2242,
+   "strength": 1864.1,
+   "lo": 1844.6,
+   "hi": 1882.5,
+   "rank_range": [
+    16,
+    85
+   ],
+   "p_best": 0.1,
+   "p_top10": 0.5,
+   "luck": -4.9,
+   "version": -3.7,
+   "platform_rank": 55,
+   "platform": 1857.3,
+   "platform_p1": 0.0,
+   "segments": 2
+  },
+  {
+   "rank": 51,
+   "name": "new_4",
+   "id": 350,
+   "games": 5216,
+   "strength": 1864.0,
+   "lo": 1851.4,
+   "hi": 1876.4,
+   "rank_range": [
+    25,
+    74
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 5.0,
+   "version": -5.8,
+   "platform_rank": 46,
+   "platform": 1863.3,
+   "platform_p1": 0.0,
+   "segments": 3
+  },
+  {
+   "rank": 52,
+   "name": "ReBeL",
+   "id": 310,
+   "games": 13768,
+   "strength": 1863.6,
+   "lo": 1855.9,
+   "hi": 1871.3,
+   "rank_range": [
+    34,
+    66
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -4.4,
+   "version": -7.0,
+   "platform_rank": 58,
+   "platform": 1853.2,
+   "platform_p1": 0.0,
+   "segments": 2
+  },
+  {
+   "rank": 53,
+   "name": "Sparrow A",
+   "id": 263,
+   "games": 5873,
+   "strength": 1863.3,
+   "lo": 1851.2,
+   "hi": 1875.3,
+   "rank_range": [
+    27,
+    74
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 7.5,
+   "version": -8.8,
+   "platform_rank": 47,
+   "platform": 1862.6,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 54,
+   "name": "PPO+GAE",
+   "id": 573,
+   "games": 6229,
+   "strength": 1863.2,
+   "lo": 1851.4,
+   "hi": 1874.8,
+   "rank_range": [
+    28,
+    74
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 11.3,
+   "version": -8.4,
+   "platform_rank": 42,
+   "platform": 1867.1,
+   "platform_p1": 0.0,
+   "segments": 2
+  },
+  {
+   "rank": 55,
+   "name": "Rio Saijyo",
+   "id": 778,
+   "games": 8809,
+   "strength": 1862.1,
+   "lo": 1852.4,
+   "hi": 1871.8,
+   "rank_range": [
+    33,
+    72
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -5.7,
+   "version": -5.3,
+   "platform_rank": 63,
+   "platform": 1852.1,
+   "platform_p1": 0.0,
+   "segments": 2
+  },
+  {
+   "rank": 56,
+   "name": "nodoka-latest",
+   "id": 299,
+   "games": 8494,
+   "strength": 1862.1,
+   "lo": 1852.1,
+   "hi": 1871.9,
+   "rank_range": [
+    33,
+    73
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 1.6,
+   "version": -5.8,
+   "platform_rank": 53,
+   "platform": 1858.7,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 57,
+   "name": "はじけてる源内v1.1",
+   "id": 641,
+   "games": 6526,
+   "strength": 1862.0,
+   "lo": 1850.7,
+   "hi": 1873.1,
+   "rank_range": [
+    31,
+    75
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -5.9,
+   "version": -6.7,
+   "platform_rank": 68,
+   "platform": 1849.3,
+   "platform_p1": 0.0,
+   "segments": 2
+  },
+  {
+   "rank": 58,
+   "name": "Fisher",
+   "id": 610,
+   "games": 2965,
+   "strength": 1861.9,
+   "lo": 1844.7,
+   "hi": 1878.7,
+   "rank_range": [
+    21,
+    84
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.1,
+   "luck": -7.2,
+   "version": -5.8,
+   "platform_rank": 75,
+   "platform": 1847.0,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 59,
+   "name": "哈基米DUAL_V18-ATTACT",
+   "id": 995,
+   "games": 2075,
+   "strength": 1861.3,
+   "lo": 1840.8,
+   "hi": 1881.1,
+   "rank_range": [
+    18,
+    90
+   ],
+   "p_best": 0.1,
+   "p_top10": 0.5,
+   "luck": 2.0,
+   "version": -4.7,
+   "platform_rank": 52,
+   "platform": 1859.7,
+   "platform_p1": 0.3,
+   "segments": 1
+  },
+  {
+   "rank": 60,
+   "name": "pxr_7M_test",
+   "id": 438,
+   "games": 3819,
+   "strength": 1860.0,
+   "lo": 1845.2,
+   "hi": 1874.8,
+   "rank_range": [
+    28,
+    84
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -2.0,
+   "version": -5.1,
+   "platform_rank": 61,
+   "platform": 1852.5,
+   "platform_p1": 0.1,
+   "segments": 1
+  },
+  {
+   "rank": 61,
+   "name": "Mendel",
+   "id": 609,
+   "games": 3533,
+   "strength": 1859.7,
+   "lo": 1843.8,
+   "hi": 1875.4,
+   "rank_range": [
+    27,
+    85
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -9.5,
+   "version": -5.7,
+   "platform_rank": 79,
+   "platform": 1843.2,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 62,
+   "name": "lk8",
+   "id": 541,
+   "games": 14107,
+   "strength": 1859.6,
+   "lo": 1851.8,
+   "hi": 1867.2,
+   "rank_range": [
+    43,
+    73
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 2.9,
+   "version": -7.2,
+   "platform_rank": 56,
+   "platform": 1856.5,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 63,
+   "name": "1226_iter10",
+   "id": 996,
+   "games": 2372,
+   "strength": 1857.8,
+   "lo": 1839.2,
+   "hi": 1876.0,
+   "rank_range": [
+    26,
+    93
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.1,
+   "luck": -5.4,
+   "version": -4.4,
+   "platform_rank": 70,
+   "platform": 1848.5,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 64,
+   "name": "Yori",
+   "id": 593,
+   "games": 2428,
+   "strength": 1857.2,
+   "lo": 1838.7,
+   "hi": 1874.9,
+   "rank_range": [
+    28,
+    93
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -12.7,
+   "version": -4.7,
+   "platform_rank": 86,
+   "platform": 1837.7,
+   "platform_p1": 0.0,
+   "segments": 4
+  },
+  {
+   "rank": 65,
+   "name": "mana-v1",
+   "id": 681,
+   "games": 4198,
+   "strength": 1857.0,
+   "lo": 1842.6,
+   "hi": 1871.2,
+   "rank_range": [
+    35,
+    88
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 7.9,
+   "version": -4.7,
+   "platform_rank": 50,
+   "platform": 1860.4,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 66,
+   "name": "はじけない源内v1.1",
+   "id": 650,
+   "games": 6552,
+   "strength": 1855.8,
+   "lo": 1844.1,
+   "hi": 1867.4,
+   "rank_range": [
+    43,
+    86
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -0.6,
+   "version": -6.5,
+   "platform_rank": 71,
+   "platform": 1848.4,
+   "platform_p1": 0.0,
+   "segments": 2
+  },
+  {
+   "rank": 67,
+   "name": "mocha",
+   "id": 88,
+   "games": 2074,
+   "strength": 1855.7,
+   "lo": 1834.5,
+   "hi": 1875.9,
+   "rank_range": [
+    26,
+    100
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -11.4,
+   "version": -5.3,
+   "platform_rank": 91,
+   "platform": 1835.6,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 68,
+   "name": "nau",
+   "id": 560,
+   "games": 8038,
+   "strength": 1854.2,
+   "lo": 1843.5,
+   "hi": 1864.8,
+   "rank_range": [
+    48,
+    87
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 10.8,
+   "version": -6.9,
+   "platform_rank": 54,
+   "platform": 1858.5,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 69,
+   "name": "SmLj",
+   "id": 949,
+   "games": 3759,
+   "strength": 1854.0,
+   "lo": 1839.2,
+   "hi": 1868.9,
+   "rank_range": [
+    40,
+    93
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -11.0,
+   "version": -5.3,
+   "platform_rank": 84,
+   "platform": 1838.5,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 70,
+   "name": "sp6",
+   "id": 539,
+   "games": 14116,
+   "strength": 1853.7,
+   "lo": 1845.9,
+   "hi": 1861.3,
+   "rank_range": [
+    55,
+    83
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 1.8,
+   "version": -6.9,
+   "platform_rank": 69,
+   "platform": 1849.2,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 71,
+   "name": "Maxwell-PPO",
+   "id": 870,
+   "games": 5729,
+   "strength": 1853.5,
+   "lo": 1841.1,
+   "hi": 1865.6,
+   "rank_range": [
+    47,
+    90
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 0.9,
+   "version": -7.1,
+   "platform_rank": 72,
+   "platform": 1848.4,
+   "platform_p1": 0.0,
+   "segments": 2
+  },
+  {
+   "rank": 72,
+   "name": "喔土豆",
+   "id": 737,
+   "games": 3985,
+   "strength": 1853.1,
+   "lo": 1838.6,
+   "hi": 1867.5,
+   "rank_range": [
+    42,
+    94
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 3.4,
+   "version": -3.9,
+   "platform_rank": 62,
+   "platform": 1852.4,
+   "platform_p1": 0.0,
+   "segments": 5
+  },
+  {
+   "rank": 73,
+   "name": "Yomi-Alpha",
+   "id": 979,
+   "games": 3337,
+   "strength": 1851.5,
+   "lo": 1835.7,
+   "hi": 1867.4,
+   "rank_range": [
+    43,
+    99
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -19.7,
+   "version": -3.5,
+   "platform_rank": 100,
+   "platform": 1829.7,
+   "platform_p1": 0.0,
+   "segments": 3
+  },
+  {
+   "rank": 74,
+   "name": "RIN3",
+   "id": 381,
+   "games": 9846,
+   "strength": 1851.4,
+   "lo": 1842.0,
+   "hi": 1860.9,
+   "rank_range": [
+    56,
+    89
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 7.6,
+   "version": -6.5,
+   "platform_rank": 59,
+   "platform": 1853.2,
+   "platform_p1": 0.0,
+   "segments": 2
+  },
+  {
+   "rank": 75,
+   "name": "Sparrow B",
+   "id": 264,
+   "games": 4811,
+   "strength": 1850.4,
+   "lo": 1837.1,
+   "hi": 1863.8,
+   "rank_range": [
+    50,
+    96
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 8.8,
+   "version": -8.2,
+   "platform_rank": 65,
+   "platform": 1850.4,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 76,
+   "name": "Janri v1",
+   "id": 692,
+   "games": 13244,
+   "strength": 1849.2,
+   "lo": 1841.1,
+   "hi": 1857.3,
+   "rank_range": [
+    63,
+    90
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 6.8,
+   "version": -7.1,
+   "platform_rank": 67,
+   "platform": 1849.9,
+   "platform_p1": 0.0,
+   "segments": 2
+  },
+  {
+   "rank": 77,
+   "name": "lds4",
+   "id": 540,
+   "games": 13900,
+   "strength": 1848.7,
+   "lo": 1840.7,
+   "hi": 1856.6,
+   "rank_range": [
+    64,
+    91
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 4.7,
+   "version": -6.7,
+   "platform_rank": 74,
+   "platform": 1847.0,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 78,
+   "name": "Akeboshi",
+   "id": 760,
+   "games": 2042,
+   "strength": 1848.6,
+   "lo": 1827.0,
+   "hi": 1869.6,
+   "rank_range": [
+    38,
+    113
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -4.7,
+   "version": 7.3,
+   "platform_rank": 66,
+   "platform": 1850.3,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 79,
+   "name": "KINO",
+   "id": 592,
+   "games": 6939,
+   "strength": 1848.6,
+   "lo": 1837.3,
+   "hi": 1860.0,
+   "rank_range": [
+    58,
+    96
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 5.2,
+   "version": -6.7,
+   "platform_rank": 73,
+   "platform": 1847.7,
+   "platform_p1": 0.0,
+   "segments": 8
+  },
+  {
+   "rank": 80,
+   "name": "apex",
+   "id": 581,
+   "games": 3735,
+   "strength": 1848.2,
+   "lo": 1832.6,
+   "hi": 1864.0,
+   "rank_range": [
+    50,
+    103
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -4.7,
+   "version": -5.8,
+   "platform_rank": 90,
+   "platform": 1835.7,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 81,
+   "name": "Nocturne",
+   "id": 690,
+   "games": 5094,
+   "strength": 1848.0,
+   "lo": 1834.3,
+   "hi": 1861.6,
+   "rank_range": [
+    55,
+    101
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -11.4,
+   "version": -4.2,
+   "platform_rank": 95,
+   "platform": 1832.0,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 82,
+   "name": "羅布勒克斯大學",
+   "id": 746,
+   "games": 3855,
+   "strength": 1843.8,
+   "lo": 1828.9,
+   "hi": 1858.3,
+   "rank_range": [
+    62,
+    110
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -15.9,
+   "version": -1.5,
+   "platform_rank": 107,
+   "platform": 1826.5,
+   "platform_p1": 0.0,
+   "segments": 4
+  },
+  {
+   "rank": 83,
+   "name": "Model S",
+   "id": 857,
+   "games": 2871,
+   "strength": 1843.6,
+   "lo": 1825.9,
+   "hi": 1861.3,
+   "rank_range": [
+    56,
+    115
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 14.4,
+   "version": -5.1,
+   "platform_rank": 60,
+   "platform": 1852.8,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 84,
+   "name": "new_5",
+   "id": 1004,
+   "games": 2011,
+   "strength": 1842.6,
+   "lo": 1821.7,
+   "hi": 1862.9,
+   "rank_range": [
+    52,
+    122
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -2.2,
+   "version": -3.9,
+   "platform_rank": 87,
+   "platform": 1837.5,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 85,
+   "name": "base_v3",
+   "id": 649,
+   "games": 4610,
+   "strength": 1842.1,
+   "lo": 1827.5,
+   "hi": 1856.4,
+   "rank_range": [
+    65,
+    112
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 8.8,
+   "version": -4.3,
+   "platform_rank": 77,
+   "platform": 1846.5,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 86,
+   "name": "morningstar-m5",
+   "id": 677,
+   "games": 3007,
+   "strength": 1841.9,
+   "lo": 1824.2,
+   "hi": 1859.7,
+   "rank_range": [
+    59,
+    118
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 8.5,
+   "version": -2.9,
+   "platform_rank": 76,
+   "platform": 1846.7,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 87,
+   "name": "morningstar-p1",
+   "id": 747,
+   "games": 2158,
+   "strength": 1841.5,
+   "lo": 1821.4,
+   "hi": 1861.4,
+   "rank_range": [
+    56,
+    122
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 3.0,
+   "version": -2.7,
+   "platform_rank": 82,
+   "platform": 1840.6,
+   "platform_p1": 0.0,
+   "segments": 2
+  },
+  {
+   "rank": 88,
+   "name": "catnap_v2.0",
+   "id": 741,
+   "games": 2979,
+   "strength": 1841.5,
+   "lo": 1823.2,
+   "hi": 1859.4,
+   "rank_range": [
+    59,
+    119
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -13.7,
+   "version": -0.8,
+   "platform_rank": 105,
+   "platform": 1827.3,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 89,
+   "name": "bakkai-baihu",
+   "id": 568,
+   "games": 3055,
+   "strength": 1840.5,
+   "lo": 1823.5,
+   "hi": 1857.5,
+   "rank_range": [
+    63,
+    119
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -6.2,
+   "version": -4.6,
+   "platform_rank": 104,
+   "platform": 1828.2,
+   "platform_p1": 0.0,
+   "segments": 3
+  },
+  {
+   "rank": 90,
+   "name": "流星",
+   "id": 1005,
+   "games": 2662,
+   "strength": 1840.1,
+   "lo": 1821.8,
+   "hi": 1858.0,
+   "rank_range": [
+    62,
+    121
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 6.6,
+   "version": -4.7,
+   "platform_rank": 81,
+   "platform": 1841.4,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 91,
+   "name": "芙莉莲",
+   "id": 887,
+   "games": 2000,
+   "strength": 1839.9,
+   "lo": 1818.3,
+   "hi": 1861.6,
+   "rank_range": [
+    55,
+    126
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -5.1,
+   "version": -3.2,
+   "platform_rank": 94,
+   "platform": 1832.1,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 92,
+   "name": "八木唯",
+   "id": 696,
+   "games": 2142,
+   "strength": 1839.9,
+   "lo": 1818.9,
+   "hi": 1861.2,
+   "rank_range": [
+    56,
+    126
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -11.5,
+   "version": -3.7,
+   "platform_rank": 111,
+   "platform": 1824.5,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 93,
+   "name": "v3.1",
+   "id": 753,
+   "games": 2782,
+   "strength": 1838.9,
+   "lo": 1821.3,
+   "hi": 1856.7,
+   "rank_range": [
+    64,
+    122
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 9.3,
+   "version": -3.1,
+   "platform_rank": 78,
+   "platform": 1844.8,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 94,
+   "name": "一姬喵",
+   "id": 691,
+   "games": 7504,
+   "strength": 1838.6,
+   "lo": 1827.9,
+   "hi": 1849.5,
+   "rank_range": [
+    77,
+    112
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -4.9,
+   "version": -6.4,
+   "platform_rank": 106,
+   "platform": 1826.5,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 95,
+   "name": "morningstar-p1s",
+   "id": 768,
+   "games": 4333,
+   "strength": 1836.6,
+   "lo": 1821.8,
+   "hi": 1851.4,
+   "rank_range": [
+    74,
+    121
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -0.2,
+   "version": -3.5,
+   "platform_rank": 92,
+   "platform": 1833.3,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 96,
+   "name": "hidup V2",
+   "id": 646,
+   "games": 5589,
+   "strength": 1836.4,
+   "lo": 1823.4,
+   "hi": 1849.4,
+   "rank_range": [
+    77,
+    119
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -5.6,
+   "version": -4.0,
+   "platform_rank": 109,
+   "platform": 1825.1,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 97,
+   "name": "Maxwell-B",
+   "id": 886,
+   "games": 5098,
+   "strength": 1836.4,
+   "lo": 1823.4,
+   "hi": 1849.5,
+   "rank_range": [
+    76,
+    119
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 4.7,
+   "version": -6.0,
+   "platform_rank": 89,
+   "platform": 1835.7,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 98,
+   "name": "ポンフー",
+   "id": 910,
+   "games": 2027,
+   "strength": 1835.6,
+   "lo": 1814.8,
+   "hi": 1856.8,
+   "rank_range": [
+    64,
+    133
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -0.1,
+   "version": -3.2,
+   "platform_rank": 93,
+   "platform": 1832.6,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 99,
+   "name": "Kagami-XL-dev",
+   "id": 898,
+   "games": 5875,
+   "strength": 1835.5,
+   "lo": 1823.1,
+   "hi": 1847.9,
+   "rank_range": [
+    79,
+    120
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -6.0,
+   "version": -5.6,
+   "platform_rank": 113,
+   "platform": 1824.1,
+   "platform_p1": 0.0,
+   "segments": 2
+  },
+  {
+   "rank": 100,
+   "name": "6B-v5-R50",
+   "id": 664,
+   "games": 2999,
+   "strength": 1835.0,
+   "lo": 1816.9,
+   "hi": 1853.1,
+   "rank_range": [
+    71,
+    129
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -2.5,
+   "version": -2.4,
+   "platform_rank": 98,
+   "platform": 1829.8,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 101,
+   "name": "1217_dev",
+   "id": 864,
+   "games": 3269,
+   "strength": 1834.5,
+   "lo": 1818.2,
+   "hi": 1851.0,
+   "rank_range": [
+    74,
+    127
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 1.3,
+   "version": -4.4,
+   "platform_rank": 96,
+   "platform": 1831.6,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 102,
+   "name": "AKASHA-Apex",
+   "id": 821,
+   "games": 2428,
+   "strength": 1833.3,
+   "lo": 1814.1,
+   "hi": 1852.9,
+   "rank_range": [
+    71,
+    134
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -5.6,
+   "version": -2.3,
+   "platform_rank": 108,
+   "platform": 1826.1,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 103,
+   "name": "hidup V0",
+   "id": 516,
+   "games": 5814,
+   "strength": 1833.0,
+   "lo": 1820.3,
+   "hi": 1845.7,
+   "rank_range": [
+    83,
+    124
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 3.3,
+   "version": -6.0,
+   "platform_rank": 103,
+   "platform": 1828.7,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 104,
+   "name": "Towel v1",
+   "id": 707,
+   "games": 2592,
+   "strength": 1832.0,
+   "lo": 1813.0,
+   "hi": 1851.5,
+   "rank_range": [
+    74,
+    136
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 7.7,
+   "version": -1.7,
+   "platform_rank": 85,
+   "platform": 1837.7,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 105,
+   "name": "Michiya",
+   "id": 145,
+   "games": 11048,
+   "strength": 1831.8,
+   "lo": 1822.5,
+   "hi": 1841.0,
+   "rank_range": [
+    90,
+    121
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 0.9,
+   "version": -4.6,
+   "platform_rank": 101,
+   "platform": 1828.9,
+   "platform_p1": 0.0,
+   "segments": 5
+  },
+  {
+   "rank": 106,
+   "name": "v3",
+   "id": 500,
+   "games": 3837,
+   "strength": 1831.2,
+   "lo": 1816.4,
+   "hi": 1846.0,
+   "rank_range": [
+    83,
+    130
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -19.2,
+   "version": -5.0,
+   "platform_rank": 144,
+   "platform": 1805.5,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 107,
+   "name": "GuTs",
+   "id": 751,
+   "games": 8398,
+   "strength": 1831.1,
+   "lo": 1820.6,
+   "hi": 1841.4,
+   "rank_range": [
+    89,
+    124
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -6.2,
+   "version": -3.7,
+   "platform_rank": 119,
+   "platform": 1820.9,
+   "platform_p1": 0.0,
+   "segments": 5
+  },
+  {
+   "rank": 108,
+   "name": "miyu-v1",
+   "id": 660,
+   "games": 2498,
+   "strength": 1830.8,
+   "lo": 1811.9,
+   "hi": 1849.8,
+   "rank_range": [
+    76,
+    137
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 10.8,
+   "version": -3.4,
+   "platform_rank": 88,
+   "platform": 1836.0,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 109,
+   "name": "AKASHA-Fusion",
+   "id": 818,
+   "games": 2599,
+   "strength": 1830.4,
+   "lo": 1811.8,
+   "hi": 1849.4,
+   "rank_range": [
+    77,
+    137
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 13.3,
+   "version": -3.1,
+   "platform_rank": 83,
+   "platform": 1839.9,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 110,
+   "name": "Frend",
+   "id": 811,
+   "games": 2990,
+   "strength": 1830.3,
+   "lo": 1813.7,
+   "hi": 1847.4,
+   "rank_range": [
+    80,
+    134
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -18.2,
+   "version": -1.1,
+   "platform_rank": 132,
+   "platform": 1811.9,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 111,
+   "name": "Kagami-1.1",
+   "id": 711,
+   "games": 7888,
+   "strength": 1828.3,
+   "lo": 1817.5,
+   "hi": 1838.9,
+   "rank_range": [
+    93,
+    128
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 1.5,
+   "version": -5.0,
+   "platform_rank": 110,
+   "platform": 1824.6,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 112,
+   "name": "你真的懂牌效吗",
+   "id": 233,
+   "games": 11711,
+   "strength": 1827.9,
+   "lo": 1818.8,
+   "hi": 1836.9,
+   "rank_range": [
+    96,
+    127
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 1.7,
+   "version": -5.5,
+   "platform_rank": 117,
+   "platform": 1823.4,
+   "platform_p1": 0.0,
+   "segments": 3
+  },
+  {
+   "rank": 113,
+   "name": "Morning",
+   "id": 998,
+   "games": 2909,
+   "strength": 1827.8,
+   "lo": 1810.0,
+   "hi": 1846.0,
+   "rank_range": [
+    83,
+    140
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -9.6,
+   "version": -2.6,
+   "platform_rank": 125,
+   "platform": 1817.5,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 114,
+   "name": "hidup V1",
+   "id": 626,
+   "games": 5668,
+   "strength": 1827.0,
+   "lo": 1814.2,
+   "hi": 1839.8,
+   "rank_range": [
+    91,
+    134
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 3.1,
+   "version": -4.9,
+   "platform_rank": 116,
+   "platform": 1823.6,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 115,
+   "name": "catnap_v1.0",
+   "id": 698,
+   "games": 2121,
+   "strength": 1826.7,
+   "lo": 1807.1,
+   "hi": 1847.0,
+   "rank_range": [
+    81,
+    144
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -6.1,
+   "version": -0.7,
+   "platform_rank": 120,
+   "platform": 1819.6,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 116,
+   "name": "AKASHA-Shield",
+   "id": 819,
+   "games": 2562,
+   "strength": 1826.2,
+   "lo": 1807.8,
+   "hi": 1844.3,
+   "rank_range": [
+    85,
+    143
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -5.2,
+   "version": 1.3,
+   "platform_rank": 112,
+   "platform": 1824.2,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 117,
+   "name": "g4_v4-R12",
+   "id": 733,
+   "games": 3378,
+   "strength": 1826.2,
+   "lo": 1809.7,
+   "hi": 1842.7,
+   "rank_range": [
+    87,
+    141
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 4.8,
+   "version": -1.7,
+   "platform_rank": 99,
+   "platform": 1829.8,
+   "platform_p1": 0.0,
+   "segments": 3
+  },
+  {
+   "rank": 118,
+   "name": "AKASHA-ZC211",
+   "id": 816,
+   "games": 2585,
+   "strength": 1824.7,
+   "lo": 1805.7,
+   "hi": 1843.5,
+   "rank_range": [
+    86,
+    146
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 8.8,
+   "version": -2.1,
+   "platform_rank": 97,
+   "platform": 1831.4,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 119,
+   "name": "AKASHA-54B",
+   "id": 817,
+   "games": 2532,
+   "strength": 1823.9,
+   "lo": 1805.5,
+   "hi": 1842.8,
+   "rank_range": [
+    87,
+    146
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -6.4,
+   "version": -0.4,
+   "platform_rank": 123,
+   "platform": 1817.8,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 120,
+   "name": "reineryouV1",
+   "id": 715,
+   "games": 3711,
+   "strength": 1823.5,
+   "lo": 1807.6,
+   "hi": 1839.2,
+   "rank_range": [
+    93,
+    144
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -9.6,
+   "version": -0.1,
+   "platform_rank": 131,
+   "platform": 1813.4,
+   "platform_p1": 0.0,
+   "segments": 2
+  },
+  {
+   "rank": 121,
+   "name": "faye-dev",
+   "id": 810,
+   "games": 4079,
+   "strength": 1822.6,
+   "lo": 1807.8,
+   "hi": 1837.3,
+   "rank_range": [
+    95,
+    143
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 1.2,
+   "version": -4.9,
+   "platform_rank": 121,
+   "platform": 1819.3,
+   "platform_p1": 0.0,
+   "segments": 3
+  },
+  {
+   "rank": 122,
+   "name": "Pajamas",
+   "id": 689,
+   "games": 3171,
+   "strength": 1821.9,
+   "lo": 1805.3,
+   "hi": 1839.1,
+   "rank_range": [
+    93,
+    146
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 23.2,
+   "version": -2.6,
+   "platform_rank": 80,
+   "platform": 1842.2,
+   "platform_p1": 0.0,
+   "segments": 3
+  },
+  {
+   "rank": 123,
+   "name": "g4_v4-R12-2k",
+   "id": 666,
+   "games": 6203,
+   "strength": 1821.1,
+   "lo": 1808.6,
+   "hi": 1833.9,
+   "rank_range": [
+    101,
+    143
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 6.5,
+   "version": -2.9,
+   "platform_rank": 115,
+   "platform": 1823.8,
+   "platform_p1": 0.0,
+   "segments": 2
+  },
+  {
+   "rank": 124,
+   "name": "A51",
+   "id": 795,
+   "games": 2350,
+   "strength": 1820.6,
+   "lo": 1801.7,
+   "hi": 1839.9,
+   "rank_range": [
+    92,
+    150
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 9.1,
+   "version": -2.0,
+   "platform_rank": 102,
+   "platform": 1828.9,
+   "platform_p1": 0.0,
+   "segments": 3
+  },
+  {
+   "rank": 125,
+   "name": "Archer",
+   "id": 829,
+   "games": 2455,
+   "strength": 1820.0,
+   "lo": 1800.5,
+   "hi": 1839.7,
+   "rank_range": [
+    92,
+    152
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 4.3,
+   "version": -1.0,
+   "platform_rank": 114,
+   "platform": 1823.9,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 126,
+   "name": "太田竜",
+   "id": 720,
+   "games": 6742,
+   "strength": 1819.3,
+   "lo": 1807.6,
+   "hi": 1831.1,
+   "rank_range": [
+    106,
+    143
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 6.3,
+   "version": -3.4,
+   "platform_rank": 118,
+   "platform": 1821.9,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 127,
+   "name": "Gody9_v0",
+   "id": 655,
+   "games": 2674,
+   "strength": 1819.0,
+   "lo": 1800.5,
+   "hi": 1837.6,
+   "rank_range": [
+    95,
+    151
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -3.5,
+   "version": -2.6,
+   "platform_rank": 133,
+   "platform": 1811.2,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 128,
+   "name": "Kagami-v1",
+   "id": 792,
+   "games": 8048,
+   "strength": 1818.9,
+   "lo": 1808.2,
+   "hi": 1829.4,
+   "rank_range": [
+    109,
+    143
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 1.3,
+   "version": -3.8,
+   "platform_rank": 128,
+   "platform": 1815.8,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 129,
+   "name": "瀧山隆成「友人場」",
+   "id": 796,
+   "games": 8740,
+   "strength": 1818.1,
+   "lo": 1807.4,
+   "hi": 1828.6,
+   "rank_range": [
+    110,
+    144
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -2.9,
+   "version": -3.7,
+   "platform_rank": 135,
+   "platform": 1810.6,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 130,
+   "name": "yusu-rank",
+   "id": 320,
+   "games": 6821,
+   "strength": 1818.0,
+   "lo": 1806.6,
+   "hi": 1829.4,
+   "rank_range": [
+    109,
+    145
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 3.6,
+   "version": -4.7,
+   "platform_rank": 129,
+   "platform": 1815.6,
+   "platform_p1": 0.0,
+   "segments": 4
+  },
+  {
+   "rank": 131,
+   "name": "Kagami-no",
+   "id": 793,
+   "games": 8452,
+   "strength": 1817.4,
+   "lo": 1807.0,
+   "hi": 1827.9,
+   "rank_range": [
+    111,
+    144
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -7.1,
+   "version": -3.1,
+   "platform_rank": 143,
+   "platform": 1806.5,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 132,
+   "name": "MA",
+   "id": 835,
+   "games": 6390,
+   "strength": 1815.9,
+   "lo": 1803.6,
+   "hi": 1827.8,
+   "rank_range": [
+    111,
+    148
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 6.9,
+   "version": -4.7,
+   "platform_rank": 124,
+   "platform": 1817.8,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 133,
+   "name": "Polaris-2.3-base",
+   "id": 875,
+   "games": 4916,
+   "strength": 1815.0,
+   "lo": 1801.5,
+   "hi": 1828.6,
+   "rank_range": [
+    110,
+    151
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -1.3,
+   "version": -5.2,
+   "platform_rank": 140,
+   "platform": 1808.0,
+   "platform_p1": 0.0,
+   "segments": 2
+  },
+  {
+   "rank": 134,
+   "name": "Flare-4Players",
+   "id": 590,
+   "games": 2820,
+   "strength": 1814.7,
+   "lo": 1797.2,
+   "hi": 1832.4,
+   "rank_range": [
+    103,
+    155
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 6.3,
+   "version": -3.1,
+   "platform_rank": 127,
+   "platform": 1815.8,
+   "platform_p1": 0.0,
+   "segments": 2
+  },
+  {
+   "rank": 135,
+   "name": "ポンフーブレンド",
+   "id": 924,
+   "games": 2100,
+   "strength": 1812.8,
+   "lo": 1792.5,
+   "hi": 1833.2,
+   "rank_range": [
+    103,
+    160
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -0.5,
+   "version": 0.1,
+   "platform_rank": 130,
+   "platform": 1814.2,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 136,
+   "name": "test",
+   "id": 241,
+   "games": 3692,
+   "strength": 1812.6,
+   "lo": 1796.4,
+   "hi": 1829.0,
+   "rank_range": [
+    110,
+    156
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 9.9,
+   "version": -3.5,
+   "platform_rank": 126,
+   "platform": 1816.7,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 137,
+   "name": "ねじまき鳥-v1.3",
+   "id": 408,
+   "games": 13705,
+   "strength": 1812.5,
+   "lo": 1804.5,
+   "hi": 1820.5,
+   "rank_range": [
+    123,
+    148
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -1.3,
+   "version": -4.0,
+   "platform_rank": 145,
+   "platform": 1805.2,
+   "platform_p1": 0.0,
+   "segments": 4
+  },
+  {
+   "rank": 138,
+   "name": "猫猫头冲鸭",
+   "id": 748,
+   "games": 8789,
+   "strength": 1812.4,
+   "lo": 1802.3,
+   "hi": 1822.4,
+   "rank_range": [
+    120,
+    150
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 1.4,
+   "version": -4.1,
+   "platform_rank": 138,
+   "platform": 1808.5,
+   "platform_p1": 0.0,
+   "segments": 2
+  },
+  {
+   "rank": 139,
+   "name": "みーにょ6段",
+   "id": 203,
+   "games": 11033,
+   "strength": 1811.9,
+   "lo": 1802.7,
+   "hi": 1821.0,
+   "rank_range": [
+    122,
+    149
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 5.0,
+   "version": -5.0,
+   "platform_rank": 136,
+   "platform": 1810.0,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 140,
+   "name": "ねじまき鳥-v2.0",
+   "id": 407,
+   "games": 13607,
+   "strength": 1811.3,
+   "lo": 1803.0,
+   "hi": 1819.7,
+   "rank_range": [
+    124,
+    149
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 0.9,
+   "version": -3.2,
+   "platform_rank": 141,
+   "platform": 1807.0,
+   "platform_p1": 0.0,
+   "segments": 4
+  },
+  {
+   "rank": 141,
+   "name": "Y_erika",
+   "id": 530,
+   "games": 6696,
+   "strength": 1809.6,
+   "lo": 1797.8,
+   "hi": 1821.3,
+   "rank_range": [
+    122,
+    154
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -3.3,
+   "version": -2.9,
+   "platform_rank": 148,
+   "platform": 1801.3,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 142,
+   "name": "Polaris-2.2",
+   "id": 784,
+   "games": 7111,
+   "strength": 1809.4,
+   "lo": 1798.2,
+   "hi": 1820.5,
+   "rank_range": [
+    124,
+    154
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 0.0,
+   "version": -4.2,
+   "platform_rank": 146,
+   "platform": 1804.1,
+   "platform_p1": 0.0,
+   "segments": 2
+  },
+  {
+   "rank": 143,
+   "name": "Archer2",
+   "id": 844,
+   "games": 2235,
+   "strength": 1809.3,
+   "lo": 1789.4,
+   "hi": 1829.4,
+   "rank_range": [
+    109,
+    162
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -10.9,
+   "version": -0.1,
+   "platform_rank": 149,
+   "platform": 1801.0,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 144,
+   "name": "msmj_v1",
+   "id": 708,
+   "games": 3142,
+   "strength": 1808.9,
+   "lo": 1792.3,
+   "hi": 1825.9,
+   "rank_range": [
+    115,
+    160
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 0.0,
+   "version": 2.0,
+   "platform_rank": 134,
+   "platform": 1810.7,
+   "platform_p1": 0.0,
+   "segments": 2
+  },
+  {
+   "rank": 145,
+   "name": "黒田寛一",
+   "id": 712,
+   "games": 7135,
+   "strength": 1808.3,
+   "lo": 1796.9,
+   "hi": 1819.7,
+   "rank_range": [
+    124,
+    156
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 3.5,
+   "version": -1.7,
+   "platform_rank": 137,
+   "platform": 1809.5,
+   "platform_p1": 0.0,
+   "segments": 2
+  },
+  {
+   "rank": 146,
+   "name": "chocobanana",
+   "id": 921,
+   "games": 5027,
+   "strength": 1806.7,
+   "lo": 1793.5,
+   "hi": 1819.7,
+   "rank_range": [
+    125,
+    159
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -6.2,
+   "version": -3.6,
+   "platform_rank": 153,
+   "platform": 1796.3,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 147,
+   "name": "yusu-score",
+   "id": 884,
+   "games": 3618,
+   "strength": 1804.4,
+   "lo": 1788.5,
+   "hi": 1820.4,
+   "rank_range": [
+    124,
+    163
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -2.7,
+   "version": -3.3,
+   "platform_rank": 150,
+   "platform": 1799.0,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 148,
+   "name": "akochan",
+   "id": 578,
+   "games": 3432,
+   "strength": 1804.0,
+   "lo": 1788.1,
+   "hi": 1819.5,
+   "rank_range": [
+    125,
+    163
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 10.5,
+   "version": -4.9,
+   "platform_rank": 142,
+   "platform": 1806.5,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 149,
+   "name": "Veritas_v2.3p_soup",
+   "id": 958,
+   "games": 2696,
+   "strength": 1803.1,
+   "lo": 1784.8,
+   "hi": 1821.1,
+   "rank_range": [
+    123,
+    166
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 4.3,
+   "version": -1.1,
+   "platform_rank": 139,
+   "platform": 1808.5,
+   "platform_p1": 0.0,
+   "segments": 2
+  },
+  {
+   "rank": 150,
+   "name": "大猪咪",
+   "id": 738,
+   "games": 4023,
+   "strength": 1802.6,
+   "lo": 1787.3,
+   "hi": 1818.2,
+   "rank_range": [
+    127,
+    164
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -7.4,
+   "version": 0.1,
+   "platform_rank": 155,
+   "platform": 1794.3,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 151,
+   "name": "Y_erika#2",
+   "id": 534,
+   "games": 5517,
+   "strength": 1801.9,
+   "lo": 1789.1,
+   "hi": 1814.7,
+   "rank_range": [
+    132,
+    163
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -0.9,
+   "version": -3.5,
+   "platform_rank": 154,
+   "platform": 1794.7,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 152,
+   "name": "Vesper",
+   "id": 729,
+   "games": 8870,
+   "strength": 1800.0,
+   "lo": 1789.8,
+   "hi": 1810.4,
+   "rank_range": [
+    139,
+    162
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -8.0,
+   "version": -3.1,
+   "platform_rank": 163,
+   "platform": 1787.2,
+   "platform_p1": 0.0,
+   "segments": 4
+  },
+  {
+   "rank": 153,
+   "name": "AKASHA-Origin",
+   "id": 822,
+   "games": 2587,
+   "strength": 1797.8,
+   "lo": 1779.9,
+   "hi": 1815.5,
+   "rank_range": [
+    132,
+    169
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -2.6,
+   "version": 0.4,
+   "platform_rank": 152,
+   "platform": 1797.1,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 154,
+   "name": "MELIOR",
+   "id": 794,
+   "games": 5788,
+   "strength": 1797.3,
+   "lo": 1785.1,
+   "hi": 1809.5,
+   "rank_range": [
+    141,
+    166
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 4.2,
+   "version": -1.8,
+   "platform_rank": 151,
+   "platform": 1798.3,
+   "platform_p1": 0.0,
+   "segments": 8
+  },
+  {
+   "rank": 155,
+   "name": "anfboe",
+   "id": 734,
+   "games": 8908,
+   "strength": 1796.7,
+   "lo": 1786.7,
+   "hi": 1806.7,
+   "rank_range": [
+    144,
+    165
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -4.3,
+   "version": -2.5,
+   "platform_rank": 161,
+   "platform": 1788.9,
+   "platform_p1": 0.0,
+   "segments": 3
+  },
+  {
+   "rank": 156,
+   "name": "NEVIN",
+   "id": 982,
+   "games": 2174,
+   "strength": 1796.1,
+   "lo": 1774.7,
+   "hi": 1816.8,
+   "rank_range": [
+    130,
+    171
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 15.9,
+   "version": 1.8,
+   "platform_rank": 122,
+   "platform": 1818.0,
+   "platform_p1": 0.0,
+   "segments": 3
+  },
+  {
+   "rank": 157,
+   "name": "matsuda-T0",
+   "id": 838,
+   "games": 8197,
+   "strength": 1794.7,
+   "lo": 1784.1,
+   "hi": 1805.3,
+   "rank_range": [
+    146,
+    167
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 1.7,
+   "version": -3.7,
+   "platform_rank": 158,
+   "platform": 1791.3,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 158,
+   "name": "じさーく v10",
+   "id": 1010,
+   "games": 2390,
+   "strength": 1794.4,
+   "lo": 1774.3,
+   "hi": 1814.3,
+   "rank_range": [
+    133,
+    172
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -3.0,
+   "version": -0.0,
+   "platform_rank": 156,
+   "platform": 1794.3,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 159,
+   "name": "V4.3-b4",
+   "id": 640,
+   "games": 12791,
+   "strength": 1794.3,
+   "lo": 1785.5,
+   "hi": 1802.9,
+   "rank_range": [
+    148,
+    166
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -3.6,
+   "version": -3.1,
+   "platform_rank": 164,
+   "platform": 1785.1,
+   "platform_p1": 0.0,
+   "segments": 2
+  },
+  {
+   "rank": 160,
+   "name": "MC",
+   "id": 837,
+   "games": 6555,
+   "strength": 1793.4,
+   "lo": 1781.1,
+   "hi": 1805.7,
+   "rank_range": [
+    146,
+    168
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 1.3,
+   "version": -2.7,
+   "platform_rank": 159,
+   "platform": 1791.0,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 161,
+   "name": "Veritas_v2o",
+   "id": 956,
+   "games": 2688,
+   "strength": 1793.1,
+   "lo": 1775.1,
+   "hi": 1811.4,
+   "rank_range": [
+    138,
+    171
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 5.4,
+   "version": 0.3,
+   "platform_rank": 147,
+   "platform": 1801.4,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 162,
+   "name": "超猪咪",
+   "id": 897,
+   "games": 4334,
+   "strength": 1792.9,
+   "lo": 1778.0,
+   "hi": 1808.0,
+   "rank_range": [
+    143,
+    170
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -4.1,
+   "version": -1.5,
+   "platform_rank": 162,
+   "platform": 1787.3,
+   "platform_p1": 0.0,
+   "segments": 5
+  },
+  {
+   "rank": 163,
+   "name": "BH",
+   "id": 765,
+   "games": 6131,
+   "strength": 1790.8,
+   "lo": 1778.3,
+   "hi": 1803.0,
+   "rank_range": [
+    149,
+    170
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 0.1,
+   "version": -0.5,
+   "platform_rank": 160,
+   "platform": 1790.9,
+   "platform_p1": 0.0,
+   "segments": 2
+  },
+  {
+   "rank": 164,
+   "name": "AOSHU",
+   "id": 779,
+   "games": 5703,
+   "strength": 1790.2,
+   "lo": 1777.0,
+   "hi": 1803.2,
+   "rank_range": [
+    148,
+    171
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -3.4,
+   "version": -0.6,
+   "platform_rank": 165,
+   "platform": 1784.5,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 165,
+   "name": "Scores008",
+   "id": 961,
+   "games": 2873,
+   "strength": 1787.3,
+   "lo": 1769.2,
+   "hi": 1805.5,
+   "rank_range": [
+    146,
+    174
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 6.5,
+   "version": -0.8,
+   "platform_rank": 157,
+   "platform": 1793.9,
+   "platform_p1": 0.0,
+   "segments": 2
+  },
+  {
+   "rank": 166,
+   "name": "革命的共産主義者同盟",
+   "id": 721,
+   "games": 6434,
+   "strength": 1783.1,
+   "lo": 1770.3,
+   "hi": 1796.1,
+   "rank_range": [
+    156,
+    174
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -8.0,
+   "version": 0.3,
+   "platform_rank": 172,
+   "platform": 1773.4,
+   "platform_p1": 0.0,
+   "segments": 2
+  },
+  {
+   "rank": 167,
+   "name": "CLANNAD",
+   "id": 770,
+   "games": 6834,
+   "strength": 1783.1,
+   "lo": 1771.7,
+   "hi": 1794.4,
+   "rank_range": [
+    158,
+    174
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -4.3,
+   "version": 3.0,
+   "platform_rank": 166,
+   "platform": 1781.4,
+   "platform_p1": 0.0,
+   "segments": 5
+  },
+  {
+   "rank": 168,
+   "name": "SuhouEP11b",
+   "id": 606,
+   "games": 5079,
+   "strength": 1782.1,
+   "lo": 1768.6,
+   "hi": 1795.6,
+   "rank_range": [
+    156,
+    175
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 4.4,
+   "version": -2.4,
+   "platform_rank": 167,
+   "platform": 1781.1,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 169,
+   "name": "m1218",
+   "id": 892,
+   "games": 2241,
+   "strength": 1780.1,
+   "lo": 1759.2,
+   "hi": 1800.9,
+   "rank_range": [
+    151,
+    178
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -6.3,
+   "version": -0.7,
+   "platform_rank": 170,
+   "platform": 1774.7,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 170,
+   "name": "SuhouEP11",
+   "id": 604,
+   "games": 5072,
+   "strength": 1776.7,
+   "lo": 1762.9,
+   "hi": 1790.4,
+   "rank_range": [
+    162,
+    177
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 2.0,
+   "version": -1.7,
+   "platform_rank": 171,
+   "platform": 1773.8,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 171,
+   "name": "淡い",
+   "id": 752,
+   "games": 8574,
+   "strength": 1776.3,
+   "lo": 1765.6,
+   "hi": 1786.7,
+   "rank_range": [
+    164,
+    176
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 0.6,
+   "version": -2.0,
+   "platform_rank": 173,
+   "platform": 1772.9,
+   "platform_p1": 0.0,
+   "segments": 3
+  },
+  {
+   "rank": 172,
+   "name": "Abyss",
+   "id": 912,
+   "games": 2000,
+   "strength": 1772.5,
+   "lo": 1750.4,
+   "hi": 1793.9,
+   "rank_range": [
+    159,
+    180
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -14.4,
+   "version": 7.1,
+   "platform_rank": 174,
+   "platform": 1771.6,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 173,
+   "name": "ANI003",
+   "id": 983,
+   "games": 2000,
+   "strength": 1772.2,
+   "lo": 1750.0,
+   "hi": 1793.5,
+   "rank_range": [
+    159,
+    180
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -2.5,
+   "version": 4.2,
+   "platform_rank": 168,
+   "platform": 1780.6,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 174,
+   "name": "test1209",
+   "id": 745,
+   "games": 3165,
+   "strength": 1770.5,
+   "lo": 1752.9,
+   "hi": 1788.1,
+   "rank_range": [
+    163,
+    180
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -8.6,
+   "version": 6.2,
+   "platform_rank": 176,
+   "platform": 1766.8,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 175,
+   "name": "SuhouEP11c",
+   "id": 607,
+   "games": 5068,
+   "strength": 1770.2,
+   "lo": 1756.8,
+   "hi": 1783.6,
+   "rank_range": [
+    166,
+    179
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 2.6,
+   "version": -0.1,
+   "platform_rank": 175,
+   "platform": 1770.0,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 176,
+   "name": "№",
+   "id": 769,
+   "games": 2400,
+   "strength": 1768.7,
+   "lo": 1748.5,
+   "hi": 1788.6,
+   "rank_range": [
+    163,
+    181
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 3.0,
+   "version": 5.4,
+   "platform_rank": 169,
+   "platform": 1778.8,
+   "platform_p1": 0.0,
+   "segments": 2
+  },
+  {
+   "rank": 177,
+   "name": "mira-b",
+   "id": 2,
+   "games": 16453,
+   "strength": 1765.9,
+   "lo": 1758.3,
+   "hi": 1773.4,
+   "rank_range": [
+    172,
+    179
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 0.7,
+   "version": -2.2,
+   "platform_rank": 177,
+   "platform": 1760.7,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 178,
+   "name": "SuhouEP11d",
+   "id": 608,
+   "games": 5075,
+   "strength": 1765.4,
+   "lo": 1751.9,
+   "hi": 1778.8,
+   "rank_range": [
+    170,
+    180
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -2.5,
+   "version": 0.3,
+   "platform_rank": 178,
+   "platform": 1760.4,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 179,
+   "name": "mira-a",
+   "id": 1,
+   "games": 16777,
+   "strength": 1752.9,
+   "lo": 1745.3,
+   "hi": 1760.4,
+   "rank_range": [
+    177,
+    182
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -0.8,
+   "version": -0.9,
+   "platform_rank": 181,
+   "platform": 1747.7,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 180,
+   "name": "PN",
+   "id": 916,
+   "games": 6240,
+   "strength": 1749.0,
+   "lo": 1736.4,
+   "hi": 1761.5,
+   "rank_range": [
+    177,
+    184
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 1.5,
+   "version": -0.1,
+   "platform_rank": 179,
+   "platform": 1751.4,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 181,
+   "name": "Expert001",
+   "id": 959,
+   "games": 2000,
+   "strength": 1747.5,
+   "lo": 1724.5,
+   "hi": 1770.2,
+   "rank_range": [
+    174,
+    185
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -18.1,
+   "version": 6.4,
+   "platform_rank": 182,
+   "platform": 1745.9,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 182,
+   "name": "Balanced001",
+   "id": 960,
+   "games": 2000,
+   "strength": 1745.3,
+   "lo": 1721.2,
+   "hi": 1768.7,
+   "rank_range": [
+    175,
+    185
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -20.1,
+   "version": 8.2,
+   "platform_rank": 184,
+   "platform": 1744.3,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 183,
+   "name": "viberule_4p",
+   "id": 826,
+   "games": 8183,
+   "strength": 1742.8,
+   "lo": 1731.8,
+   "hi": 1753.3,
+   "rank_range": [
+    180,
+    185
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 0.5,
+   "version": 1.0,
+   "platform_rank": 183,
+   "platform": 1744.5,
+   "platform_p1": 0.0,
+   "segments": 3
+  },
+  {
+   "rank": 184,
+   "name": "JANGULARITY_il",
+   "id": 945,
+   "games": 4703,
+   "strength": 1739.9,
+   "lo": 1725.8,
+   "hi": 1754.3,
+   "rank_range": [
+    179,
+    185
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -9.3,
+   "version": 1.0,
+   "platform_rank": 185,
+   "platform": 1734.5,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 185,
+   "name": "Metsuke",
+   "id": 724,
+   "games": 4238,
+   "strength": 1737.3,
+   "lo": 1721.4,
+   "hi": 1752.8,
+   "rank_range": [
+    180,
+    186
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 6.0,
+   "version": 4.1,
+   "platform_rank": 180,
+   "platform": 1750.5,
+   "platform_p1": 0.0,
+   "segments": 5
+  },
+  {
+   "rank": 186,
+   "name": "Gody9_v1",
+   "id": 652,
+   "games": 2685,
+   "strength": 1712.9,
+   "lo": 1691.7,
+   "hi": 1734.5,
+   "rank_range": [
+    185,
+    190
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 7.1,
+   "version": 2.4,
+   "platform_rank": 187,
+   "platform": 1725.6,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 187,
+   "name": "局面解説機",
+   "id": 559,
+   "games": 10176,
+   "strength": 1712.5,
+   "lo": 1703.1,
+   "hi": 1722.0,
+   "rank_range": [
+    186,
+    188
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -4.9,
+   "version": 3.4,
+   "platform_rank": 189,
+   "platform": 1708.5,
+   "platform_p1": 0.0,
+   "segments": 4
+  },
+  {
+   "rank": 188,
+   "name": "rsolo",
+   "id": 930,
+   "games": 2289,
+   "strength": 1698.7,
+   "lo": 1678.1,
+   "hi": 1720.0,
+   "rank_range": [
+    186,
+    193
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 3.0,
+   "version": 12.6,
+   "platform_rank": 186,
+   "platform": 1727.1,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 189,
+   "name": "じさーく v9",
+   "id": 974,
+   "games": 4004,
+   "strength": 1694.1,
+   "lo": 1677.9,
+   "hi": 1710.5,
+   "rank_range": [
+    187,
+    193
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 1.6,
+   "version": 5.4,
+   "platform_rank": 188,
+   "platform": 1710.5,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 190,
+   "name": "mah-v5",
+   "id": 431,
+   "games": 3875,
+   "strength": 1693.5,
+   "lo": 1678.1,
+   "hi": 1708.9,
+   "rank_range": [
+    187,
+    193
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -4.5,
+   "version": 1.6,
+   "platform_rank": 192,
+   "platform": 1691.2,
+   "platform_p1": 0.0,
+   "segments": 5
+  },
+  {
+   "rank": 191,
+   "name": "HakuSolver-v8",
+   "id": 836,
+   "games": 7501,
+   "strength": 1692.6,
+   "lo": 1681.8,
+   "hi": 1703.8,
+   "rank_range": [
+    188,
+    193
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 3.0,
+   "version": 6.2,
+   "platform_rank": 190,
+   "platform": 1703.3,
+   "platform_p1": 0.0,
+   "segments": 3
+  },
+  {
+   "rank": 192,
+   "name": "SL7",
+   "id": 556,
+   "games": 2260,
+   "strength": 1692.3,
+   "lo": 1670.2,
+   "hi": 1714.8,
+   "rank_range": [
+    187,
+    193
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -13.8,
+   "version": 12.4,
+   "platform_rank": 191,
+   "platform": 1696.0,
+   "platform_p1": 0.0,
+   "segments": 2
+  },
+  {
+   "rank": 193,
+   "name": "SL8",
+   "id": 409,
+   "games": 2291,
+   "strength": 1674.5,
+   "lo": 1652.6,
+   "hi": 1696.4,
+   "rank_range": [
+    190,
+    196
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -10.9,
+   "version": 15.5,
+   "platform_rank": 193,
+   "platform": 1683.3,
+   "platform_p1": 0.0,
+   "segments": 2
+  },
+  {
+   "rank": 194,
+   "name": "電脳麻将",
+   "id": 332,
+   "games": 2972,
+   "strength": 1663.6,
+   "lo": 1645.5,
+   "hi": 1681.9,
+   "rank_range": [
+    192,
+    198
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -1.1,
+   "version": 10.3,
+   "platform_rank": 194,
+   "platform": 1676.4,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 195,
+   "name": "TransHemi-Dev",
+   "id": 484,
+   "games": 10891,
+   "strength": 1652.7,
+   "lo": 1642.5,
+   "hi": 1662.9,
+   "rank_range": [
+    194,
+    198
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -1.7,
+   "version": 13.5,
+   "platform_rank": 197,
+   "platform": 1658.7,
+   "platform_p1": 0.0,
+   "segments": 4
+  },
+  {
+   "rank": 196,
+   "name": "ny's bot",
+   "id": 303,
+   "games": 4106,
+   "strength": 1652.0,
+   "lo": 1636.5,
+   "hi": 1667.5,
+   "rank_range": [
+    194,
+    199
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -1.2,
+   "version": 7.6,
+   "platform_rank": 196,
+   "platform": 1668.3,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 197,
+   "name": "Paper-15",
+   "id": 997,
+   "games": 3355,
+   "strength": 1649.4,
+   "lo": 1631.6,
+   "hi": 1667.2,
+   "rank_range": [
+    194,
+    199
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": 3.4,
+   "version": 5.3,
+   "platform_rank": 195,
+   "platform": 1672.3,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 198,
+   "name": "HakuZero-v6",
+   "id": 700,
+   "games": 13919,
+   "strength": 1645.8,
+   "lo": 1637.5,
+   "hi": 1654.2,
+   "rank_range": [
+    195,
+    199
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -6.4,
+   "version": 14.7,
+   "platform_rank": 198,
+   "platform": 1651.8,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 199,
+   "name": "Joint7",
+   "id": 1007,
+   "games": 2050,
+   "strength": 1637.5,
+   "lo": 1613.0,
+   "hi": 1661.3,
+   "rank_range": [
+    195,
+    201
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -23.2,
+   "version": 5.0,
+   "platform_rank": 199,
+   "platform": 1639.4,
+   "platform_p1": 0.0,
+   "segments": 4
+  },
+  {
+   "rank": 200,
+   "name": "blue1_Asagi_strategy",
+   "id": 699,
+   "games": 2303,
+   "strength": 1626.3,
+   "lo": 1605.6,
+   "hi": 1646.8,
+   "rank_range": [
+    198,
+    202
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -17.8,
+   "version": 24.5,
+   "platform_rank": 200,
+   "platform": 1639.2,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 201,
+   "name": "JANGULARITY_v2t_003",
+   "id": 919,
+   "games": 5882,
+   "strength": 1618.9,
+   "lo": 1605.9,
+   "hi": 1632.2,
+   "rank_range": [
+    199,
+    202
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -7.9,
+   "version": 10.6,
+   "platform_rank": 202,
+   "platform": 1626.3,
+   "platform_p1": 0.0,
+   "segments": 2
+  },
+  {
+   "rank": 202,
+   "name": "Byakko",
+   "id": 866,
+   "games": 2034,
+   "strength": 1610.5,
+   "lo": 1587.4,
+   "hi": 1633.8,
+   "rank_range": [
+    199,
+    203
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -13.6,
+   "version": 16.0,
+   "platform_rank": 201,
+   "platform": 1628.0,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 203,
+   "name": "JANGULARITY_V2S",
+   "id": 929,
+   "games": 5382,
+   "strength": 1589.7,
+   "lo": 1575.9,
+   "hi": 1603.6,
+   "rank_range": [
+    202,
+    203
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -0.1,
+   "version": 12.1,
+   "platform_rank": 203,
+   "platform": 1609.5,
+   "platform_p1": 0.0,
+   "segments": 3
+  },
+  {
+   "rank": 204,
+   "name": "MapleNet-v1-tree",
+   "id": 1032,
+   "games": 2126,
+   "strength": 1558.9,
+   "lo": 1536.8,
+   "hi": 1581.4,
+   "rank_range": [
+    204,
+    204
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -8.3,
+   "version": 9.8,
+   "platform_rank": 204,
+   "platform": 1583.3,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 205,
+   "name": "habakan",
+   "id": 391,
+   "games": 19706,
+   "strength": 1463.3,
+   "lo": 1455.3,
+   "hi": 1471.3,
+   "rank_range": [
+    205,
+    206
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -6.9,
+   "version": 38.8,
+   "platform_rank": 205,
+   "platform": 1492.9,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 206,
+   "name": "EfficiencyBot",
+   "id": 947,
+   "games": 3436,
+   "strength": 1442.5,
+   "lo": 1423.9,
+   "hi": 1461.0,
+   "rank_range": [
+    206,
+    209
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -2.3,
+   "version": 24.6,
+   "platform_rank": 206,
+   "platform": 1475.4,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 207,
+   "name": "TransHemi-Zero",
+   "id": 966,
+   "games": 3350,
+   "strength": 1441.3,
+   "lo": 1422.7,
+   "hi": 1460.4,
+   "rank_range": [
+    206,
+    209
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -3.7,
+   "version": 22.8,
+   "platform_rank": 207,
+   "platform": 1473.4,
+   "platform_p1": 0.0,
+   "segments": 2
+  },
+  {
+   "rank": 208,
+   "name": "JANGULARITY-v0",
+   "id": 902,
+   "games": 4949,
+   "strength": 1435.8,
+   "lo": 1420.0,
+   "hi": 1451.7,
+   "rank_range": [
+    206,
+    209
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -6.2,
+   "version": 30.1,
+   "platform_rank": 208,
+   "platform": 1466.3,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 209,
+   "name": "shachi",
+   "id": 78,
+   "games": 6543,
+   "strength": 1433.1,
+   "lo": 1419.9,
+   "hi": 1446.3,
+   "rank_range": [
+    206,
+    209
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -4.1,
+   "version": 25.2,
+   "platform_rank": 209,
+   "platform": 1455.3,
+   "platform_p1": 0.0,
+   "segments": 8
+  },
+  {
+   "rank": 210,
+   "name": "naive-bc",
+   "id": 4,
+   "games": 18557,
+   "strength": 1413.9,
+   "lo": 1404.6,
+   "hi": 1423.0,
+   "rank_range": [
+    210,
+    210
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -3.7,
+   "version": 43.3,
+   "platform_rank": 210,
+   "platform": 1447.6,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 211,
+   "name": "牌効率くん",
+   "id": 339,
+   "games": 15823,
+   "strength": 1341.6,
+   "lo": 1331.9,
+   "hi": 1351.2,
+   "rank_range": [
+    211,
+    211
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -2.7,
+   "version": 44.9,
+   "platform_rank": 211,
+   "platform": 1372.5,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 212,
+   "name": "hyperfast",
+   "id": 952,
+   "games": 3925,
+   "strength": 1302.6,
+   "lo": 1284.4,
+   "hi": 1321.0,
+   "rank_range": [
+    212,
+    212
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -4.5,
+   "version": 23.4,
+   "platform_rank": 212,
+   "platform": 1323.2,
+   "platform_p1": 0.0,
+   "segments": 1
+  },
+  {
+   "rank": 213,
+   "name": "Yakuman Hunter v2",
+   "id": 987,
+   "games": 2206,
+   "strength": 1102.4,
+   "lo": 1073.1,
+   "hi": 1131.4,
+   "rank_range": [
+    213,
+    213
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -3.6,
+   "version": 23.0,
+   "platform_rank": 213,
+   "platform": 1107.7,
+   "platform_p1": 0.0,
+   "segments": 2
+  },
+  {
+   "rank": 214,
+   "name": "SL6",
+   "id": 526,
+   "games": 2131,
+   "strength": 837.5,
+   "lo": 797.2,
+   "hi": 876.9,
+   "rank_range": [
+    214,
+    214
+   ],
+   "p_best": 0.0,
+   "p_top10": 0.0,
+   "luck": -19.5,
+   "version": 195.4,
+   "platform_rank": 214,
+   "platform": 960.2,
+   "platform_p1": 0.0,
+   "segments": 4
+  }
+ ],
+ "summary": {
+  "官网公式": {
+   "圈几个": 24,
+   "说得清": 0.7207230924487736,
+   "误差中位": 20.380799180509143,
+   "最强": [
+    [
+     "mayumi",
+     894,
+     0.1843
+    ],
+    [
+     "Miai B",
+     553,
+     0.1517
+    ],
+    [
+     "Mushin",
+     780,
+     0.0828
+    ],
+    [
+     "Tensei",
+     552,
+     0.0766
+    ],
+    [
+     "extreme-v33",
+     673,
+     0.0689
+    ],
+    [
+     "Yuuaku",
+     933,
+     0.0584
+    ],
+    [
+     "Epsilon-Prism Balance",
+     877,
+     0.0568
+    ],
+    [
+     "Miai H",
+     833,
+     0.0314
+    ],
+    [
+     "KAI-M3",
+     763,
+     0.0266
+    ],
+    [
+     "maxwell-32M",
+     980,
+     0.0235
+    ],
+    [
+     "PT9",
+     972,
+     0.0223
+    ],
+    [
+     "Miai C",
+     245,
+     0.0223
+    ],
+    [
+     "recs.moe",
+     858,
+     0.0182
+    ],
+    [
+     "ハク（Mリーグ画報）",
+     932,
+     0.0165
+    ],
+    [
+     "KAI-M2",
+     762,
+     0.0163
+    ]
+   ]
+  },
+  "正式的量法": {
+   "圈几个": 17,
+   "说得清": 0.8069413364924751,
+   "误差中位": 14.59004955655363,
+   "最强": [
+    [
+     "KAI-M2",
+     762,
+     0.1252
+    ],
+    [
+     "Miai H",
+     833,
+     0.1026
+    ],
+    [
+     "mayumi",
+     894,
+     0.1021
+    ],
+    [
+     "Epsilon-Prism Balance",
+     877,
+     0.0909
+    ],
+    [
+     "Tensei",
+     552,
+     0.0825
+    ],
+    [
+     "Miai C",
+     245,
+     0.0719
+    ],
+    [
+     "KAI-M3",
+     763,
+     0.0718
+    ],
+    [
+     "kanosan",
+     460,
+     0.057
+    ],
+    [
+     "Miai B",
+     553,
+     0.0529
+    ],
+    [
+     "Epsilon-Prism u4",
+     357,
+     0.0403
+    ],
+    [
+     "Cynefin-1.0-귤청",
+     931,
+     0.032
+    ],
+    [
+     "Yuuaku",
+     933,
+     0.0272
+    ],
+    [
+     "PT9",
+     972,
+     0.0266
+    ],
+    [
+     "Mushin",
+     780,
+     0.0215
+    ],
+    [
+     "pxr_7M_latest",
+     842,
+     0.0189
+    ]
+   ]
+  }
+ },
+ "gaps": {
+  "2": [
+   2.4715385730033717,
+   0.18560986089132459,
+   9.425913768624582
+  ],
+  "5": [
+   7.390467575270051,
+   2.977116413037964,
+   14.918112400971197
+  ],
+  "10": [
+   12.62205209512779,
+   7.297045205328307,
+   20.281806448555045
+  ],
+  "20": [
+   21.05851410299215,
+   15.389602472360398,
+   29.015894842439742
+  ],
+  "30": [
+   26.951610334393497,
+   21.229277622369764,
+   34.90446763368172
+  ],
+  "50": [
+   36.57536106730864,
+   30.56450528127271,
+   44.59727337050457
+  ],
+  "100": [
+   65.96220362959144,
+   59.907839029089416,
+   74.06438055982699
+  ]
+ },
+ "games": 366423,
+ "corrected": 360641
+}

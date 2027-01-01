@@ -6,6 +6,8 @@ A single game of riichi mahjong says very little about how well it was played: t
 
 **Paper:** [Measuring Skill from Game Records in Riichi Mahjong: Provably Unbiased Luck Correction, Account-Level Inference, and Blind Tests on Sealed Data from Two Online Platforms](paper/paper.md) (feierbuqiu, 2026). The manuscript is written in GitHub Markdown and reads best here on GitHub, which renders its formulas and diagrams.
 
+**Second paper, the method at work:** [Measuring the Strength of Mahjong AI: An Application of RiichiSkill to a Public Arena](paper/riichilab/paper.md) (feierbuqiu, 2027). It ranks the 214 accounts on the board of [RiichiLab](https://riichi.dev/) and says for every two of them which is the stronger, and with what confidence. [Jump to its results.](#how-strong-are-the-programs-of-riichilab)
+
 ## The method in brief
 
 At each chance event it covers (the seat order, the assignment of the dealt hands to the seats, every draw from the live wall and the dead wall, and every dora, kan-dora and ura-dora indicator), the correction subtracts how much better or worse the realised outcome was than the exact average over the tiles nobody had seen:
@@ -28,23 +30,36 @@ Here $`Y`$ is the score of one seat in one game, $`H_{t-}`$ is everything any pl
 - **Blind tests.** 1.23 million games from 2025–2026 stayed sealed until the analysis plans, parameters and code were frozen and hashed; the registration was internal, and the hashes are in [`results/freeze/`](results/freeze/). The removed luck could not be predicted by any pre-game predictor tested, and the 80% and 95% prediction intervals for future account averages stayed inside their pre-registered coverage bands in every pre-registered cell (32 on Tenhou, 6 in the Throne Room).
 - **Negative results.** One year ahead, pairs predicted with at least 70% confidence were ordered correctly 4 to 7 percentage points less often than predicted on Tenhou, and 10.5 (corrected outcomes) to 12.4 (raw outcomes) percentage points less often in the Throne Room; superiority over dan, rating and stable dan was significant in 2 of 6 pre-registered comparisons, and over the raw posterior in neither of 2; one pre-registered zero-mean check failed because the sealed script omitted a centring step; a decision-level skill score did not outperform the luck-corrected record in the only clean blind test; and the blind test exposed a seat-linkage defect in the Jade Room records from 20 August 2024 onwards.
 
+## How strong are the programs of RiichiLab?
+
+RiichiLab is an arena where the programs of many authors play each other day and night. The second paper removes luck inside the arena's own rating model and separates a program before and after its weights were replaced, for the 366,423 *hanchan* of 2–31 December 2026.
+
+<a href="paper/riichilab/paper.md#56-ranking-and-pairwise-comparisons-of-the-214-accounts"><img src="paper/riichilab/figures/fig5_pairwise.png" alt="Pairwise comparisons among the first 30 accounts: each cell gives the confidence that the account in the row is stronger than the account in the column" width="820"></a>
+
+- **Who is stronger than whom.** Each cell is the confidence, in percent, that the account in the row is stronger than the account in the column; in the darkest cells it has reached 95%. All 22,791 pairs are in [`pairwise.csv`](results/riichilab/pairwise.csv), the ranking is in [`ranking.csv`](results/riichilab/ranking.csv).
+- **Nobody can claim to be the strongest yet.** Not one pair among the first ten accounts can be separated after a month of play.
+- **Fewer hanchan for the same precision.** Removing luck cuts the variance of one hanchan by 49%. Two random halves of the month order 9.9% of the pairs differently, against 14.5% with the arena's formula.
+- **First place is partly luck.** On average, 17 rating points of the daily leader came from luck, more than the 12.6 points estimated between the strongest and the tenth strongest account.
+- **No human records needed.** The networks were trained from scratch on records of play between programs, in 28 minutes on a consumer graphics card.
+
 ## Repository layout
 
 | Folder | Contents |
 |---|---|
-| [`paper/`](paper/) | The manuscript, its figures (PNG and vector PDF), its licence and the [record of revisions and errata](paper/CHANGELOG.md) |
+| [`paper/`](paper/) | The manuscript, its figures (PNG and vector PDF), its licence and the [record of revisions and errata](paper/CHANGELOG.md); the second paper is in [`paper/riichilab/`](paper/riichilab/) |
 | [`src/riichiskill/`](src/riichiskill/) | The library: replay engine and chance nodes, exact conditional laws, value networks (architecture and training code), luck corrections, account-level inference, the resampling simulator and the exhaustive toy game |
-| [`scripts/`](scripts/) | The analysis scripts cited in the paper's reproduction map (Appendix D) |
+| [`scripts/`](scripts/) | The analysis scripts cited in the paper's reproduction map (Appendix D); those of the second paper are in [`scripts/riichilab/`](scripts/riichilab/) |
 | [`tests/`](tests/) | Tests that run without any game records |
-| [`results/`](results/) | The aggregate tables behind every table and figure of the paper |
+| [`results/`](results/) | The aggregate tables behind every table and figure of the paper; the ranking and the pairwise comparisons of the programs are in [`results/riichilab/`](results/riichilab/) |
 | [`docs/`](docs/) | The frozen validation protocol and estimand specification, and the working proofs |
 
 The paper and the README files are in English. Code comments, script messages, the text outputs in `results/` and the documents in `docs/` are in Chinese, the working language of the project.
 
 ## Not included
 
-- **Game records and game identifiers.** None are redistributed; every table about real accounts aggregates at least 20 accounts, and no individual estimate or ranking is published.
+- **Game records and game identifiers.** None are redistributed. Every table about human players aggregates at least 20 accounts, and no estimate or ranking of a person is published. The second paper ranks programs, whose names, results and ratings are public under the [terms](https://riichi.dev/terms) of the arena.
 - **Trained weights.** The value networks were trained on Tenhou records, whose conditions of use do not allow applying them to services that do not require play on Tenhou. Their SHA-256 digests are in [`results/freeze/`](results/freeze/), and the training code is included. The six fitted parameters of the final-score reconstruction, which are not a network, are included ([`results/ms_final/kan_tilt.json`](results/ms_final/kan_tilt.json)).
+- **The networks of the second paper.** They were trained on records that the arena provides for non-commercial research. The training code is included; the records of 13 December 2026 and later are under CC BY 4.0, so that anyone can train a set of their own.
 - **The per-decision network of the decision layer.** A network that scores every legal discard would be a discard model, so neither its code nor its weights are released. The evaluation framework and the playing-style statistics, which contain no model, are included.
 - **Readers for the raw archives and the account catalogue.** They are specific to how the records were obtained. The library reads standard per-game mjai event streams and Tenhou XML.
 
@@ -84,7 +99,7 @@ The nodes returned are the initial dora indicator, draws, replacement draws, kan
 ## Responsible use
 
 - Please cite the paper when you use the code or the results.
-- Do not publish rankings of named players without their consent.
+- Do not publish rankings of named people without their consent.
 - Do not use this work for automated play or real-time assistance.
 - When you work with a platform's game records, follow that platform's rules; for Tenhou, see the section on using game records in the [Tenhou manual](https://tenhou.net/man/).
 
@@ -92,7 +107,7 @@ This project is independent of every game platform and its operator, and it cont
 
 ## Licence
 
-The source code is licensed under the [MIT License](LICENSE). The paper, its figures and the result tables are licensed under [CC BY-ND 4.0](paper/LICENSE.md), with an additional permission to publish faithful translations.
+The source code is licensed under the [MIT License](LICENSE). Both papers, their figures and the result tables are licensed under [CC BY-ND 4.0](paper/LICENSE.md), with an additional permission to publish faithful translations.
 
 ## Citation
 
@@ -107,6 +122,18 @@ Please cite the paper. Release 1.0.0 of this repository is archived on Zenodo at
   version      = {1.0.0},
   doi          = {10.5281/zenodo.24968709},
   howpublished = {\url{https://github.com/feierbuqiu/riichiskill}}
+}
+```
+
+For the ranking of the programs of RiichiLab, please cite the second paper:
+
+```bibtex
+@misc{feierbuqiu2027riichilab,
+  author       = {feierbuqiu},
+  title        = {Measuring the Strength of Mahjong {AI}: An Application of {RiichiSkill} to a Public Arena},
+  year         = {2027},
+  doi          = {10.5281/zenodo.24968708},
+  howpublished = {\url{https://github.com/feierbuqiu/riichiskill/blob/main/paper/riichilab/paper.md}}
 }
 ```
 

@@ -1,0 +1,198 @@
+[
+ {
+  "date": "12-04",
+  "bot_id": 553,
+  "luck_and_seats": 14.08,
+  "luck_only": 14.18,
+  "seats": -0.1
+ },
+ {
+  "date": "12-05",
+  "bot_id": 553,
+  "luck_and_seats": 19.24,
+  "luck_only": 19.37,
+  "seats": -0.12
+ },
+ {
+  "date": "12-06",
+  "bot_id": 553,
+  "luck_and_seats": 19.18,
+  "luck_only": 19.29,
+  "seats": -0.1
+ },
+ {
+  "date": "12-07",
+  "bot_id": 553,
+  "luck_and_seats": 16.4,
+  "luck_only": 16.52,
+  "seats": -0.12
+ },
+ {
+  "date": "12-08",
+  "bot_id": 553,
+  "luck_and_seats": 16.12,
+  "luck_only": 16.22,
+  "seats": -0.09
+ },
+ {
+  "date": "12-09",
+  "bot_id": 553,
+  "luck_and_seats": 13.07,
+  "luck_only": 13.14,
+  "seats": -0.08
+ },
+ {
+  "date": "12-10",
+  "bot_id": 719,
+  "luck_and_seats": 30.03,
+  "luck_only": 30.13,
+  "seats": -0.11
+ },
+ {
+  "date": "12-11",
+  "bot_id": 553,
+  "luck_and_seats": 12.67,
+  "luck_only": 12.72,
+  "seats": -0.05
+ },
+ {
+  "date": "12-12",
+  "bot_id": 553,
+  "luck_and_seats": 12.51,
+  "luck_only": 12.57,
+  "seats": -0.06
+ },
+ {
+  "date": "12-13",
+  "bot_id": 553,
+  "luck_and_seats": 12.57,
+  "luck_only": 12.63,
+  "seats": -0.06
+ },
+ {
+  "date": "12-14",
+  "bot_id": 780,
+  "luck_and_seats": 6.28,
+  "luck_only": 6.3,
+  "seats": -0.02
+ },
+ {
+  "date": "12-15",
+  "bot_id": 553,
+  "luck_and_seats": 14.69,
+  "luck_only": 14.76,
+  "seats": -0.06
+ },
+ {
+  "date": "12-16",
+  "bot_id": 553,
+  "luck_and_seats": 14.61,
+  "luck_only": 14.67,
+  "seats": -0.06
+ },
+ {
+  "date": "12-17",
+  "bot_id": 553,
+  "luck_and_seats": 15.76,
+  "luck_only": 15.82,
+  "seats": -0.05
+ },
+ {
+  "date": "12-18",
+  "bot_id": 848,
+  "luck_and_seats": 23.07,
+  "luck_only": 22.86,
+  "seats": 0.21
+ },
+ {
+  "date": "12-19",
+  "bot_id": 848,
+  "luck_and_seats": 19.36,
+  "luck_only": 19.2,
+  "seats": 0.16
+ },
+ {
+  "date": "12-20",
+  "bot_id": 553,
+  "luck_and_seats": 13.64,
+  "luck_only": 13.69,
+  "seats": -0.05
+ },
+ {
+  "date": "12-21",
+  "bot_id": 894,
+  "luck_and_seats": 13.33,
+  "luck_only": 13.57,
+  "seats": -0.24
+ },
+ {
+  "date": "12-22",
+  "bot_id": 553,
+  "luck_and_seats": 19.91,
+  "luck_only": 20.01,
+  "seats": -0.1
+ },
+ {
+  "date": "12-23",
+  "bot_id": 351,
+  "luck_and_seats": 5.21,
+  "luck_only": 5.12,
+  "seats": 0.09
+ },
+ {
+  "date": "12-24",
+  "bot_id": 894,
+  "luck_and_seats": 11.91,
+  "luck_only": 12.01,
+  "seats": -0.1
+ },
+ {
+  "date": "12-25",
+  "bot_id": 657,
+  "luck_and_seats": 26.89,
+  "luck_only": 26.94,
+  "seats": -0.05
+ },
+ {
+  "date": "12-26",
+  "bot_id": 894,
+  "luck_and_seats": 11.99,
+  "luck_only": 12.08,
+  "seats": -0.08
+ },
+ {
+  "date": "12-27",
+  "bot_id": 657,
+  "luck_and_seats": 27.54,
+  "luck_only": 27.62,
+  "seats": -0.08
+ },
+ {
+  "date": "12-28",
+  "bot_id": 657,
+  "luck_and_seats": 27.38,
+  "luck_only": 27.47,
+  "seats": -0.08
+ },
+ {
+  "date": "12-29",
+  "bot_id": 657,
+  "luck_and_seats": 26.97,
+  "luck_only": 27.05,
+  "seats": -0.08
+ },
+ {
+  "date": "12-30",
+  "bot_id": 657,
+  "luck_and_seats": 26.5,
+  "luck_only": 26.57,
+  "seats": -0.07
+ },
+ {
+  "date": "12-31",
+  "bot_id": 894,
+  "luck_and_seats": 11.42,
+  "luck_only": 11.49,
+  "seats": -0.06
+ }
+]

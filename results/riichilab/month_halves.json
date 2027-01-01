@@ -1,0 +1,17 @@
+{
+ "accounts": 43,
+ "mean_absolute_difference": {
+  "arena_formula": 16.34,
+  "luck_and_seats": 13.31,
+  "versions_and_seats": 13.62,
+  "our_method": 9.36
+ },
+ "reduction": 6.98,
+ "interval_95": [
+  3.11,
+  10.87
+ ],
+ "resamples": 20000,
+ "seed": 20270101,
+ "accounts_closer_with_our_method": 29
+}

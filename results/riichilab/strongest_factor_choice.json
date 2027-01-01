@@ -1,0 +1,37 @@
+{
+ "what": "choice of the factor applied to the deviations when computing the probability of being the strongest (Section 4.5)",
+ "script": "57_最强把握放大几倍.py",
+ "leagues": 48,
+ "seeds": "90000-90047",
+ "versions": "no weights replaced midway",
+ "first_place_overestimated_points": 5.0,
+ "top_ten_overestimated_points": 0.8,
+ "rule": "largest sum of the log probability given to the truly strongest account",
+ "factors": [
+  {
+   "factor": 1.0,
+   "stated_percent": 38,
+   "actual_percent": 25,
+   "mean_log_score": -2.481
+  },
+  {
+   "factor": 1.15,
+   "stated_percent": 34,
+   "actual_percent": 25,
+   "mean_log_score": -2.424
+  },
+  {
+   "factor": 1.3,
+   "stated_percent": 30,
+   "actual_percent": 25,
+   "mean_log_score": -2.411
+  },
+  {
+   "factor": 1.5,
+   "stated_percent": 26,
+   "actual_percent": 23,
+   "mean_log_score": -2.454
+  }
+ ],
+ "checked_in": "60 other leagues of Section 5.5 (simulation.json)"
+}

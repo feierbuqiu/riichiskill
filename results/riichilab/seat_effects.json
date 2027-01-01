@@ -1,0 +1,78 @@
+{
+ "seat_points": [
+  0.89,
+  1.72,
+  -3.43,
+  0.82
+ ],
+ "margin_95": [
+  1.2,
+  1.19,
+  1.18,
+  1.21
+ ],
+ "largest_change_from_seats": 1.29,
+ "accounts": 235,
+ "top10": [
+  {
+   "bot_id": 245,
+   "luck_and_seats": 0.0,
+   "luck_only": 0.0,
+   "seats": -0.0
+  },
+  {
+   "bot_id": 552,
+   "luck_and_seats": 5.6,
+   "luck_only": 5.5,
+   "seats": 0.1
+  },
+  {
+   "bot_id": 357,
+   "luck_and_seats": -0.1,
+   "luck_only": -0.1,
+   "seats": -0.02
+  },
+  {
+   "bot_id": 833,
+   "luck_and_seats": -3.4,
+   "luck_only": -3.4,
+   "seats": -0.05
+  },
+  {
+   "bot_id": 894,
+   "luck_and_seats": 11.4,
+   "luck_only": 11.5,
+   "seats": -0.06
+  },
+  {
+   "bot_id": 762,
+   "luck_and_seats": -17.7,
+   "luck_only": -17.8,
+   "seats": 0.1
+  },
+  {
+   "bot_id": 877,
+   "luck_and_seats": -0.1,
+   "luck_only": 0.1,
+   "seats": -0.13
+  },
+  {
+   "bot_id": 780,
+   "luck_and_seats": 9.0,
+   "luck_only": 9.1,
+   "seats": -0.09
+  },
+  {
+   "bot_id": 842,
+   "luck_and_seats": 1.5,
+   "luck_only": 1.6,
+   "seats": -0.17
+  },
+  {
+   "bot_id": 931,
+   "luck_and_seats": -12.4,
+   "luck_only": -12.4,
+   "seats": -0.03
+  }
+ ]
+}

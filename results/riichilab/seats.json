@@ -1,0 +1,42 @@
+{
+ "training": {
+  "hanchan": 418189,
+  "accounts_1000": 208,
+  "first_dealer_share_better_half": 23.1,
+  "first_dealer_share_worst_20": 31.2,
+  "average_rank_by_seat_minus_mean": [
+   0.0767,
+   -0.0013,
+   -0.0252,
+   -0.0502
+  ],
+  "first_dealer_share_min_2000": 15.6,
+  "first_dealer_share_max_2000": 55.0
+ },
+ "evaluation": {
+  "hanchan": 366423,
+  "accounts_1000": 301,
+  "first_dealer_share_better_half": 25.0,
+  "first_dealer_share_worst_20": 34.1,
+  "average_rank_by_seat_minus_mean": [
+   0.021,
+   0.0004,
+   0.0021,
+   -0.0236
+  ],
+  "first_dealer_share_min_2000": 15.7,
+  "first_dealer_share_max_2000": 75.3
+ },
+ "network_first_dealer_minus_mean": 0.0471,
+ "if_seat_removed_as_luck": {
+  "largest_first_dealer_share": 75.3,
+  "its_rating_error": 21.1,
+  "largest_error_2000": 21.1,
+  "median_abs_error_2000": 0.9,
+  "exact_by_two_fits": 27.2,
+  "exact_largest_2000": 27.2,
+  "exact_median_2000": 1.6,
+  "accounts_over_5_points": 21,
+  "accounts_2000": 235
+ }
+}

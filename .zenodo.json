@@ -19,7 +19,9 @@
     "empirical Bayes",
     "blind testing",
     "game AI evaluation",
+    "RiichiLab",
+    "pairwise comparison",
     "reproducible research"
   ],
-  "notes": "Licences: the source code is under the MIT License (file LICENSE). The paper, its figures and the result tables are under the Creative Commons Attribution-NoDerivatives 4.0 International licence, with an additional permission to publish faithful translations (file paper/LICENSE.md). This record holds no game records, no account names, no game identifiers and no trained networks. Questions and corrections: https://github.com/feierbuqiu/riichiskill/issues"
+  "notes": "Licences: the source code is under the MIT License (file LICENSE). The paper, its figures and the result tables are under the Creative Commons Attribution-NoDerivatives 4.0 International licence, with an additional permission to publish faithful translations (file paper/LICENSE.md). This record holds no game records, no names of human players, no game identifiers and no trained networks. The second paper ranks programs that play on RiichiLab, whose names and results are public under the terms of that arena. Questions and corrections: https://github.com/feierbuqiu/riichiskill/issues"
 }

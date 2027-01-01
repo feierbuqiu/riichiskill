@@ -1,0 +1,22 @@
+{
+ "events": 131163019,
+ "events_by_kind": [
+  2703681,
+  126791142,
+  283929,
+  280006,
+  1104261,
+  0,
+  0,
+  0
+ ],
+ "cells": 3825,
+ "minimum_variance": 5,
+ "mean": 0.0019,
+ "standard_deviation": 1.0034,
+ "above_3": 16,
+ "expected_above_3": 10.33,
+ "above_4": 1,
+ "expected_above_4": 0.24,
+ "largest": 4.02
+}

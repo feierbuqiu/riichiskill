@@ -1,0 +1,2126 @@
+{
+ "pairs": 22791,
+ "share95": {
+  "arena_formula": 72.07,
+  "our_method": 80.69
+ },
+ "first_10": {
+  "pairs": 45,
+  "at95_our_method": 0,
+  "at95_same_pairs_arena_formula": 3,
+  "highest": 82.11
+ },
+ "first_20": {
+  "pairs": 190,
+  "at95_our_method": 4,
+  "at95_same_pairs_arena_formula": 11,
+  "highest": 97.8
+ },
+ "first_30": {
+  "pairs": 435,
+  "at95_our_method": 65,
+  "at95_same_pairs_arena_formula": 51,
+  "highest": 99.99
+ },
+ "first_50": {
+  "pairs": 1225,
+  "at95_our_method": 345,
+  "at95_same_pairs_arena_formula": 167,
+  "highest": 100.0
+ },
+ "first_100": {
+  "pairs": 4950,
+  "at95_our_method": 2564,
+  "at95_same_pairs_arena_formula": 1826,
+  "highest": 100.0
+ },
+ "by_rank_gap": [
+  {
+   "gap": "1-5",
+   "pairs": 1055,
+   "our_method": 10.0
+  },
+  {
+   "gap": "6-10",
+   "pairs": 1030,
+   "our_method": 17.7
+  },
+  {
+   "gap": "11-20",
+   "pairs": 1985,
+   "our_method": 27.8
+  },
+  {
+   "gap": "21-30",
+   "pairs": 1885,
+   "our_method": 52.7
+  },
+  {
+   "gap": "31-50",
+   "pairs": 3470,
+   "our_method": 92.0
+  },
+  {
+   "gap": "51-100",
+   "pairs": 6925,
+   "our_method": 100.0
+  },
+  {
+   "gap": "101-213",
+   "pairs": 6441,
+   "our_method": 100.0
+  }
+ ],
+ "adjacent_our_method_median": 52.5,
+ "accounts": [
+  {
+   "rank": 1,
+   "name": "Miai C",
+   "id": 245,
+   "stronger_than": 195,
+   "weaker_than": 0,
+   "undecided": 18,
+   "undecided_arena_formula": 30
+  },
+  {
+   "rank": 2,
+   "name": "Tensei",
+   "id": 552,
+   "stronger_than": 194,
+   "weaker_than": 0,
+   "undecided": 19,
+   "undecided_arena_formula": 21
+  },
+  {
+   "rank": 3,
+   "name": "Epsilon-Prism u4",
+   "id": 357,
+   "stronger_than": 196,
+   "weaker_than": 0,
+   "undecided": 17,
+   "undecided_arena_formula": 28
+  },
+  {
+   "rank": 4,
+   "name": "Miai H",
+   "id": 833,
+   "stronger_than": 192,
+   "weaker_than": 0,
+   "undecided": 21,
+   "undecided_arena_formula": 49
+  },
+  {
+   "rank": 5,
+   "name": "mayumi",
+   "id": 894,
+   "stronger_than": 192,
+   "weaker_than": 0,
+   "undecided": 21,
+   "undecided_arena_formula": 19
+  },
+  {
+   "rank": 6,
+   "name": "KAI-M2",
+   "id": 762,
+   "stronger_than": 185,
+   "weaker_than": 0,
+   "undecided": 28,
+   "undecided_arena_formula": 75
+  },
+  {
+   "rank": 7,
+   "name": "Epsilon-Prism Balance",
+   "id": 877,
+   "stronger_than": 184,
+   "weaker_than": 0,
+   "undecided": 29,
+   "undecided_arena_formula": 51
+  },
+  {
+   "rank": 8,
+   "name": "Mushin",
+   "id": 780,
+   "stronger_than": 190,
+   "weaker_than": 0,
+   "undecided": 23,
+   "undecided_arena_formula": 22
+  },
+  {
+   "rank": 9,
+   "name": "pxr_7M_latest",
+   "id": 842,
+   "stronger_than": 190,
+   "weaker_than": 0,
+   "undecided": 23,
+   "undecided_arena_formula": 49
+  },
+  {
+   "rank": 10,
+   "name": "Cynefin-1.0-귤청",
+   "id": 931,
+   "stronger_than": 181,
+   "weaker_than": 0,
+   "undecided": 32,
+   "undecided_arena_formula": 80
+  },
+  {
+   "rank": 11,
+   "name": "KAI-M3",
+   "id": 763,
+   "stronger_than": 174,
+   "weaker_than": 0,
+   "undecided": 39,
+   "undecided_arena_formula": 76
+  },
+  {
+   "rank": 12,
+   "name": "YomiYori",
+   "id": 551,
+   "stronger_than": 184,
+   "weaker_than": 0,
+   "undecided": 29,
+   "undecided_arena_formula": 42
+  },
+  {
+   "rank": 13,
+   "name": "kanosan",
+   "id": 460,
+   "stronger_than": 171,
+   "weaker_than": 0,
+   "undecided": 42,
+   "undecided_arena_formula": 88
+  },
+  {
+   "rank": 14,
+   "name": "Yuuaku",
+   "id": 933,
+   "stronger_than": 176,
+   "weaker_than": 0,
+   "undecided": 37,
+   "undecided_arena_formula": 51
+  },
+  {
+   "rank": 15,
+   "name": "Miai B",
+   "id": 553,
+   "stronger_than": 165,
+   "weaker_than": 0,
+   "undecided": 48,
+   "undecided_arena_formula": 49
+  },
+  {
+   "rank": 16,
+   "name": "ハク（Mリーグ画報）",
+   "id": 932,
+   "stronger_than": 177,
+   "weaker_than": 0,
+   "undecided": 36,
+   "undecided_arena_formula": 54
+  },
+  {
+   "rank": 17,
+   "name": "PT9",
+   "id": 972,
+   "stronger_than": 166,
+   "weaker_than": 0,
+   "undecided": 47,
+   "undecided_arena_formula": 64
+  },
+  {
+   "rank": 18,
+   "name": "Hydra-7.1.1",
+   "id": 172,
+   "stronger_than": 175,
+   "weaker_than": 3,
+   "undecided": 35,
+   "undecided_arena_formula": 47
+  },
+  {
+   "rank": 19,
+   "name": "Miai-Fork-L",
+   "id": 885,
+   "stronger_than": 164,
+   "weaker_than": 1,
+   "undecided": 48,
+   "undecided_arena_formula": 73
+  },
+  {
+   "rank": 20,
+   "name": "KAI-M1",
+   "id": 761,
+   "stronger_than": 159,
+   "weaker_than": 0,
+   "undecided": 54,
+   "undecided_arena_formula": 83
+  },
+  {
+   "rank": 21,
+   "name": "recs.moe",
+   "id": 858,
+   "stronger_than": 155,
+   "weaker_than": 2,
+   "undecided": 56,
+   "undecided_arena_formula": 66
+  },
+  {
+   "rank": 22,
+   "name": "Shesha",
+   "id": 805,
+   "stronger_than": 162,
+   "weaker_than": 5,
+   "undecided": 46,
+   "undecided_arena_formula": 77
+  },
+  {
+   "rank": 23,
+   "name": "new_0",
+   "id": 914,
+   "stronger_than": 150,
+   "weaker_than": 3,
+   "undecided": 60,
+   "undecided_arena_formula": 76
+  },
+  {
+   "rank": 24,
+   "name": "Epsilon-Prism Defence",
+   "id": 358,
+   "stronger_than": 165,
+   "weaker_than": 7,
+   "undecided": 41,
+   "undecided_arena_formula": 54
+  },
+  {
+   "rank": 25,
+   "name": "v32 EMA",
+   "id": 891,
+   "stronger_than": 155,
+   "weaker_than": 5,
+   "undecided": 53,
+   "undecided_arena_formula": 81
+  },
+  {
+   "rank": 26,
+   "name": "Hisa",
+   "id": 759,
+   "stronger_than": 161,
+   "weaker_than": 7,
+   "undecided": 45,
+   "undecided_arena_formula": 60
+  },
+  {
+   "rank": 27,
+   "name": "new_2",
+   "id": 435,
+   "stronger_than": 162,
+   "weaker_than": 7,
+   "undecided": 44,
+   "undecided_arena_formula": 56
+  },
+  {
+   "rank": 28,
+   "name": "Teru4p-A",
+   "id": 587,
+   "stronger_than": 162,
+   "weaker_than": 7,
+   "undecided": 44,
+   "undecided_arena_formula": 55
+  },
+  {
+   "rank": 29,
+   "name": "Teru4p",
+   "id": 628,
+   "stronger_than": 155,
+   "weaker_than": 10,
+   "undecided": 48,
+   "undecided_arena_formula": 56
+  },
+  {
+   "rank": 30,
+   "name": "Amrita",
+   "id": 804,
+   "stronger_than": 150,
+   "weaker_than": 8,
+   "undecided": 55,
+   "undecided_arena_formula": 68
+  },
+  {
+   "rank": 31,
+   "name": "yomi",
+   "id": 147,
+   "stronger_than": 150,
+   "weaker_than": 10,
+   "undecided": 53,
+   "undecided_arena_formula": 70
+  },
+  {
+   "rank": 32,
+   "name": "瀧山隆成「段位場」",
+   "id": 758,
+   "stronger_than": 150,
+   "weaker_than": 10,
+   "undecided": 53,
+   "undecided_arena_formula": 54
+  },
+  {
+   "rank": 33,
+   "name": "Dr.Atozuke",
+   "id": 144,
+   "stronger_than": 149,
+   "weaker_than": 12,
+   "undecided": 52,
+   "undecided_arena_formula": 60
+  },
+  {
+   "rank": 34,
+   "name": "new_255",
+   "id": 964,
+   "stronger_than": 137,
+   "weaker_than": 7,
+   "undecided": 69,
+   "undecided_arena_formula": 94
+  },
+  {
+   "rank": 35,
+   "name": "pxr_7M_v0",
+   "id": 799,
+   "stronger_than": 147,
+   "weaker_than": 15,
+   "undecided": 51,
+   "undecided_arena_formula": 70
+  },
+  {
+   "rank": 36,
+   "name": "Dr.Atozuke_3",
+   "id": 146,
+   "stronger_than": 148,
+   "weaker_than": 16,
+   "undecided": 49,
+   "undecided_arena_formula": 63
+  },
+  {
+   "rank": 37,
+   "name": "altair",
+   "id": 3,
+   "stronger_than": 147,
+   "weaker_than": 18,
+   "undecided": 48,
+   "undecided_arena_formula": 58
+  },
+  {
+   "rank": 38,
+   "name": "maxwell-32M",
+   "id": 980,
+   "stronger_than": 140,
+   "weaker_than": 11,
+   "undecided": 62,
+   "undecided_arena_formula": 60
+  },
+  {
+   "rank": 39,
+   "name": "rules0-wa116",
+   "id": 955,
+   "stronger_than": 137,
+   "weaker_than": 11,
+   "undecided": 65,
+   "undecided_arena_formula": 86
+  },
+  {
+   "rank": 40,
+   "name": "rl-distill-big2",
+   "id": 906,
+   "stronger_than": 141,
+   "weaker_than": 15,
+   "undecided": 57,
+   "undecided_arena_formula": 63
+  },
+  {
+   "rank": 41,
+   "name": "RIN3-B",
+   "id": 940,
+   "stronger_than": 140,
+   "weaker_than": 16,
+   "undecided": 57,
+   "undecided_arena_formula": 66
+  },
+  {
+   "rank": 42,
+   "name": "msmj_lab_fn2",
+   "id": 994,
+   "stronger_than": 135,
+   "weaker_than": 11,
+   "undecided": 67,
+   "undecided_arena_formula": 93
+  },
+  {
+   "rank": 43,
+   "name": "はじけるv1.0",
+   "id": 719,
+   "stronger_than": 138,
+   "weaker_than": 15,
+   "undecided": 60,
+   "undecided_arena_formula": 80
+  },
+  {
+   "rank": 44,
+   "name": "L47",
+   "id": 941,
+   "stronger_than": 139,
+   "weaker_than": 16,
+   "undecided": 58,
+   "undecided_arena_formula": 88
+  },
+  {
+   "rank": 45,
+   "name": "instrument",
+   "id": 662,
+   "stronger_than": 143,
+   "weaker_than": 23,
+   "undecided": 47,
+   "undecided_arena_formula": 76
+  },
+  {
+   "rank": 46,
+   "name": "Senriyama Girls' High School",
+   "id": 566,
+   "stronger_than": 141,
+   "weaker_than": 20,
+   "undecided": 52,
+   "undecided_arena_formula": 71
+  },
+  {
+   "rank": 47,
+   "name": "extreme-v33",
+   "id": 673,
+   "stronger_than": 131,
+   "weaker_than": 13,
+   "undecided": 69,
+   "undecided_arena_formula": 57
+  },
+  {
+   "rank": 48,
+   "name": "哈基米Dual_V18",
+   "id": 981,
+   "stronger_than": 130,
+   "weaker_than": 13,
+   "undecided": 70,
+   "undecided_arena_formula": 88
+  },
+  {
+   "rank": 49,
+   "name": "Cynefin-1.0-유자청",
+   "id": 730,
+   "stronger_than": 136,
+   "weaker_than": 16,
+   "undecided": 61,
+   "undecided_arena_formula": 93
+  },
+  {
+   "rank": 50,
+   "name": "哈基米ALLSTAR B",
+   "id": 984,
+   "stronger_than": 128,
+   "weaker_than": 12,
+   "undecided": 73,
+   "undecided_arena_formula": 98
+  },
+  {
+   "rank": 51,
+   "name": "new_4",
+   "id": 350,
+   "stronger_than": 137,
+   "weaker_than": 20,
+   "undecided": 56,
+   "undecided_arena_formula": 81
+  },
+  {
+   "rank": 52,
+   "name": "ReBeL",
+   "id": 310,
+   "stronger_than": 141,
+   "weaker_than": 27,
+   "undecided": 45,
+   "undecided_arena_formula": 70
+  },
+  {
+   "rank": 53,
+   "name": "Sparrow A",
+   "id": 263,
+   "stronger_than": 136,
+   "weaker_than": 24,
+   "undecided": 53,
+   "undecided_arena_formula": 79
+  },
+  {
+   "rank": 54,
+   "name": "PPO+GAE",
+   "id": 573,
+   "stronger_than": 137,
+   "weaker_than": 24,
+   "undecided": 52,
+   "undecided_arena_formula": 77
+  },
+  {
+   "rank": 55,
+   "name": "Rio Saijyo",
+   "id": 778,
+   "stronger_than": 136,
+   "weaker_than": 28,
+   "undecided": 49,
+   "undecided_arena_formula": 78
+  },
+  {
+   "rank": 56,
+   "name": "nodoka-latest",
+   "id": 299,
+   "stronger_than": 136,
+   "weaker_than": 28,
+   "undecided": 49,
+   "undecided_arena_formula": 77
+  },
+  {
+   "rank": 57,
+   "name": "はじけてる源内v1.1",
+   "id": 641,
+   "stronger_than": 134,
+   "weaker_than": 26,
+   "undecided": 53,
+   "undecided_arena_formula": 79
+  },
+  {
+   "rank": 58,
+   "name": "Fisher",
+   "id": 610,
+   "stronger_than": 126,
+   "weaker_than": 18,
+   "undecided": 69,
+   "undecided_arena_formula": 98
+  },
+  {
+   "rank": 59,
+   "name": "哈基米DUAL_V18-ATTACT",
+   "id": 995,
+   "stronger_than": 121,
+   "weaker_than": 16,
+   "undecided": 76,
+   "undecided_arena_formula": 101
+  },
+  {
+   "rank": 60,
+   "name": "pxr_7M_test",
+   "id": 438,
+   "stronger_than": 125,
+   "weaker_than": 26,
+   "undecided": 62,
+   "undecided_arena_formula": 91
+  },
+  {
+   "rank": 61,
+   "name": "Mendel",
+   "id": 609,
+   "stronger_than": 122,
+   "weaker_than": 25,
+   "undecided": 66,
+   "undecided_arena_formula": 96
+  },
+  {
+   "rank": 62,
+   "name": "lk8",
+   "id": 541,
+   "stronger_than": 132,
+   "weaker_than": 33,
+   "undecided": 48,
+   "undecided_arena_formula": 70
+  },
+  {
+   "rank": 63,
+   "name": "1226_iter10",
+   "id": 996,
+   "stronger_than": 120,
+   "weaker_than": 25,
+   "undecided": 68,
+   "undecided_arena_formula": 104
+  },
+  {
+   "rank": 64,
+   "name": "Yori",
+   "id": 593,
+   "stronger_than": 120,
+   "weaker_than": 28,
+   "undecided": 65,
+   "undecided_arena_formula": 97
+  },
+  {
+   "rank": 65,
+   "name": "mana-v1",
+   "id": 681,
+   "stronger_than": 120,
+   "weaker_than": 32,
+   "undecided": 61,
+   "undecided_arena_formula": 82
+  },
+  {
+   "rank": 66,
+   "name": "はじけない源内v1.1",
+   "id": 650,
+   "stronger_than": 120,
+   "weaker_than": 36,
+   "undecided": 57,
+   "undecided_arena_formula": 79
+  },
+  {
+   "rank": 67,
+   "name": "mocha",
+   "id": 88,
+   "stronger_than": 112,
+   "weaker_than": 27,
+   "undecided": 74,
+   "undecided_arena_formula": 102
+  },
+  {
+   "rank": 68,
+   "name": "nau",
+   "id": 560,
+   "stronger_than": 120,
+   "weaker_than": 37,
+   "undecided": 56,
+   "undecided_arena_formula": 79
+  },
+  {
+   "rank": 69,
+   "name": "SmLj",
+   "id": 949,
+   "stronger_than": 118,
+   "weaker_than": 34,
+   "undecided": 61,
+   "undecided_arena_formula": 90
+  },
+  {
+   "rank": 70,
+   "name": "sp6",
+   "id": 539,
+   "stronger_than": 120,
+   "weaker_than": 40,
+   "undecided": 53,
+   "undecided_arena_formula": 67
+  },
+  {
+   "rank": 71,
+   "name": "Maxwell-PPO",
+   "id": 870,
+   "stronger_than": 119,
+   "weaker_than": 37,
+   "undecided": 57,
+   "undecided_arena_formula": 80
+  },
+  {
+   "rank": 72,
+   "name": "喔土豆",
+   "id": 737,
+   "stronger_than": 116,
+   "weaker_than": 36,
+   "undecided": 61,
+   "undecided_arena_formula": 91
+  },
+  {
+   "rank": 73,
+   "name": "Yomi-Alpha",
+   "id": 979,
+   "stronger_than": 109,
+   "weaker_than": 36,
+   "undecided": 68,
+   "undecided_arena_formula": 90
+  },
+  {
+   "rank": 74,
+   "name": "RIN3",
+   "id": 381,
+   "stronger_than": 118,
+   "weaker_than": 44,
+   "undecided": 51,
+   "undecided_arena_formula": 77
+  },
+  {
+   "rank": 75,
+   "name": "Sparrow B",
+   "id": 264,
+   "stronger_than": 110,
+   "weaker_than": 43,
+   "undecided": 60,
+   "undecided_arena_formula": 87
+  },
+  {
+   "rank": 76,
+   "name": "Janri v1",
+   "id": 692,
+   "stronger_than": 114,
+   "weaker_than": 55,
+   "undecided": 44,
+   "undecided_arena_formula": 69
+  },
+  {
+   "rank": 77,
+   "name": "lds4",
+   "id": 540,
+   "stronger_than": 112,
+   "weaker_than": 55,
+   "undecided": 46,
+   "undecided_arena_formula": 68
+  },
+  {
+   "rank": 78,
+   "name": "Akeboshi",
+   "id": 760,
+   "stronger_than": 99,
+   "weaker_than": 36,
+   "undecided": 78,
+   "undecided_arena_formula": 108
+  },
+  {
+   "rank": 79,
+   "name": "KINO",
+   "id": 592,
+   "stronger_than": 109,
+   "weaker_than": 52,
+   "undecided": 52,
+   "undecided_arena_formula": 73
+  },
+  {
+   "rank": 80,
+   "name": "apex",
+   "id": 581,
+   "stronger_than": 105,
+   "weaker_than": 42,
+   "undecided": 66,
+   "undecided_arena_formula": 89
+  },
+  {
+   "rank": 81,
+   "name": "Nocturne",
+   "id": 690,
+   "stronger_than": 107,
+   "weaker_than": 49,
+   "undecided": 57,
+   "undecided_arena_formula": 82
+  },
+  {
+   "rank": 82,
+   "name": "羅布勒克斯大學",
+   "id": 746,
+   "stronger_than": 98,
+   "weaker_than": 57,
+   "undecided": 58,
+   "undecided_arena_formula": 83
+  },
+  {
+   "rank": 83,
+   "name": "Model S",
+   "id": 857,
+   "stronger_than": 95,
+   "weaker_than": 54,
+   "undecided": 64,
+   "undecided_arena_formula": 97
+  },
+  {
+   "rank": 84,
+   "name": "new_5",
+   "id": 1004,
+   "stronger_than": 89,
+   "weaker_than": 52,
+   "undecided": 72,
+   "undecided_arena_formula": 101
+  },
+  {
+   "rank": 85,
+   "name": "base_v3",
+   "id": 649,
+   "stronger_than": 95,
+   "weaker_than": 60,
+   "undecided": 58,
+   "undecided_arena_formula": 86
+  },
+  {
+   "rank": 86,
+   "name": "morningstar-m5",
+   "id": 677,
+   "stronger_than": 92,
+   "weaker_than": 58,
+   "undecided": 63,
+   "undecided_arena_formula": 98
+  },
+  {
+   "rank": 87,
+   "name": "morningstar-p1",
+   "id": 747,
+   "stronger_than": 89,
+   "weaker_than": 55,
+   "undecided": 69,
+   "undecided_arena_formula": 106
+  },
+  {
+   "rank": 88,
+   "name": "catnap_v2.0",
+   "id": 741,
+   "stronger_than": 90,
+   "weaker_than": 59,
+   "undecided": 64,
+   "undecided_arena_formula": 92
+  },
+  {
+   "rank": 89,
+   "name": "bakkai-baihu",
+   "id": 568,
+   "stronger_than": 90,
+   "weaker_than": 60,
+   "undecided": 63,
+   "undecided_arena_formula": 93
+  },
+  {
+   "rank": 90,
+   "name": "流星",
+   "id": 1005,
+   "stronger_than": 89,
+   "weaker_than": 60,
+   "undecided": 64,
+   "undecided_arena_formula": 99
+  },
+  {
+   "rank": 91,
+   "name": "芙莉莲",
+   "id": 887,
+   "stronger_than": 88,
+   "weaker_than": 57,
+   "undecided": 68,
+   "undecided_arena_formula": 103
+  },
+  {
+   "rank": 92,
+   "name": "八木唯",
+   "id": 696,
+   "stronger_than": 88,
+   "weaker_than": 58,
+   "undecided": 67,
+   "undecided_arena_formula": 100
+  },
+  {
+   "rank": 93,
+   "name": "v3.1",
+   "id": 753,
+   "stronger_than": 88,
+   "weaker_than": 61,
+   "undecided": 64,
+   "undecided_arena_formula": 99
+  },
+  {
+   "rank": 94,
+   "name": "一姬喵",
+   "id": 691,
+   "stronger_than": 91,
+   "weaker_than": 71,
+   "undecided": 51,
+   "undecided_arena_formula": 70
+  },
+  {
+   "rank": 95,
+   "name": "morningstar-p1s",
+   "id": 768,
+   "stronger_than": 88,
+   "weaker_than": 69,
+   "undecided": 56,
+   "undecided_arena_formula": 83
+  },
+  {
+   "rank": 96,
+   "name": "hidup V2",
+   "id": 646,
+   "stronger_than": 89,
+   "weaker_than": 73,
+   "undecided": 51,
+   "undecided_arena_formula": 75
+  },
+  {
+   "rank": 97,
+   "name": "Maxwell-B",
+   "id": 886,
+   "stronger_than": 88,
+   "weaker_than": 72,
+   "undecided": 53,
+   "undecided_arena_formula": 81
+  },
+  {
+   "rank": 98,
+   "name": "ポンフー",
+   "id": 910,
+   "stronger_than": 79,
+   "weaker_than": 62,
+   "undecided": 72,
+   "undecided_arena_formula": 101
+  },
+  {
+   "rank": 99,
+   "name": "Kagami-XL-dev",
+   "id": 898,
+   "stronger_than": 88,
+   "weaker_than": 74,
+   "undecided": 51,
+   "undecided_arena_formula": 74
+  },
+  {
+   "rank": 100,
+   "name": "6B-v5-R50",
+   "id": 664,
+   "stronger_than": 81,
+   "weaker_than": 68,
+   "undecided": 64,
+   "undecided_arena_formula": 92
+  },
+  {
+   "rank": 101,
+   "name": "1217_dev",
+   "id": 864,
+   "stronger_than": 83,
+   "weaker_than": 72,
+   "undecided": 58,
+   "undecided_arena_formula": 89
+  },
+  {
+   "rank": 102,
+   "name": "AKASHA-Apex",
+   "id": 821,
+   "stronger_than": 78,
+   "weaker_than": 71,
+   "undecided": 64,
+   "undecided_arena_formula": 96
+  },
+  {
+   "rank": 103,
+   "name": "hidup V0",
+   "id": 516,
+   "stronger_than": 86,
+   "weaker_than": 78,
+   "undecided": 49,
+   "undecided_arena_formula": 81
+  },
+  {
+   "rank": 104,
+   "name": "Towel v1",
+   "id": 707,
+   "stronger_than": 77,
+   "weaker_than": 74,
+   "undecided": 62,
+   "undecided_arena_formula": 94
+  },
+  {
+   "rank": 105,
+   "name": "Michiya",
+   "id": 145,
+   "stronger_than": 86,
+   "weaker_than": 80,
+   "undecided": 47,
+   "undecided_arena_formula": 66
+  },
+  {
+   "rank": 106,
+   "name": "v3",
+   "id": 500,
+   "stronger_than": 78,
+   "weaker_than": 79,
+   "undecided": 56,
+   "undecided_arena_formula": 73
+  },
+  {
+   "rank": 107,
+   "name": "GuTs",
+   "id": 751,
+   "stronger_than": 83,
+   "weaker_than": 80,
+   "undecided": 50,
+   "undecided_arena_formula": 72
+  },
+  {
+   "rank": 108,
+   "name": "miyu-v1",
+   "id": 660,
+   "stronger_than": 77,
+   "weaker_than": 75,
+   "undecided": 61,
+   "undecided_arena_formula": 93
+  },
+  {
+   "rank": 109,
+   "name": "AKASHA-Fusion",
+   "id": 818,
+   "stronger_than": 77,
+   "weaker_than": 76,
+   "undecided": 60,
+   "undecided_arena_formula": 97
+  },
+  {
+   "rank": 110,
+   "name": "Frend",
+   "id": 811,
+   "stronger_than": 77,
+   "weaker_than": 78,
+   "undecided": 58,
+   "undecided_arena_formula": 80
+  },
+  {
+   "rank": 111,
+   "name": "Kagami-1.1",
+   "id": 711,
+   "stronger_than": 78,
+   "weaker_than": 81,
+   "undecided": 54,
+   "undecided_arena_formula": 72
+  },
+  {
+   "rank": 112,
+   "name": "你真的懂牌效吗",
+   "id": 233,
+   "stronger_than": 78,
+   "weaker_than": 82,
+   "undecided": 53,
+   "undecided_arena_formula": 68
+  },
+  {
+   "rank": 113,
+   "name": "Morning",
+   "id": 998,
+   "stronger_than": 72,
+   "weaker_than": 80,
+   "undecided": 61,
+   "undecided_arena_formula": 80
+  },
+  {
+   "rank": 114,
+   "name": "hidup V1",
+   "id": 626,
+   "stronger_than": 77,
+   "weaker_than": 82,
+   "undecided": 54,
+   "undecided_arena_formula": 75
+  },
+  {
+   "rank": 115,
+   "name": "catnap_v1.0",
+   "id": 698,
+   "stronger_than": 68,
+   "weaker_than": 79,
+   "undecided": 66,
+   "undecided_arena_formula": 86
+  },
+  {
+   "rank": 116,
+   "name": "AKASHA-Shield",
+   "id": 819,
+   "stronger_than": 69,
+   "weaker_than": 80,
+   "undecided": 64,
+   "undecided_arena_formula": 90
+  },
+  {
+   "rank": 117,
+   "name": "g4_v4-R12",
+   "id": 733,
+   "stronger_than": 71,
+   "weaker_than": 80,
+   "undecided": 62,
+   "undecided_arena_formula": 88
+  },
+  {
+   "rank": 118,
+   "name": "AKASHA-ZC211",
+   "id": 816,
+   "stronger_than": 67,
+   "weaker_than": 81,
+   "undecided": 65,
+   "undecided_arena_formula": 94
+  },
+  {
+   "rank": 119,
+   "name": "AKASHA-54B",
+   "id": 817,
+   "stronger_than": 66,
+   "weaker_than": 81,
+   "undecided": 66,
+   "undecided_arena_formula": 84
+  },
+  {
+   "rank": 120,
+   "name": "reineryouV1",
+   "id": 715,
+   "stronger_than": 68,
+   "weaker_than": 84,
+   "undecided": 61,
+   "undecided_arena_formula": 78
+  },
+  {
+   "rank": 121,
+   "name": "faye-dev",
+   "id": 810,
+   "stronger_than": 66,
+   "weaker_than": 86,
+   "undecided": 61,
+   "undecided_arena_formula": 80
+  },
+  {
+   "rank": 122,
+   "name": "Pajamas",
+   "id": 689,
+   "stronger_than": 65,
+   "weaker_than": 84,
+   "undecided": 64,
+   "undecided_arena_formula": 92
+  },
+  {
+   "rank": 123,
+   "name": "g4_v4-R12-2k",
+   "id": 666,
+   "stronger_than": 66,
+   "weaker_than": 92,
+   "undecided": 55,
+   "undecided_arena_formula": 75
+  },
+  {
+   "rank": 124,
+   "name": "A51",
+   "id": 795,
+   "stronger_than": 63,
+   "weaker_than": 84,
+   "undecided": 66,
+   "undecided_arena_formula": 98
+  },
+  {
+   "rank": 125,
+   "name": "Archer",
+   "id": 829,
+   "stronger_than": 61,
+   "weaker_than": 85,
+   "undecided": 67,
+   "undecided_arena_formula": 99
+  },
+  {
+   "rank": 126,
+   "name": "太田竜",
+   "id": 720,
+   "stronger_than": 65,
+   "weaker_than": 98,
+   "undecided": 50,
+   "undecided_arena_formula": 75
+  },
+  {
+   "rank": 127,
+   "name": "Gody9_v0",
+   "id": 655,
+   "stronger_than": 61,
+   "weaker_than": 88,
+   "undecided": 64,
+   "undecided_arena_formula": 84
+  },
+  {
+   "rank": 128,
+   "name": "Kagami-v1",
+   "id": 792,
+   "stronger_than": 65,
+   "weaker_than": 100,
+   "undecided": 48,
+   "undecided_arena_formula": 75
+  },
+  {
+   "rank": 129,
+   "name": "瀧山隆成「友人場」",
+   "id": 796,
+   "stronger_than": 64,
+   "weaker_than": 102,
+   "undecided": 47,
+   "undecided_arena_formula": 65
+  },
+  {
+   "rank": 130,
+   "name": "yusu-rank",
+   "id": 320,
+   "stronger_than": 64,
+   "weaker_than": 100,
+   "undecided": 49,
+   "undecided_arena_formula": 76
+  },
+  {
+   "rank": 131,
+   "name": "Kagami-no",
+   "id": 793,
+   "stronger_than": 64,
+   "weaker_than": 102,
+   "undecided": 47,
+   "undecided_arena_formula": 62
+  },
+  {
+   "rank": 132,
+   "name": "MA",
+   "id": 835,
+   "stronger_than": 62,
+   "weaker_than": 103,
+   "undecided": 48,
+   "undecided_arena_formula": 77
+  },
+  {
+   "rank": 133,
+   "name": "Polaris-2.3-base",
+   "id": 875,
+   "stronger_than": 61,
+   "weaker_than": 103,
+   "undecided": 49,
+   "undecided_arena_formula": 71
+  },
+  {
+   "rank": 134,
+   "name": "Flare-4Players",
+   "id": 590,
+   "stronger_than": 58,
+   "weaker_than": 99,
+   "undecided": 56,
+   "undecided_arena_formula": 82
+  },
+  {
+   "rank": 135,
+   "name": "ポンフーブレンド",
+   "id": 924,
+   "stronger_than": 52,
+   "weaker_than": 99,
+   "undecided": 62,
+   "undecided_arena_formula": 86
+  },
+  {
+   "rank": 136,
+   "name": "test",
+   "id": 241,
+   "stronger_than": 57,
+   "weaker_than": 104,
+   "undecided": 52,
+   "undecided_arena_formula": 79
+  },
+  {
+   "rank": 137,
+   "name": "ねじまき鳥-v1.3",
+   "id": 408,
+   "stronger_than": 61,
+   "weaker_than": 113,
+   "undecided": 39,
+   "undecided_arena_formula": 53
+  },
+  {
+   "rank": 138,
+   "name": "猫猫头冲鸭",
+   "id": 748,
+   "stronger_than": 60,
+   "weaker_than": 113,
+   "undecided": 40,
+   "undecided_arena_formula": 63
+  },
+  {
+   "rank": 139,
+   "name": "みーにょ6段",
+   "id": 203,
+   "stronger_than": 60,
+   "weaker_than": 113,
+   "undecided": 40,
+   "undecided_arena_formula": 63
+  },
+  {
+   "rank": 140,
+   "name": "ねじまき鳥-v2.0",
+   "id": 407,
+   "stronger_than": 60,
+   "weaker_than": 113,
+   "undecided": 40,
+   "undecided_arena_formula": 59
+  },
+  {
+   "rank": 141,
+   "name": "Y_erika",
+   "id": 530,
+   "stronger_than": 57,
+   "weaker_than": 114,
+   "undecided": 42,
+   "undecided_arena_formula": 57
+  },
+  {
+   "rank": 142,
+   "name": "Polaris-2.2",
+   "id": 784,
+   "stronger_than": 57,
+   "weaker_than": 115,
+   "undecided": 41,
+   "undecided_arena_formula": 61
+  },
+  {
+   "rank": 143,
+   "name": "Archer2",
+   "id": 844,
+   "stronger_than": 49,
+   "weaker_than": 108,
+   "undecided": 56,
+   "undecided_arena_formula": 78
+  },
+  {
+   "rank": 144,
+   "name": "msmj_v1",
+   "id": 708,
+   "stronger_than": 52,
+   "weaker_than": 113,
+   "undecided": 48,
+   "undecided_arena_formula": 82
+  },
+  {
+   "rank": 145,
+   "name": "黒田寛一",
+   "id": 712,
+   "stronger_than": 55,
+   "weaker_than": 115,
+   "undecided": 43,
+   "undecided_arena_formula": 66
+  },
+  {
+   "rank": 146,
+   "name": "chocobanana",
+   "id": 921,
+   "stronger_than": 52,
+   "weaker_than": 116,
+   "undecided": 45,
+   "undecided_arena_formula": 55
+  },
+  {
+   "rank": 147,
+   "name": "yusu-score",
+   "id": 884,
+   "stronger_than": 49,
+   "weaker_than": 118,
+   "undecided": 46,
+   "undecided_arena_formula": 59
+  },
+  {
+   "rank": 148,
+   "name": "akochan",
+   "id": 578,
+   "stronger_than": 49,
+   "weaker_than": 122,
+   "undecided": 42,
+   "undecided_arena_formula": 77
+  },
+  {
+   "rank": 149,
+   "name": "Veritas_v2.3p_soup",
+   "id": 958,
+   "stronger_than": 49,
+   "weaker_than": 119,
+   "undecided": 45,
+   "undecided_arena_formula": 80
+  },
+  {
+   "rank": 150,
+   "name": "大猪咪",
+   "id": 738,
+   "stronger_than": 49,
+   "weaker_than": 125,
+   "undecided": 39,
+   "undecided_arena_formula": 59
+  },
+  {
+   "rank": 151,
+   "name": "Y_erika#2",
+   "id": 534,
+   "stronger_than": 49,
+   "weaker_than": 128,
+   "undecided": 36,
+   "undecided_arena_formula": 55
+  },
+  {
+   "rank": 152,
+   "name": "Vesper",
+   "id": 729,
+   "stronger_than": 49,
+   "weaker_than": 137,
+   "undecided": 27,
+   "undecided_arena_formula": 38
+  },
+  {
+   "rank": 153,
+   "name": "AKASHA-Origin",
+   "id": 822,
+   "stronger_than": 45,
+   "weaker_than": 130,
+   "undecided": 38,
+   "undecided_arena_formula": 63
+  },
+  {
+   "rank": 154,
+   "name": "MELIOR",
+   "id": 794,
+   "stronger_than": 46,
+   "weaker_than": 137,
+   "undecided": 30,
+   "undecided_arena_formula": 53
+  },
+  {
+   "rank": 155,
+   "name": "anfboe",
+   "id": 734,
+   "stronger_than": 47,
+   "weaker_than": 141,
+   "undecided": 25,
+   "undecided_arena_formula": 39
+  },
+  {
+   "rank": 156,
+   "name": "NEVIN",
+   "id": 982,
+   "stronger_than": 42,
+   "weaker_than": 129,
+   "undecided": 42,
+   "undecided_arena_formula": 86
+  },
+  {
+   "rank": 157,
+   "name": "matsuda-T0",
+   "id": 838,
+   "stronger_than": 45,
+   "weaker_than": 142,
+   "undecided": 26,
+   "undecided_arena_formula": 45
+  },
+  {
+   "rank": 158,
+   "name": "じさーく v10",
+   "id": 1010,
+   "stronger_than": 41,
+   "weaker_than": 134,
+   "undecided": 38,
+   "undecided_arena_formula": 61
+  },
+  {
+   "rank": 159,
+   "name": "V4.3-b4",
+   "id": 640,
+   "stronger_than": 45,
+   "weaker_than": 142,
+   "undecided": 26,
+   "undecided_arena_formula": 30
+  },
+  {
+   "rank": 160,
+   "name": "MC",
+   "id": 837,
+   "stronger_than": 45,
+   "weaker_than": 142,
+   "undecided": 26,
+   "undecided_arena_formula": 47
+  },
+  {
+   "rank": 161,
+   "name": "Veritas_v2o",
+   "id": 956,
+   "stronger_than": 41,
+   "weaker_than": 138,
+   "undecided": 34,
+   "undecided_arena_formula": 72
+  },
+  {
+   "rank": 162,
+   "name": "超猪咪",
+   "id": 897,
+   "stronger_than": 42,
+   "weaker_than": 141,
+   "undecided": 30,
+   "undecided_arena_formula": 42
+  },
+  {
+   "rank": 163,
+   "name": "BH",
+   "id": 765,
+   "stronger_than": 42,
+   "weaker_than": 145,
+   "undecided": 26,
+   "undecided_arena_formula": 43
+  },
+  {
+   "rank": 164,
+   "name": "AOSHU",
+   "id": 779,
+   "stronger_than": 41,
+   "weaker_than": 145,
+   "undecided": 27,
+   "undecided_arena_formula": 38
+  },
+  {
+   "rank": 165,
+   "name": "Scores008",
+   "id": 961,
+   "stronger_than": 38,
+   "weaker_than": 145,
+   "undecided": 30,
+   "undecided_arena_formula": 59
+  },
+  {
+   "rank": 166,
+   "name": "革命的共産主義者同盟",
+   "id": 721,
+   "stronger_than": 38,
+   "weaker_than": 152,
+   "undecided": 23,
+   "undecided_arena_formula": 26
+  },
+  {
+   "rank": 167,
+   "name": "CLANNAD",
+   "id": 770,
+   "stronger_than": 38,
+   "weaker_than": 154,
+   "undecided": 21,
+   "undecided_arena_formula": 29
+  },
+  {
+   "rank": 168,
+   "name": "SuhouEP11b",
+   "id": 606,
+   "stronger_than": 38,
+   "weaker_than": 153,
+   "undecided": 22,
+   "undecided_arena_formula": 32
+  },
+  {
+   "rank": 169,
+   "name": "m1218",
+   "id": 892,
+   "stronger_than": 36,
+   "weaker_than": 152,
+   "undecided": 25,
+   "undecided_arena_formula": 34
+  },
+  {
+   "rank": 170,
+   "name": "SuhouEP11",
+   "id": 604,
+   "stronger_than": 36,
+   "weaker_than": 158,
+   "undecided": 19,
+   "undecided_arena_formula": 29
+  },
+  {
+   "rank": 171,
+   "name": "淡い",
+   "id": 752,
+   "stronger_than": 36,
+   "weaker_than": 161,
+   "undecided": 16,
+   "undecided_arena_formula": 24
+  },
+  {
+   "rank": 172,
+   "name": "Abyss",
+   "id": 912,
+   "stronger_than": 35,
+   "weaker_than": 158,
+   "undecided": 20,
+   "undecided_arena_formula": 35
+  },
+  {
+   "rank": 173,
+   "name": "ANI003",
+   "id": 983,
+   "stronger_than": 35,
+   "weaker_than": 158,
+   "undecided": 20,
+   "undecided_arena_formula": 38
+  },
+  {
+   "rank": 174,
+   "name": "test1209",
+   "id": 745,
+   "stronger_than": 35,
+   "weaker_than": 164,
+   "undecided": 14,
+   "undecided_arena_formula": 28
+  },
+  {
+   "rank": 175,
+   "name": "SuhouEP11c",
+   "id": 607,
+   "stronger_than": 36,
+   "weaker_than": 164,
+   "undecided": 13,
+   "undecided_arena_formula": 25
+  },
+  {
+   "rank": 176,
+   "name": "№",
+   "id": 769,
+   "stronger_than": 32,
+   "weaker_than": 164,
+   "undecided": 17,
+   "undecided_arena_formula": 35
+  },
+  {
+   "rank": 177,
+   "name": "mira-b",
+   "id": 2,
+   "stronger_than": 35,
+   "weaker_than": 168,
+   "undecided": 10,
+   "undecided_arena_formula": 14
+  },
+  {
+   "rank": 178,
+   "name": "SuhouEP11d",
+   "id": 608,
+   "stronger_than": 33,
+   "weaker_than": 168,
+   "undecided": 12,
+   "undecided_arena_formula": 18
+  },
+  {
+   "rank": 179,
+   "name": "mira-a",
+   "id": 1,
+   "stronger_than": 30,
+   "weaker_than": 176,
+   "undecided": 7,
+   "undecided_arena_formula": 11
+  },
+  {
+   "rank": 180,
+   "name": "PN",
+   "id": 916,
+   "stronger_than": 29,
+   "weaker_than": 177,
+   "undecided": 7,
+   "undecided_arena_formula": 12
+  },
+  {
+   "rank": 181,
+   "name": "Expert001",
+   "id": 959,
+   "stronger_than": 29,
+   "weaker_than": 172,
+   "undecided": 12,
+   "undecided_arena_formula": 13
+  },
+  {
+   "rank": 182,
+   "name": "Balanced001",
+   "id": 960,
+   "stronger_than": 29,
+   "weaker_than": 176,
+   "undecided": 8,
+   "undecided_arena_formula": 13
+  },
+  {
+   "rank": 183,
+   "name": "viberule_4p",
+   "id": 826,
+   "stronger_than": 29,
+   "weaker_than": 178,
+   "undecided": 6,
+   "undecided_arena_formula": 9
+  },
+  {
+   "rank": 184,
+   "name": "JANGULARITY_il",
+   "id": 945,
+   "stronger_than": 29,
+   "weaker_than": 178,
+   "undecided": 6,
+   "undecided_arena_formula": 8
+  },
+  {
+   "rank": 185,
+   "name": "Metsuke",
+   "id": 724,
+   "stronger_than": 29,
+   "weaker_than": 179,
+   "undecided": 5,
+   "undecided_arena_formula": 13
+  },
+  {
+   "rank": 186,
+   "name": "Gody9_v1",
+   "id": 652,
+   "stronger_than": 23,
+   "weaker_than": 185,
+   "undecided": 5,
+   "undecided_arena_formula": 10
+  },
+  {
+   "rank": 187,
+   "name": "局面解説機",
+   "id": 559,
+   "stronger_than": 26,
+   "weaker_than": 185,
+   "undecided": 2,
+   "undecided_arena_formula": 8
+  },
+  {
+   "rank": 188,
+   "name": "rsolo",
+   "id": 930,
+   "stronger_than": 21,
+   "weaker_than": 185,
+   "undecided": 7,
+   "undecided_arena_formula": 9
+  },
+  {
+   "rank": 189,
+   "name": "じさーく v9",
+   "id": 974,
+   "stronger_than": 21,
+   "weaker_than": 186,
+   "undecided": 6,
+   "undecided_arena_formula": 8
+  },
+  {
+   "rank": 190,
+   "name": "mah-v5",
+   "id": 431,
+   "stronger_than": 21,
+   "weaker_than": 186,
+   "undecided": 6,
+   "undecided_arena_formula": 7
+  },
+  {
+   "rank": 191,
+   "name": "HakuSolver-v8",
+   "id": 836,
+   "stronger_than": 21,
+   "weaker_than": 187,
+   "undecided": 5,
+   "undecided_arena_formula": 7
+  },
+  {
+   "rank": 192,
+   "name": "SL7",
+   "id": 556,
+   "stronger_than": 21,
+   "weaker_than": 186,
+   "undecided": 6,
+   "undecided_arena_formula": 8
+  },
+  {
+   "rank": 193,
+   "name": "SL8",
+   "id": 409,
+   "stronger_than": 19,
+   "weaker_than": 187,
+   "undecided": 7,
+   "undecided_arena_formula": 9
+  },
+  {
+   "rank": 194,
+   "name": "電脳麻将",
+   "id": 332,
+   "stronger_than": 17,
+   "weaker_than": 192,
+   "undecided": 4,
+   "undecided_arena_formula": 7
+  },
+  {
+   "rank": 195,
+   "name": "TransHemi-Dev",
+   "id": 484,
+   "stronger_than": 15,
+   "weaker_than": 193,
+   "undecided": 5,
+   "undecided_arena_formula": 5
+  },
+  {
+   "rank": 196,
+   "name": "ny's bot",
+   "id": 303,
+   "stronger_than": 15,
+   "weaker_than": 192,
+   "undecided": 6,
+   "undecided_arena_formula": 6
+  },
+  {
+   "rank": 197,
+   "name": "Paper-15",
+   "id": 997,
+   "stronger_than": 15,
+   "weaker_than": 193,
+   "undecided": 5,
+   "undecided_arena_formula": 6
+  },
+  {
+   "rank": 198,
+   "name": "HakuZero-v6",
+   "id": 700,
+   "stronger_than": 15,
+   "weaker_than": 194,
+   "undecided": 4,
+   "undecided_arena_formula": 6
+  },
+  {
+   "rank": 199,
+   "name": "Joint7",
+   "id": 1007,
+   "stronger_than": 12,
+   "weaker_than": 194,
+   "undecided": 7,
+   "undecided_arena_formula": 4
+  },
+  {
+   "rank": 200,
+   "name": "blue1_Asagi_strategy",
+   "id": 699,
+   "stronger_than": 12,
+   "weaker_than": 198,
+   "undecided": 3,
+   "undecided_arena_formula": 6
+  },
+  {
+   "rank": 201,
+   "name": "JANGULARITY_v2t_003",
+   "id": 919,
+   "stronger_than": 12,
+   "weaker_than": 198,
+   "undecided": 3,
+   "undecided_arena_formula": 4
+  },
+  {
+   "rank": 202,
+   "name": "Byakko",
+   "id": 866,
+   "stronger_than": 11,
+   "weaker_than": 198,
+   "undecided": 4,
+   "undecided_arena_formula": 4
+  },
+  {
+   "rank": 203,
+   "name": "JANGULARITY_V2S",
+   "id": 929,
+   "stronger_than": 11,
+   "weaker_than": 201,
+   "undecided": 1,
+   "undecided_arena_formula": 3
+  },
+  {
+   "rank": 204,
+   "name": "MapleNet-v1-tree",
+   "id": 1032,
+   "stronger_than": 10,
+   "weaker_than": 203,
+   "undecided": 0,
+   "undecided_arena_formula": 0
+  },
+  {
+   "rank": 205,
+   "name": "habakan",
+   "id": 391,
+   "stronger_than": 9,
+   "weaker_than": 204,
+   "undecided": 0,
+   "undecided_arena_formula": 0
+  },
+  {
+   "rank": 206,
+   "name": "EfficiencyBot",
+   "id": 947,
+   "stronger_than": 5,
+   "weaker_than": 205,
+   "undecided": 3,
+   "undecided_arena_formula": 4
+  },
+  {
+   "rank": 207,
+   "name": "TransHemi-Zero",
+   "id": 966,
+   "stronger_than": 5,
+   "weaker_than": 205,
+   "undecided": 3,
+   "undecided_arena_formula": 4
+  },
+  {
+   "rank": 208,
+   "name": "JANGULARITY-v0",
+   "id": 902,
+   "stronger_than": 5,
+   "weaker_than": 205,
+   "undecided": 3,
+   "undecided_arena_formula": 4
+  },
+  {
+   "rank": 209,
+   "name": "shachi",
+   "id": 78,
+   "stronger_than": 5,
+   "weaker_than": 205,
+   "undecided": 3,
+   "undecided_arena_formula": 4
+  },
+  {
+   "rank": 210,
+   "name": "naive-bc",
+   "id": 4,
+   "stronger_than": 4,
+   "weaker_than": 209,
+   "undecided": 0,
+   "undecided_arena_formula": 4
+  },
+  {
+   "rank": 211,
+   "name": "牌効率くん",
+   "id": 339,
+   "stronger_than": 3,
+   "weaker_than": 210,
+   "undecided": 0,
+   "undecided_arena_formula": 0
+  },
+  {
+   "rank": 212,
+   "name": "hyperfast",
+   "id": 952,
+   "stronger_than": 2,
+   "weaker_than": 211,
+   "undecided": 0,
+   "undecided_arena_formula": 0
+  },
+  {
+   "rank": 213,
+   "name": "Yakuman Hunter v2",
+   "id": 987,
+   "stronger_than": 1,
+   "weaker_than": 212,
+   "undecided": 0,
+   "undecided_arena_formula": 0
+  },
+  {
+   "rank": 214,
+   "name": "SL6",
+   "id": 526,
+   "stronger_than": 0,
+   "weaker_than": 213,
+   "undecided": 0,
+   "undecided_arena_formula": 0
+  }
+ ],
+ "two_chains": {
+  "note": "the two Gibbs chains (seeds 1 and 2, 5000 sets each) computed separately; differences in percentage points",
+  "K": 6,
+  "prior": "inverse gamma",
+  "pairwise_median": 0.0,
+  "pairwise_max": 3.6,
+  "pairwise_max_first_30": 3.16,
+  "strongest_first_10": [
+   [
+    "Miai C",
+    7.3,
+    7.1
+   ],
+   [
+    "Tensei",
+    8.4,
+    8.1
+   ],
+   [
+    "Epsilon-Prism u4",
+    4.0,
+    4.2
+   ],
+   [
+    "Miai H",
+    10.0,
+    10.5
+   ],
+   [
+    "mayumi",
+    10.0,
+    10.3
+   ],
+   [
+    "KAI-M2",
+    12.2,
+    12.8
+   ],
+   [
+    "Epsilon-Prism Balance",
+    9.4,
+    8.7
+   ],
+   [
+    "Mushin",
+    2.2,
+    2.1
+   ],
+   [
+    "pxr_7M_latest",
+    2.0,
+    1.8
+   ],
+   [
+    "Cynefin-1.0-귤청",
+    3.0,
+    3.4
+   ]
+  ],
+  "top_ten_first_10": [
+   [
+    "Miai C",
+    89.6,
+    89.4
+   ],
+   [
+    "Tensei",
+    86.5,
+    86.4
+   ],
+   [
+    "Epsilon-Prism u4",
+    93.0,
+    92.0
+   ],
+   [
+    "Miai H",
+    80.8,
+    81.1
+   ],
+   [
+    "mayumi",
+    78.8,
+    80.0
+   ],
+   [
+    "KAI-M2",
+    62.8,
+    63.2
+   ],
+   [
+    "Epsilon-Prism Balance",
+    57.9,
+    58.6
+   ],
+   [
+    "Mushin",
+    58.8,
+    58.6
+   ],
+   [
+    "pxr_7M_latest",
+    53.1,
+    53.3
+   ],
+   [
+    "Cynefin-1.0-귤청",
+    41.9,
+    40.5
+   ]
+  ],
+  "rating_max_difference_points": 0.95
+ },
+ "direct_normal_check": {
+  "note": "difference of the unshrunk ratings divided by its error, normal distribution",
+  "share95": 81.38,
+  "pairs_in_opposite_direction": 98,
+  "highest_confidence_among_them": 67.66
+ },
+ "undecided_median": {
+  "our_method": 48.0,
+  "arena_formula": 68.5
+ }
+}
