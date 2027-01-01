@@ -35,4 +35,4 @@ references:
       - name: feierbuqiu
     year: 2027
     url: "https://github.com/feierbuqiu/riichiskill/blob/main/paper/riichilab/paper.md"
-    notes: "Part of the repository since release 1.1.0."
+    notes: "Part of the repository since release 1.1.0, which is archived with both papers at https://doi.org/10.5281/zenodo.25868503."

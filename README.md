@@ -133,7 +133,7 @@ The source code is licensed under the [MIT License](LICENSE). Both papers, their
 
 ## Citation
 
-Please cite the paper you use. The repository's releases are archived on Zenodo. The DOI https://doi.org/10.5281/zenodo.24968708 stands for all releases and resolves to the latest one; release 1.0.0, which holds the first paper alone, has the DOI https://doi.org/10.5281/zenodo.24968709.
+Please cite the paper you use. The repository's releases are archived on Zenodo. The DOI https://doi.org/10.5281/zenodo.24968708 stands for all releases and resolves to the latest one. Release 1.1.0, with both papers, has the DOI https://doi.org/10.5281/zenodo.25868503; release 1.0.0, which holds the first paper alone, has the DOI https://doi.org/10.5281/zenodo.24968709.
 
 ```bibtex
 @misc{feierbuqiu2026riichiskill,
@@ -147,7 +147,7 @@ Please cite the paper you use. The repository's releases are archived on Zenodo.
 }
 ```
 
-For the ranking of the programs of RiichiLab, please cite the second paper, which is part of the repository since release 1.1.0:
+For the ranking of the programs of RiichiLab, please cite the second paper, which is part of the repository since release 1.1.0. The DOI identifies that release, which holds both papers:
 
 ```bibtex
 @misc{feierbuqiu2027riichilab,
@@ -155,6 +155,7 @@ For the ranking of the programs of RiichiLab, please cite the second paper, whic
   title        = {Measuring the Strength of Mahjong {AI}: An Application of {RiichiSkill} to a Public Arena},
   year         = {2027},
   version      = {1.1.0},
+  doi          = {10.5281/zenodo.25868503},
   howpublished = {\url{https://github.com/feierbuqiu/riichiskill/blob/v1.1.0/paper/riichilab/paper.md}}
 }
 ```
