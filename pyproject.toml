@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "riichiskill"
-version = "1.0.0"
+version = "1.1.0"
 description = "Provably unbiased luck correction and account-level skill inference for four-player riichi mahjong"
 readme = "README.md"
 requires-python = ">=3.11"
@@ -38,6 +38,7 @@ scripts = ["duckdb>=1.0", "matplotlib>=3.8"]
 Repository = "https://github.com/feierbuqiu/riichiskill"
 Issues = "https://github.com/feierbuqiu/riichiskill/issues"
 Paper = "https://github.com/feierbuqiu/riichiskill/blob/main/paper/paper.md"
+"Second paper" = "https://github.com/feierbuqiu/riichiskill/blob/main/paper/riichilab/paper.md"
 
 [tool.setuptools.packages.find]
 where = ["src"]

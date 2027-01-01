@@ -3,8 +3,8 @@ message: "If you use this work, please cite the paper."
 title: "RiichiSkill: Provably Unbiased Luck Correction and Account-Level Skill Inference for Riichi Mahjong"
 abstract: "RiichiSkill measures playing strength in four-player riichi mahjong from game records. It subtracts from each game's result an estimate of the tile luck it contained, with a correction whose unbiasedness is proved; it infers the skill of an account from the corrected results, with prediction intervals; and it reports blind tests on game records that stayed sealed until the analysis plans and the code were frozen. The repository holds the paper, the source code, tests that need no game records, and aggregate result tables. A second paper applies the method to RiichiLab, a public arena for mahjong programs: it ranks 214 bot accounts and compares every two of them. The repository contains no game records, no names of human players and no trained networks."
 type: software
-version: "1.0.0"
-date-released: "2026-12-08"
+version: "1.1.0"
+date-released: "2027-01-01"
 doi: "10.5281/zenodo.24968708"
 authors:
   - name: feierbuqiu
@@ -26,7 +26,7 @@ preferred-citation:
   authors:
     - name: feierbuqiu
   year: 2026
-  doi: "10.5281/zenodo.24968708"
+  doi: "10.5281/zenodo.24968709"
   url: "https://github.com/feierbuqiu/riichiskill/blob/main/paper/paper.md"
 references:
   - type: generic
@@ -35,4 +35,4 @@ references:
       - name: feierbuqiu
     year: 2027
     url: "https://github.com/feierbuqiu/riichiskill/blob/main/paper/riichilab/paper.md"
-    notes: "Added after release 1.0.0; not part of the archive of that release."
+    notes: "Part of the repository since release 1.1.0."

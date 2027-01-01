@@ -2,11 +2,45 @@
 
 **Measuring skill from game records in four-player riichi mahjong.**
 
+RiichiSkill estimates playing strength from mahjong results by adjusting for the luck of the tiles.
+
+[Leaderboard](#leaderboard) · [Who is stronger than whom](#who-is-stronger-than-whom) · [The two papers](#the-two-papers) · [The method](#the-method-in-brief) · [Citation](#citation)
+
+## Leaderboard
+
+RiichiSkill's estimated ranking of the mahjong programs on [RiichiLab](https://riichi.dev/), a public arena where the programs of many authors play each other day and night, for 2–31 December 2026:
+
+**1.** Miai C (1893.2) · **2.** Tensei (1893.0) · **3.** Epsilon-Prism u4 (1892.9)
+
+**The first ten are still too close to call:** none of the 45 pairs among them has reached the 95% threshold for naming the stronger account, and the first five lie within one point of each other. The order is the best estimate; the range of ranks in the figure shows where an account may really stand.
+
+<a href="paper/riichilab/paper.md#56-ranking-and-pairwise-comparisons-of-the-214-accounts"><img src="paper/riichilab/figures/fig4_ranking.png" alt="The first 20 accounts: rating with its 95% interval, rating and rank on the arena's own board, range of ranks, and probability of belonging to the top ten" width="820"></a>
+
+The ratings were fitted to 366,423 *hanchan*, adjusting for the luck of the tiles in the 360,641 without a disconnection or penalty. This is not the arena's own board, on which mayumi was first on 31 December.
+
+**All 214 accounts:** [`ranking.csv`](results/riichilab/ranking.csv), which GitHub shows as a table with a search box. Names are those of 31 December 2026.
+
+## Who is stronger than whom
+
+<a href="paper/riichilab/paper.md#56-ranking-and-pairwise-comparisons-of-the-214-accounts"><img src="paper/riichilab/figures/fig5_pairwise.png" alt="Pairwise comparisons among the first 30 accounts: each cell gives the confidence that the account in the row is stronger than the account in the column" width="820"></a>
+
+**Is A stronger than B?** Take the row of A and the column of B: the number is the confidence, in percent, that A is the stronger of the two. Miai C against Tensei gives 51, so nothing can be said yet; Miai C against Hydra-7.1.1, in 18th place, gives 97, which clears our 95% threshold in favour of Miai C. Dark blue means at least 95% in favour of the account in the row, dark orange at least 95% in favour of the account in the column. The three columns on the right count, pair by pair at this threshold, how many of the other 213 accounts an account is stronger than, cannot be separated from, or is weaker than. All of this is about strength in the long run, not about who finishes ahead in the next hanchan.
+
+**Any two of the 214 accounts:** all 22,791 pairs are in [`pairwise.csv`](results/riichilab/pairwise.csv). Download it or open it as raw text (1.3 MB) and search for both names; the account with the better rank comes first.
+
+What else the second paper found:
+
+- **More stable rankings across random splits.** When these 360,641 hanchan are divided at random into two halves, 9.9% of the pairs among the 228 accounts with at least 2,000 of them are ordered differently, against 14.5% with our reimplementation of the arena's formula. Within an account, the variance of the rank score of one hanchan falls by 49%.
+- **First place is partly luck.** Removing luck and the effect of seats lowers the rating of the daily leader by about 17 points on average; the strongest and the tenth strongest account are estimated to be only about 13 points apart.
+- **New networks trained on bot games alone.** The training took 28 minutes on a consumer graphics card. An older set, trained on human records and not released, serves for comparison and for the hanchan of 6 November to 1 December.
+
+## The two papers
+
 A single game of riichi mahjong says very little about how well it was played: the standard deviation of one game's result is about fifty times that of true playing strength among regular players in a top-tier room. RiichiSkill subtracts from each result an estimate of the luck it contained, with a correction whose unbiasedness is proved for every playing strategy, and builds account-level inference of playing strength on the corrected results. The method was tested blind on games from two online platforms that stayed sealed until the analysis plans, parameters and code were frozen and hashed.
 
 **Paper:** [Measuring Skill from Game Records in Riichi Mahjong: Provably Unbiased Luck Correction, Account-Level Inference, and Blind Tests on Sealed Data from Two Online Platforms](paper/paper.md) (feierbuqiu, 2026). The manuscript is written in GitHub Markdown and reads best here on GitHub, which renders its formulas and diagrams.
 
-**Second paper, the method at work:** [Measuring the Strength of Mahjong AI: An Application of RiichiSkill to a Public Arena](paper/riichilab/paper.md) (feierbuqiu, 2027). It ranks the 214 accounts on the board of [RiichiLab](https://riichi.dev/) and says for every two of them which is the stronger, and with what confidence. [Jump to its results.](#how-strong-are-the-programs-of-riichilab)
+**Second paper, behind the leaderboard:** [Measuring the Strength of Mahjong AI: An Application of RiichiSkill to a Public Arena](paper/riichilab/paper.md) (feierbuqiu, 2027). It ranks the 214 accounts on the board of [RiichiLab](https://riichi.dev/) and says for every two of them which is the stronger, and with what confidence.
 
 ## The method in brief
 
@@ -18,7 +52,7 @@ L_t = f(H_{t-}, X_t) - \sum_x p_t(x \mid H_{t-})\, f(H_{t-}, x), \qquad \hat Y =
 
 Here $`Y`$ is the score of one seat in one game, $`H_{t-}`$ is everything any player had seen before the event, $`X_t`$ is what came (a tile, or for the seat order and the deal an assignment), $`p_t`$ is its exact conditional law, and $`f`$ is a value function fixed in advance. For every strategy of every player and every such $`f`$, the corrected score $`\hat Y`$ has the same expectation as the raw score, and the summed corrections keep zero mean even when a player stops playing depending on results; a better $`f`$ only removes more noise. Decisions are never corrected, so everything a player chose, and everything the opponents chose, stays in the score. So does the luck of which four hands were dealt: the deal correction removes only which seat received which hand.
 
-## Results
+## Results of the first paper
 
 | | Tenhou, average rank | Mahjong Soul, Throne Room | Mahjong Soul, Jade Room |
 |---|---:|---:|---:|
@@ -29,18 +63,6 @@ Here $`Y`$ is the score of one seat in one game, $`H_{t-}`$ is everything any pl
 - **Scale.** 2.32 million Tenhou and 3.07 million Mahjong Soul games were replayed and checked tile by tile, with one inconsistent Tenhou game and 301 Mahjong Soul games (0.0098%) excluded, and 24.8 million Tenhou walls were reconstructed from their seeds with zero mismatches.
 - **Blind tests.** 1.23 million games from 2025–2026 stayed sealed until the analysis plans, parameters and code were frozen and hashed; the registration was internal, and the hashes are in [`results/freeze/`](results/freeze/). The removed luck could not be predicted by any pre-game predictor tested, and the 80% and 95% prediction intervals for future account averages stayed inside their pre-registered coverage bands in every pre-registered cell (32 on Tenhou, 6 in the Throne Room).
 - **Negative results.** One year ahead, pairs predicted with at least 70% confidence were ordered correctly 4 to 7 percentage points less often than predicted on Tenhou, and 10.5 (corrected outcomes) to 12.4 (raw outcomes) percentage points less often in the Throne Room; superiority over dan, rating and stable dan was significant in 2 of 6 pre-registered comparisons, and over the raw posterior in neither of 2; one pre-registered zero-mean check failed because the sealed script omitted a centring step; a decision-level skill score did not outperform the luck-corrected record in the only clean blind test; and the blind test exposed a seat-linkage defect in the Jade Room records from 20 August 2024 onwards.
-
-## How strong are the programs of RiichiLab?
-
-RiichiLab is an arena where the programs of many authors play each other day and night. The second paper removes luck inside the arena's own rating model and separates a program before and after its weights were replaced, for the 366,423 *hanchan* of 2–31 December 2026.
-
-<a href="paper/riichilab/paper.md#56-ranking-and-pairwise-comparisons-of-the-214-accounts"><img src="paper/riichilab/figures/fig5_pairwise.png" alt="Pairwise comparisons among the first 30 accounts: each cell gives the confidence that the account in the row is stronger than the account in the column" width="820"></a>
-
-- **Who is stronger than whom.** Each cell gives the confidence, in percent, that the account in the row is stronger than the account in the column. Dark blue means at least 95% in favour of the account in the row, dark orange at least 95% in favour of the account in the column. All 22,791 pairs are in [`pairwise.csv`](results/riichilab/pairwise.csv), the ranking is in [`ranking.csv`](results/riichilab/ranking.csv).
-- **Nobody can claim to be the strongest yet.** Not one pair among the first ten accounts can be separated after a month of play.
-- **Fewer hanchan for the same precision.** Removing luck cuts the variance of the rank score of one hanchan by 49%. Two random halves of the month order 9.9% of the pairs differently, against 14.5% with the arena's formula.
-- **First place is partly luck.** Removing luck and the effect of seats lowers the rating of the daily leader by about 17 points on average; the strongest and the tenth strongest account are estimated to be only about 13 points apart.
-- **New networks trained on bot games alone.** The training took 28 minutes on a consumer graphics card. An older set, trained on human records and not released, serves for comparison and for the hanchan of 6 November to 1 December.
 
 ## Repository layout
 
@@ -111,7 +133,7 @@ The source code is licensed under the [MIT License](LICENSE). Both papers, their
 
 ## Citation
 
-Please cite the paper. Release 1.0.0 of this repository is archived on Zenodo at https://doi.org/10.5281/zenodo.24968709; the DOI https://doi.org/10.5281/zenodo.24968708 stands for all releases and resolves to the latest one.
+Please cite the paper you use. The repository's releases are archived on Zenodo. The DOI https://doi.org/10.5281/zenodo.24968708 stands for all releases and resolves to the latest one; release 1.0.0, which holds the first paper alone, has the DOI https://doi.org/10.5281/zenodo.24968709.
 
 ```bibtex
 @misc{feierbuqiu2026riichiskill,
@@ -125,14 +147,15 @@ Please cite the paper. Release 1.0.0 of this repository is archived on Zenodo at
 }
 ```
 
-For the ranking of the programs of RiichiLab, please cite the second paper. It was added after release 1.0.0 and is not part of the archive of that release.
+For the ranking of the programs of RiichiLab, please cite the second paper, which is part of the repository since release 1.1.0:
 
 ```bibtex
 @misc{feierbuqiu2027riichilab,
   author       = {feierbuqiu},
   title        = {Measuring the Strength of Mahjong {AI}: An Application of {RiichiSkill} to a Public Arena},
   year         = {2027},
-  howpublished = {\url{https://github.com/feierbuqiu/riichiskill/blob/main/paper/riichilab/paper.md}}
+  version      = {1.1.0},
+  howpublished = {\url{https://github.com/feierbuqiu/riichiskill/blob/v1.1.0/paper/riichilab/paper.md}}
 }
 ```
 

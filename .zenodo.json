@@ -1,7 +1,7 @@
 {
-  "title": "RiichiSkill: Provably Unbiased Luck Correction and Account-Level Skill Inference for Riichi Mahjong (Paper, Source Code and Aggregate Results)",
+  "title": "RiichiSkill: Provably Unbiased Luck Correction and Account-Level Skill Inference for Riichi Mahjong (Papers, Source Code and Aggregate Results)",
   "upload_type": "software",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "creators": [
     {
       "name": "feierbuqiu",
@@ -23,5 +23,5 @@
     "pairwise comparison",
     "reproducible research"
   ],
-  "notes": "Licences: the source code is under the MIT License (file LICENSE). The paper, its figures and the result tables are under the Creative Commons Attribution-NoDerivatives 4.0 International licence, with an additional permission to publish faithful translations (file paper/LICENSE.md). This record holds no game records, no names of human players, no game identifiers and no trained networks. The second paper ranks programs that play on RiichiLab, whose names and results are public under the terms of that arena. Questions and corrections: https://github.com/feierbuqiu/riichiskill/issues"
+  "notes": "Licences: the source code is under the MIT License (file LICENSE). Both papers, their figures and the result tables are under the Creative Commons Attribution-NoDerivatives 4.0 International licence, with an additional permission to publish faithful translations (file paper/LICENSE.md). This record holds no game records, no names of human players, no game identifiers and no trained networks. The second paper ranks programs that play on RiichiLab, whose names and results are public under the terms of that arena. Questions and corrections: https://github.com/feierbuqiu/riichiskill/issues"
 }

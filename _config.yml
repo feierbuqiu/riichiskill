@@ -31,7 +31,7 @@ defaults:
         unbiasedness is proved, skill inference with prediction intervals, and blind tests on sealed games from two
         online platforms.
       publication_date: 2026/12/08
-      doi: 10.5281/zenodo.24968708
+      doi: 10.5281/zenodo.24968709
       keywords: >-
         riichi mahjong; Japanese mahjong; skill measurement; luck and skill; luck correction; variance reduction;
         control variates; martingales; empirical Bayes; blind testing; game AI evaluation
